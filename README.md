@@ -60,3 +60,19 @@ AI can accelerate exploration and development, but it does not replace careful r
 ---
 
 *Independent work. Ongoing curiosity. Ideas made tangible.*
+
+
+## Interactive Software Lab
+
+The separate [Software Lab](https://amy-ai-transformation.github.io/amy-ai-transformation/software-lab.html) contains ten application concept demonstrations covering AI workflows, client onboarding, grant management, business intelligence, project management, training, healthcare coordination, education and workforce development, organizational change, and small-business operations. It also includes an organizational transformation scenario explorer.
+
+The Creator Business Console is shown as a local-only concept prototype for lead tracking, rate/revenue estimates and content planning. It is not a deployed business system. Prototype records are fictional and do not persist or connect to external services.
+
+## Four studio pillars
+
+1. AI and software innovation
+2. Organizational and digital transformation
+3. People, opportunity and social impact
+4. Research, data and intelligence
+
+The portfolio includes an Open to Opportunities section for full-time roles in AI implementation and adoption, technology operations, product operations, digital transformation, enablement, research and innovation.
