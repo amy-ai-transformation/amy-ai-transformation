@@ -76,6 +76,23 @@
 @media(max-width:600px){.workflow-grid,.learning-customizer-options{grid-template-columns:1fr}}
 
 
+/* Women and girls: future skills pathway */
+.future-skills{background:#f8f5ed;border-block:1px solid var(--line)}
+.future-skills-intro{display:grid;grid-template-columns:.8fr 1.2fr;gap:35px;align-items:start;margin:8px 0 30px}
+.future-skills-statement{font:clamp(25px,3vw,36px)/1.2 var(--serif);color:var(--navy);margin:0}
+.future-skills-intro p:last-child{font-size:13px;color:#5c6969;margin:0}
+.future-pathways{display:grid;grid-template-columns:repeat(4,1fr);gap:11px}
+.future-pathway{background:#fffefa;border:1px solid var(--line);border-top:3px solid var(--green);padding:19px;min-width:0}
+.future-pathway span{font-size:9px;letter-spacing:.13em;font-weight:800;color:var(--green)}
+.future-pathway h3{font:23px/1.1 var(--serif);font-weight:400;color:var(--navy);margin:12px 0 8px}
+.future-pathway p{font-size:11px;color:#5c6969;min-height:105px}
+.future-pathway small{display:block;border-top:1px solid var(--line);padding-top:10px;font-size:9px;color:#68766f;line-height:1.6}
+.future-skills-footer{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:15px}
+.future-skills-footer>div{background:#e9e5da;padding:18px}
+.future-skills-footer b{font:20px var(--serif);font-weight:400;color:var(--navy)}
+.future-skills-footer p{font-size:11px;color:#5c6969;margin:5px 0 0}
+@media(max-width:850px){.future-pathways{grid-template-columns:1fr 1fr}.future-skills-intro{grid-template-columns:1fr;gap:14px}}
+@media(max-width:560px){.future-pathways,.future-skills-footer{grid-template-columns:1fr}.future-pathway p{min-height:0}}
 /* Added portfolio showcases */
 .added-section{padding:78px 0;border-top:1px solid var(--line)}
 .workflow-demo{display:grid;grid-template-columns:.8fr 1.2fr;gap:24px}
@@ -162,7 +179,7 @@
 <header class="top"><div class="wrap nav">
 <a class="brand" href="#top"><span class="monogram">A·I</span><span><b>AMY AI</b><small>TRANSFORMATION</small></span></a>
 <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">Menu</button>
-<nav class="navlinks" id="navLinks" aria-label="Main navigation"><a href="#portfolio-tour">Start here</a><a href="#studio">Studio</a><a href="#map-explorer">Data map</a><a href="#work">Projects</a><a href="#workflow">Workflow AI</a><a href="#learning-customizer">Learning Experience</a><a href="#lab">Experiment lab</a><a href="#data">Data desk</a><a href="#fieldnotes">Field notes</a><a href="#approach">Approach</a></nav>
+<nav class="navlinks" id="navLinks" aria-label="Main navigation"><a href="#portfolio-tour">Start here</a><a href="#studio">Studio</a><a href="#map-explorer">Data map</a><a href="#work">Projects</a><a href="#workflow">Workflow AI</a><a href="#future-skills">Women &amp; girls in tech</a><a href="#learning-customizer">Learning Experience</a><a href="#lab">Experiment lab</a><a href="#data">Data desk</a><a href="#fieldnotes">Field notes</a><a href="#approach">Approach</a></nav>
 </div></header>
 <main id="top">
 <section class="hero"><div class="wrap">
@@ -272,6 +289,19 @@
 <div class="learning-customizer-option"><b>Brand & content</b><p>Organization-specific language, visual identity and learning material.</p></div>
 <div class="learning-customizer-option"><b>Insights</b><p>Progress, reflection prompts and learning outcomes appropriate to the program.</p></div>
 </div></div></div></section>
+
+<section class="section future-skills" id="future-skills"><div class="wrap">
+<div class="section-head"><div><div class="kicker">Digital confidence / Future-ready skills</div><h2>More women and girls shaping what comes next.</h2></div><p class="intro">An education initiative in development: helping women and girls build confidence with technology, explore coding at their own pace and learn how to use AI thoughtfully—not just consume it.</p></div>
+<div class="future-skills-intro"><p class="future-skills-statement">You do not have to start as a programmer to start building.</p><p>There are multiple ways into technology. Learners can begin with visual, low-code tools, understand how software works, move into writing code, and practice using AI as a creative and technical collaborator. The goal is confidence, curiosity and the ability to keep learning as tools change.</p></div>
+<div class="future-pathways">
+<article class="future-pathway"><span>01 / START HERE</span><h3>Digital confidence</h3><p>Understand how websites, apps, data and digital tools work. Practice online safety, problem-solving and asking good questions.</p><small>Digital literacy · Creative confidence · Safe technology use</small></article>
+<article class="future-pathway"><span>02 / MAKE SOMETHING</span><h3>Low-code and no-code</h3><p>Build simple websites, apps, forms and automations with visual tools. Learn how to map a process and turn an idea into a working prototype.</p><small>Visual builders · App concepts · Workflow automation</small></article>
+<article class="future-pathway"><span>03 / LEARN TO CODE</span><h3>Coding foundations</h3><p>Explore HTML, CSS and JavaScript, understand the logic behind software, and learn to read, test and improve code—even when an AI assistant helps write a first draft.</p><small>Web foundations · Computational thinking · Debugging</small></article>
+<article class="future-pathway"><span>04 / LOOK AHEAD</span><h3>Practical AI skills</h3><p>Learn to work with AI tools: write useful instructions, evaluate outputs, understand limitations, work with data, automate tasks and keep human judgment in the loop.</p><small>AI literacy · Prompting · Data awareness · Responsible use</small></article>
+</div>
+<div class="future-skills-footer"><div><b>Skills for a changing world</b><p>Critical thinking, creativity, communication, collaboration, adaptability, privacy awareness and ethical decision-making belong alongside technical skills.</p></div><div><b>Learning by making</b><p>Small, age-appropriate projects can turn lessons into evidence of what someone can do: a webpage, a simple app, a useful automation or an AI-assisted project.</p></div></div>
+<p class="section-note">This is a developing education vision, not a currently operating course or training program. Learning pathways should be adapted to age, experience, accessibility needs and available tools.</p>
+</div></section>
 <section class="section lab" id="lab"><div class="wrap">
 <div class="section-head"><div><div class="kicker">The workbench / Open explorations</div><h2>Ideas in motion.</h2></div><p class="intro">A searchable field of questions and methods being explored across AI, research and digital product design.</p></div>
 <div class="lab-layout"><aside class="lab-aside"><div class="kicker">How to use this space</div><p>Explore the themes, search for a topic or narrow the collection by area. These are areas of inquiry—not claims that every experiment is a finished product.</p><div class="note">The studio is a practice of learning in public: prototypes and explorations are identified as such, and project-specific facts stay with their source projects.</div></aside>
