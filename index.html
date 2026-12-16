@@ -75,6 +75,39 @@
 @media(max-width:850px){.workflow-grid{grid-template-columns:1fr 1fr}.finlearn-grid{grid-template-columns:1fr}}
 @media(max-width:600px){.workflow-grid,.finlearn-options{grid-template-columns:1fr}}
 
+
+/* Added portfolio showcases */
+.added-section{padding:78px 0;border-top:1px solid var(--line)}
+.workflow-demo{display:grid;grid-template-columns:.8fr 1.2fr;gap:24px}
+.workflow-controls{display:grid;gap:8px}
+.workflow-controls button{border:1px solid #b9c4bb;background:#fffefa;color:var(--navy);padding:13px;text-align:left;font-size:12px}
+.workflow-controls button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.workflow-stage{background:#172d40;color:#f8f3e9;padding:25px;min-height:280px}
+.workflow-stage h3{font:30px var(--serif);font-weight:400;margin:5px 0 12px}
+.workflow-stage p{font-size:12px;color:#d2dbd7}
+.handoff{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:20px}
+.handoff span{border:1px solid #82949a;padding:9px 11px;font-size:10px}
+.handoff b{color:var(--amber)}
+.customizer{display:grid;grid-template-columns:.8fr 1.2fr;gap:22px}
+.customizer-controls,.customizer-preview{padding:22px;border:1px solid var(--line);background:#fffefa}
+.customizer-controls label{display:block;font-size:11px;font-weight:700;margin:0 0 14px}
+.customizer-controls select,.customizer-controls input{display:block;width:100%;margin-top:6px;padding:10px;border:1px solid #c9c3b8;background:white;color:var(--navy)}
+.learn-preview{padding:24px;background:#172d40;color:white;min-height:230px;border-top:6px solid var(--amber)}
+.learn-preview h3{font:30px var(--serif);font-weight:400;margin:8px 0}
+.learn-preview p{font-size:12px;color:#d5dfda}
+.tool-grid,.case-grid,.milestone-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.tool-card,.case-card,.milestone{background:#fffefa;border:1px solid var(--line);padding:19px}
+.tool-card h3,.case-card h3{font:22px var(--serif);font-weight:400;color:var(--navy);margin:8px 0}
+.tool-card p,.case-card p,.milestone p{font-size:11px;color:#5c6969}
+.tool-card small,.case-card small,.milestone small{font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--green);font-weight:800}
+.milestone{border-top:3px solid var(--green)}
+.milestone b{font:24px var(--serif);color:var(--navy)}
+.heat-art{background:#102536;padding:18px;border:1px solid #49616d}
+.heat-art svg{width:100%;height:auto;display:block}
+.section-note{font-size:10px;color:#6b7772;margin-top:12px}
+@media(max-width:750px){.workflow-demo,.customizer{grid-template-columns:1fr}.tool-grid,.case-grid,.milestone-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.tool-grid,.case-grid,.milestone-grid{grid-template-columns:1fr}.added-section{padding:55px 0}}
+
 </style>
 </head>
 <body>
@@ -189,6 +222,53 @@
 <article class="lab-card" data-category="design"><span class="num">06</span><h3>Accessible by design</h3><p>Exploring readable layouts, keyboard interaction, responsive behavior and clear information hierarchy.</p><small>Product & design · Practice</small></article>
 </div><div class="lab-empty" id="labEmpty">No explorations match that search. Try another phrase or select All topics.</div></div></div>
 </div></section>
+
+<section class="added-section" id="workflow-studio"><div class="wrap">
+<div class="section-head"><div><div class="kicker">Workflow innovation / Applied AI</div><h2>From handoff friction to coordinated work.</h2></div><p class="intro">Explore a practical example of how people, software and AI assistance can work together across a process—with human review at the points that matter.</p></div>
+<div class="workflow-demo"><div class="workflow-controls" role="group" aria-label="Workflow stages">
+<button type="button" data-flow="0" aria-pressed="true">01 · Intake and clarify</button><button type="button" data-flow="1" aria-pressed="false">02 · Research and prepare</button><button type="button" data-flow="2" aria-pressed="false">03 · Review and approve</button><button type="button" data-flow="3" aria-pressed="false">04 · Handoff and close</button></div>
+<div class="workflow-stage" aria-live="polite"><div class="kicker">Illustrative workflow / Step 01</div><h3 id="flowTitle">Intake and clarify</h3><p id="flowCopy">A request arrives through a consistent intake. AI can help organize the information and flag missing details, while a person confirms the request is understood.</p><div class="handoff" id="flowHandoff"><span>Person submits request</span><b>→</b><span>AI organizes details</span><b>→</b><span>Human confirms</span></div></div></div>
+<p class="section-note">Concept demonstration only. No live business process, external system or autonomous agent is connected. The point is to show the workflow design and where human oversight belongs.</p>
+</div></section>
+<section class="added-section data-section" id="finlearn"><div class="wrap">
+<div class="section-head"><div><div class="kicker">Customization concept / FinLearn</div><h2>One learning idea. Different audiences.</h2></div><p class="intro">A configurable preview of how the Same Job, Different Odds learning concept could be adapted for schools, workforce programs and community organizations.</p></div>
+<div class="customizer"><div class="customizer-controls">
+<label>Organization or program name<input id="learnOrg" type="text" maxlength="48" value="Community Learning Program"></label>
+<label>Audience<select id="learnAudience"><option>Middle school students</option><option>High school students</option><option>Adult learners</option><option>Workforce program participants</option></select></label>
+<label>Learning focus<select id="learnFocus"><option>Budgeting and everyday choices</option><option>Career pathways and wages</option><option>Unexpected expenses</option><option>Opportunity and economic mobility</option></select></label>
+<label>Visual theme<select id="learnTheme"><option value="gold">Warm editorial</option><option value="green">Community green</option><option value="clay">Modern terracotta</option></select></label>
+</div><div class="customizer-preview"><div class="kicker">Live customization preview</div><div class="learn-preview" id="learnPreview"><small>COMMUNITY LEARNING PROGRAM</small><h3>Choices shape a budget.</h3><p>Middle school students explore budgeting and everyday choices through guided scenarios.</p><span class="tag">Learning experience concept</span></div><p class="section-note">This is a front-end customization mockup, not a deployed learning management system or a claim that client customization is already available.</p></div></div>
+</div></section>
+<section class="added-section" id="technology"><div class="wrap">
+<div class="section-head"><div><div class="kicker">Tools and methods / Technology in practice</div><h2>Technology with a purpose.</h2></div><p class="intro">A transparent view of the technical areas used or explored across the studio. Specific tools are examples of the working environment—not a claim of certification or production expertise.</p></div>
+<div class="tool-grid">
+<article class="tool-card"><small>01 · Development</small><h3>AI-assisted building</h3><p>Using AI coding assistants and development environments to plan, create, review and improve application features—with human inspection and testing.</p></article>
+<article class="tool-card"><small>02 · Integration</small><h3>APIs and SDKs</h3><p>Connecting applications and services through documented interfaces, and learning how software components exchange information.</p></article>
+<article class="tool-card"><small>03 · Orchestration</small><h3>Agents and workflows</h3><p>Exploring multi-step task execution, tool selection, state, verification and clear handoffs between people and automated steps.</p></article>
+<article class="tool-card"><small>04 · Data</small><h3>Public data and visualization</h3><p>Working with published datasets, geographic context, statistical definitions, uncertainty and visual explanations.</p></article>
+<article class="tool-card"><small>05 · Product</small><h3>Interactive experiences</h3><p>Building responsive interfaces with search, filters, charts, maps, learning interactions and clear navigation.</p></article>
+<article class="tool-card"><small>06 · Quality</small><h3>Human review and testing</h3><p>Checking behavior, accessibility, accuracy, edge cases and deployment status instead of treating generated output as automatically correct.</p></article>
+</div><p class="section-note">The portfolio distinguishes hands-on project work from technologies currently being explored. No client deployments or performance results are implied.</p>
+</div></section>
+<section class="added-section work" id="case-studies"><div class="wrap">
+<div class="section-head"><div><div class="kicker">Behind the projects / Case studies</div><h2>Show the thinking, not just the finished screen.</h2></div><p class="intro">Each case study connects the original problem to the research, design decisions, build and next validation steps.</p></div>
+<div class="case-grid">
+<article class="case-card"><small>Public-interest data / Existing project</small><h3>Zip Lens</h3><p><b>Challenge:</b> Make complex community-level economic information easier to explore without hiding its limitations.</p><p><b>Approach:</b> Organize public data by geography, explain sources and uncertainty, and create approachable and deeper research pathways.</p><p><b>Next validation:</b> Review geographic matching, statistical calculations, source freshness and usability with residents and researchers.</p><a class="button" href="https://amy-ai-transformation.github.io/zip-lens/" target="_blank" rel="noopener">Open project ↗</a></article>
+<article class="case-card"><small>Educational product / Existing project</small><h3>Same Job, Different Odds</h3><p><b>Challenge:</b> Help learners understand how circumstances, choices and financial constraints can shape economic mobility.</p><p><b>Approach:</b> Use interactive scenarios, budget decisions and public economic information to make abstract concepts tangible.</p><p><b>Next validation:</b> Gather feedback from educators and learners on clarity, age suitability and learning outcomes.</p><a class="button" href="https://amy-ai-transformation.github.io/Same-Job-Different-Odds/" target="_blank" rel="noopener">Open project ↗</a></article>
+<article class="case-card"><small>Workflow innovation / Concept</small><h3>Human-centered AI handoffs</h3><p><b>Challenge:</b> Repetitive work and unclear handoffs can create delays, duplication and missed information.</p><p><b>Approach:</b> Map a process, identify suitable automation, preserve human approval and make ownership visible at each step.</p><p><b>Next validation:</b> Prototype against a real process and measure time, error rates and user experience before claiming improvement.</p><span class="tag">Concept demonstration · Not a client deployment</span></article>
+</div></div></section>
+<section class="added-section" id="lab-timeline"><div class="wrap">
+<div class="section-head"><div><div class="kicker">Studio timeline / Iteration in public</div><h2>Ideas evolve through evidence.</h2></div><p class="intro">A milestone framework for documenting project progress. Dates and completion states should be added only when confirmed by project history.</p></div>
+<div class="milestone-grid">
+<article class="milestone"><small>Stage 01</small><b>Question</b><p>Define the problem, intended audience and what success would mean.</p></article>
+<article class="milestone"><small>Stage 02</small><b>Research</b><p>Check evidence, source quality, constraints and existing approaches.</p></article>
+<article class="milestone"><small>Stage 03</small><b>Prototype</b><p>Build a small experience to test the core idea and assumptions.</p></article>
+<article class="milestone"><small>Stage 04</small><b>Build</b><p>Connect the parts, document decisions and make the interaction usable.</p></article>
+<article class="milestone"><small>Stage 05</small><b>Validate</b><p>Test behavior with real users and verify data, accessibility and reliability.</p></article>
+<article class="milestone"><small>Stage 06</small><b>Improve</b><p>Record what changed, what remains uncertain and what should happen next.</p></article>
+</div><p class="section-note">This is a process timeline, not a fabricated dated project history. Confirmed milestones can be added as work is verified.</p>
+</div></section>
+
 <section class="section data-section" id="data"><div class="wrap">
 <div class="section-head"><div><div class="kicker">The data desk / Visual thinking</div><h2>Make the method visible.</h2></div><p class="intro">A small interactive teaching example showing how a chart changes when the underlying illustrative pattern changes.</p></div>
 <div class="data-layout"><div class="data-copy"><p>Numbers need context. A useful data experience should make the source, definition, time period and uncertainty understandable—not simply turn a number into a colorful graphic.</p><p>This interactive example is deliberately labeled as illustrative. It demonstrates a visual interaction, not a finding from Zip Lens or an external dataset.</p><div class="data-callout"><b>Research standard</b><br>When a real dataset is shown, the project should identify its source, release, geography, measure, period and relevant limitations.</div></div>
@@ -246,6 +326,19 @@ stateRows.forEach(s=>{const b=document.createElement('button');b.type='button';b
 function filterStates(){const q=stateSearch.value.trim().toLowerCase(),region=regionFilter.value;let shown=0;document.querySelectorAll('.state-tile').forEach(b=>{const s=stateRows.find(x=>x[0]===b.dataset.state),show=(!q||s[1].toLowerCase().includes(q)||s[0].toLowerCase().includes(q))&&(region==='all'||s[2]===region);b.hidden=!show;if(show)shown++;});mapStatus.textContent=shown+' state'+(shown===1?'':'s')+' shown. Select a tile to explore the preview.';}
 stateSearch.addEventListener('input',filterStates);regionFilter.addEventListener('change',filterStates);
 document.querySelectorAll('[data-extra]').forEach(b=>b.addEventListener('click',()=>selectState(b.dataset.extra)));
+
+
+/* Added working portfolio demonstrations */
+const flowSteps=[
+["Intake and clarify","A request arrives through a consistent intake. AI can help organize the information and flag missing details, while a person confirms the request is understood.",["Person submits request","AI organizes details","Human confirms"]],
+["Research and prepare","The workflow gathers approved reference material, summarizes what is relevant and records sources. A person checks that the summary is accurate before it moves forward.",["Approved sources","AI prepares summary","Human checks evidence"]],
+["Review and approve","The system prepares a clear decision packet. The responsible person reviews exceptions, corrects errors and explicitly approves the next action.",["AI flags exceptions","Owner reviews","Human approves"]],
+["Handoff and close","The next owner receives the right context, decisions and outstanding actions. Completion is recorded so work is not silently dropped.",["Decision recorded","Context handed off","Owner confirms receipt"]]
+];
+document.querySelectorAll("[data-flow]").forEach(button=>button.addEventListener("click",()=>{const i=Number(button.dataset.flow),s=flowSteps[i];document.querySelectorAll("[data-flow]").forEach(b=>b.setAttribute("aria-pressed",String(b===button)));document.getElementById("flowTitle").textContent=s[0];document.getElementById("flowCopy").textContent=s[1];document.querySelector("#workflow-studio .workflow-stage .kicker").textContent="Illustrative workflow / Step 0"+(i+1);document.getElementById("flowHandoff").innerHTML=s[2].map((x,j)=>(j?'<b aria-hidden="true">→</b>':'')+'<span>'+x+'</span>').join("");}));
+const learnFields=["learnOrg","learnAudience","learnFocus","learnTheme"];
+function updateLearn(){const org=document.getElementById("learnOrg").value.trim()||"Your organization",aud=document.getElementById("learnAudience").value,focus=document.getElementById("learnFocus").value,theme=document.getElementById("learnTheme").value,box=document.getElementById("learnPreview");box.querySelector("small").textContent=org.toUpperCase();box.querySelector("h3").textContent=focus==="Budgeting and everyday choices"?"Choices shape a budget.":focus==="Career pathways and wages"?"Explore work and wages.":focus==="Unexpected expenses"?"Plans meet the unexpected.":"Opportunity has many influences.";box.querySelector("p").textContent=aud+" explore "+focus.toLowerCase()+" through guided scenarios.";box.style.borderTopColor=theme==="green"?"#47766f":theme==="clay"?"#b95f50":"#d59a48";}
+learnFields.forEach(id=>document.getElementById(id).addEventListener(id==="learnOrg"?"input":"change",updateLearn));
 
 </script>
 </body></html>
