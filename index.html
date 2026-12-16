@@ -108,20 +108,43 @@
 @media(max-width:750px){.workflow-demo,.customizer{grid-template-columns:1fr}.tool-grid,.case-grid,.milestone-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:520px){.tool-grid,.case-grid,.milestone-grid{grid-template-columns:1fr}.added-section{padding:55px 0}}
 
+
+/* Visitor-first interactive portfolio tour */
+.tour-section{background:#102536;color:#f8f3e9;padding:72px 0;border-block:1px solid #435966}
+.tour-section .section-head h2{color:#fff}
+.tour-section .intro{color:#c5cfce}
+.tour-shell{display:grid;grid-template-columns:.8fr 1.2fr;gap:20px;align-items:stretch}
+.tour-visual{position:relative;overflow:hidden;min-height:300px;background:radial-gradient(circle at 50% 45%,#1d7180 0,#12394c 38%,#071a2a 76%);border:1px solid #597482;display:grid;place-items:center;padding:24px}
+.tour-orbit{width:min(250px,75%);aspect-ratio:1;border:1px solid #76c6c8;border-radius:50%;display:grid;place-items:center;position:relative;box-shadow:0 0 50px #1aa9b855}
+.tour-orbit:before,.tour-orbit:after{content:"";position:absolute;inset:13%;border:1px solid #d59a4877;border-radius:50%}
+.tour-orbit:after{inset:29%;border-color:#83c7c5}
+.tour-core{z-index:1;width:94px;height:94px;border-radius:50%;background:#d59a48;color:#102536;display:grid;place-items:center;text-align:center;font:19px/1.1 Georgia,serif}
+.tour-node{position:absolute;padding:7px 10px;background:#173c50;border:1px solid #6c9ba2;color:#fff;font-size:9px;letter-spacing:.1em;text-transform:uppercase}
+.tour-node.n1{top:7%;left:-8%}.tour-node.n2{right:-17%;top:44%}.tour-node.n3{bottom:8%;left:-9%}
+.tour-copy{background:#20394b;border:1px solid #536d78;padding:28px;display:flex;flex-direction:column;justify-content:space-between}
+.tour-copy .kicker{color:#e2b66d}.tour-copy h3{font:clamp(28px,3vw,40px)/1.1 Georgia,serif;font-weight:400;margin:12px 0}.tour-copy p{font-size:13px;color:#d1dad6;max-width:580px}
+.tour-progress{height:4px;background:#526873;margin:22px 0 16px}.tour-progress span{display:block;height:100%;width:25%;background:#d59a48;transition:width .25s}
+.tour-controls{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.tour-controls button{border:1px solid #a8b6b4;background:transparent;color:white;padding:10px 14px;font-size:11px}.tour-controls button.primary{background:#d59a48;color:#102536;border-color:#d59a48;font-weight:800}
+.tour-demos{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+.tour-demo{display:block;text-decoration:none;background:#173447;border:1px solid #536d78;padding:17px;transition:transform .2s,border-color .2s}
+.tour-demo:hover{transform:translateY(-3px);border-color:#d59a48}.tour-demo b{display:block;color:#e4bd7b;font:22px Georgia,serif;font-weight:400}.tour-demo strong{display:block;color:#fff;font-size:12px;margin:8px 0 4px}.tour-demo span{font-size:10px;color:#c5cfce}
+@media(max-width:760px){.tour-shell{grid-template-columns:1fr}.tour-visual{min-height:245px}.tour-demos{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.tour-progress span,.tour-demo{transition:none}}
+
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap nav">
 <a class="brand" href="#top"><span class="monogram">A·I</span><span><b>AMY AI</b><small>TRANSFORMATION</small></span></a>
 <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">Menu</button>
-<nav class="navlinks" id="navLinks" aria-label="Main navigation"><a href="#studio">Studio</a><a href="#map-explorer">Data map</a><a href="#work">Projects</a><a href="#workflow">Workflow AI</a><a href="#learning-customizer">Learning Experience</a><a href="#lab">Experiment lab</a><a href="#data">Data desk</a><a href="#fieldnotes">Field notes</a><a href="#approach">Approach</a></nav>
+<nav class="navlinks" id="navLinks" aria-label="Main navigation"><a href="#portfolio-tour">Start here</a><a href="#studio">Studio</a><a href="#map-explorer">Data map</a><a href="#work">Projects</a><a href="#workflow">Workflow AI</a><a href="#learning-customizer">Learning Experience</a><a href="#lab">Experiment lab</a><a href="#data">Data desk</a><a href="#fieldnotes">Field notes</a><a href="#approach">Approach</a></nav>
 </div></header>
 <main id="top">
 <section class="hero"><div class="wrap">
 <div class="hero-grid"><div><div class="eyebrow">AMY AI TRANSFORMATION · Research / Experiment / Build</div>
 <h1>Exploring ideas.<br><em>Building possibilities.</em></h1>
 <p class="hero-copy">An independent AI innovation studio exploring public-interest data, applied AI, intelligent workflows and digital products—turning complex questions and repetitive processes into useful experiences.</p>
-<div class="actions"><a class="button primary" href="#work">Explore the work ↗</a><a class="button" href="#approach">How the studio works</a></div></div>
+<div class="actions"><a class="button primary" href="#portfolio-tour">Take the one-minute tour ↗</a><a class="button" href="#work">Explore the projects</a><a class="button" href="#approach">How the studio works</a></div></div>
 <div class="hero-art" aria-label="Original conceptual heat-map visualization of the United States">
 <div class="lab-hero-visual">
 <svg viewBox="0 0 620 390" role="img" aria-label="Stylized futuristic United States heat map with connected data points">
@@ -149,6 +172,21 @@
 </svg></div></div></div>
 <div class="hero-foot"><span><b>01</b> Public-interest research</span><span><b>02</b> Workflow optimization</span><span><b>03</b> Applied AI tools</span><span><b>04</b> Customizable experiences</span></div>
 </div></section>
+
+<section class="tour-section" id="portfolio-tour"><div class="wrap">
+<div class="section-head"><div><div class="kicker">Start here / A one-minute tour</div><h2>See the work in action.</h2></div><p class="intro">A guided introduction for visitors who want the short version first, with direct paths into three interactive demonstrations.</p></div>
+<div class="tour-shell">
+<div class="tour-visual" role="img" aria-label="Animated abstract visualization representing research, design and connected workflows"><div class="tour-orbit"><div class="tour-core" id="tourCore">Ideas<br>to impact</div><span class="tour-node n1">Research</span><span class="tour-node n2">Build</span><span class="tour-node n3">Improve</span></div></div>
+<div class="tour-copy" aria-live="polite"><div><div class="kicker" id="tourLabel">01 / The studio</div><h3 id="tourTitle">A practical approach to transformation.</h3><p id="tourText">Amy AI Transformation is an independent project studio exploring how research, data and AI-assisted development can turn meaningful questions into useful digital experiences.</p></div><div><div class="tour-progress" role="progressbar" aria-label="Tour progress" aria-valuemin="1" aria-valuemax="4" aria-valuenow="1" id="tourProgress"><span id="tourProgressBar"></span></div><div class="tour-controls"><button type="button" class="primary" id="tourNext">Next chapter →</button><button type="button" id="tourRestart">Restart tour</button><span id="tourCount" class="section-note" style="color:#c5cfce">1 of 4</span></div></div></div>
+</div>
+<div class="tour-demos" aria-label="Explore interactive demonstrations">
+<a class="tour-demo" href="#map-explorer"><b>01</b><strong>Explore community geography</strong><span>Try the state selector and see how geographic exploration can work.</span></a>
+<a class="tour-demo" href="#data"><b>02</b><strong>Change a data pattern</strong><span>Switch the illustrative chart and see the explanation update.</span></a>
+<a class="tour-demo" href="#workflow-studio"><b>03</b><strong>Follow an AI workflow</strong><span>Step through intake, research, human review and handoff.</span></a>
+</div>
+<p class="section-note" style="color:#c5cfce">This is an interactive, text-led tour—not a recorded video. A personal video introduction can be added when a real recording or approved voiceover is available.</p>
+</div></section>
+
 <section class="section" id="studio"><div class="wrap">
 <div class="section-head"><div><div class="kicker">The studio / A point of view</div><h2>Curiosity, with a purpose.</h2></div><p class="intro">A working space for independent projects, applied research and experiments in making information and technology more useful.</p></div>
 <div class="studio-intro"><p class="statement">Start with the question. Follow the evidence. Make something people can use.</p><div><p>This studio brings together research, public data, AI-assisted development and digital product thinking. The work is hands-on: investigate a problem, understand the information behind it, prototype an experience, test what works and keep refining.</p><p>Projects are shared as work in progress where appropriate. Their methods, source material, limitations and development status belong with the individual project—not hidden behind a polished presentation.</p></div></div>
@@ -339,6 +377,19 @@ document.querySelectorAll("[data-flow]").forEach(button=>button.addEventListener
 const learnFields=["learnOrg","learnAudience","learnFocus","learnTheme"];
 function updateLearn(){const org=document.getElementById("learnOrg").value.trim()||"Your organization",aud=document.getElementById("learnAudience").value,focus=document.getElementById("learnFocus").value,theme=document.getElementById("learnTheme").value,box=document.getElementById("learnPreview");box.querySelector("small").textContent=org.toUpperCase();box.querySelector("h3").textContent=focus==="Budgeting and everyday choices"?"Choices shape a budget.":focus==="Career pathways and wages"?"Explore work and wages.":focus==="Unexpected expenses"?"Plans meet the unexpected.":"Opportunity has many influences.";box.querySelector("p").textContent=aud+" explore "+focus.toLowerCase()+" through guided scenarios.";box.style.borderTopColor=theme==="green"?"#47766f":theme==="clay"?"#b95f50":"#d59a48";}
 learnFields.forEach(id=>document.getElementById(id).addEventListener(id==="learnOrg"?"input":"change",updateLearn));
+
+
+/* One-minute guided portfolio tour */
+const tourChapters=[
+{label:"01 / The studio",title:"A practical approach to transformation.",text:"Amy AI Transformation is an independent project studio exploring how research, data and AI-assisted development can turn meaningful questions into useful digital experiences.",core:"Ideas\\nto impact"},
+{label:"02 / Public-interest data",title:"Make complex information easier to understand.",text:"Zip Lens explores community-level economic conditions using public data, with attention to sources, definitions, geography and uncertainty.",core:"Data\\nwith context"},
+{label:"03 / Learning and opportunity",title:"Turn big questions into experiences people can use.",text:"Same Job, Different Odds explores how choices and circumstances shape financial decisions and economic mobility through an educational experience.",core:"Learn\\nby exploring"},
+{label:"04 / Workflow innovation",title:"Use AI thoughtfully. Keep people in control.",text:"The workflow demonstration shows how AI can help organize and prepare work while people review evidence, handle exceptions and approve important actions.",core:"Human\\n+ AI"}
+];
+let tourIndex=0;
+function renderTour(){const c=tourChapters[tourIndex];document.getElementById("tourLabel").textContent=c.label;document.getElementById("tourTitle").textContent=c.title;document.getElementById("tourText").textContent=c.text;document.getElementById("tourCore").innerHTML=c.core.replace("\\n","<br>");document.getElementById("tourProgressBar").style.width=((tourIndex+1)*25)+"%";document.getElementById("tourProgress").setAttribute("aria-valuenow",String(tourIndex+1));document.getElementById("tourCount").textContent=(tourIndex+1)+" of 4";document.getElementById("tourNext").textContent=tourIndex===3?"Back to beginning ↺":"Next chapter →";}
+document.getElementById("tourNext").addEventListener("click",()=>{tourIndex=(tourIndex+1)%tourChapters.length;renderTour();});
+document.getElementById("tourRestart").addEventListener("click",()=>{tourIndex=0;renderTour();});
 
 </script>
 </body></html>
