@@ -19,13 +19,44 @@
 @media(max-width:850px){.hero-grid{grid-template-columns:1fr .65fr;gap:20px}.project-grid{grid-template-columns:1fr 1fr}.lab-layout,.data-layout,.notebook-grid,.process,.studio-intro{grid-template-columns:1fr;gap:25px}.section-head{display:block}.section-head .intro{margin-top:12px}}
 @media(max-width:650px){.wrap{width:min(100% - 34px,1180px)}.nav{height:auto;min-height:68px;flex-wrap:wrap;padding:10px 0}.nav-toggle{display:block}.navlinks{display:none;order:3;width:100%;padding:8px 0 12px;gap:16px;flex-wrap:wrap}.navlinks.open{display:flex}.hero{padding:62px 0 38px}.hero-grid{grid-template-columns:1fr}.hero-art{min-height:245px}.orbit{width:235px}.orbit-core{width:88px;height:88px;font-size:17px}.hero-foot{margin-top:35px}.section{padding:58px 0}.project-grid{grid-template-columns:1fr}.project.secondary .project-visual{height:210px}.lab-grid{grid-template-columns:1fr}.principle-row{grid-template-columns:1fr}.process-steps{grid-template-columns:repeat(2,1fr);row-gap:18px}.cta-inner,.footer-inner{align-items:flex-start;flex-direction:column}.viz{padding:15px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+/* Interactive portfolio map */
+.map-section{background:#f3efe5;border-block:1px solid var(--line)}
+.map-explorer{display:grid;grid-template-columns:1.25fr .75fr;gap:22px;align-items:stretch}
+.map-board{background:#fffefa;border:1px solid var(--line);padding:22px;min-width:0}
+.map-toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-bottom:18px}
+.map-toolbar label{font-size:10px;color:#5c6969;display:flex;gap:8px;align-items:center}
+.map-toolbar select,.map-toolbar input{font:inherit;font-size:11px;border:1px solid #c9c3b8;background:#fffefa;color:var(--navy);padding:9px 10px;max-width:100%}
+.state-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-template-rows:repeat(8,36px);gap:5px;min-width:0}
+.state-tile{border:1px solid #b8c8bb;background:#e5ece5;color:#24473f;font-size:10px;font-weight:800;padding:0;min-width:0;transition:background .15s,border-color .15s,transform .15s}
+.state-tile:hover{background:#d2dfd4;transform:translateY(-2px)}
+.state-tile[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:white;box-shadow:0 0 0 2px var(--amber)}
+.state-tile[hidden]{display:none}
+.map-extras{display:flex;gap:7px;margin-top:12px;flex-wrap:wrap}
+.map-extras button{border:1px solid #b8c8bb;background:#edf1eb;color:#24473f;padding:7px 10px;font-size:10px}
+.map-extras button[aria-pressed=true]{background:var(--navy);color:white}
+.map-aside{background:var(--navy);color:#f8f3e9;padding:25px;display:flex;flex-direction:column;justify-content:space-between}
+.map-aside .kicker{color:var(--amber)}
+.map-aside h3{font:32px/1.1 var(--serif);font-weight:400;margin:12px 0}
+.map-aside p{font-size:12px;color:#cbd4d0}
+.map-selection{border-top:1px solid #ffffff35;margin-top:20px;padding-top:17px}
+.map-selection strong{display:block;font:24px var(--serif);font-weight:400}
+.map-selection span{font-size:10px;color:#cbd4d0}
+.map-disclaimer{margin-top:14px;padding:12px 14px;border-left:3px solid var(--amber);background:#20394b;color:#dce2dc;font-size:10px}
+.map-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+.map-actions a,.map-actions button{border:1px solid #aebbb7;background:transparent;color:white;padding:10px 12px;text-decoration:none;font-size:10px}
+.map-actions a.primary{background:var(--amber);border-color:var(--amber);color:var(--navy);font-weight:800}
+.map-status{font-size:10px;color:#5d6b6b;margin:10px 0 0}
+@media(max-width:850px){.map-explorer{grid-template-columns:1fr}.state-grid{grid-template-rows:repeat(8,32px)}}
+@media(max-width:520px){.map-board{padding:12px}.state-grid{grid-template-rows:repeat(8,26px);gap:3px}.state-tile{font-size:8px}.map-aside{padding:20px}}
+
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap nav">
 <a class="brand" href="#top"><span class="monogram">A·I</span><span><b>AMY AI</b><small>TRANSFORMATION STUDIO</small></span></a>
 <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">Menu</button>
-<nav class="navlinks" id="navLinks" aria-label="Main navigation"><a href="#studio">Studio</a><a href="#work">Projects</a><a href="#lab">Experiment lab</a><a href="#data">Data desk</a><a href="#fieldnotes">Field notes</a><a href="#approach">Approach</a></nav>
+<nav class="navlinks" id="navLinks" aria-label="Main navigation"><a href="#studio">Studio</a><a href="#map-explorer">Data map</a><a href="#work">Projects</a><a href="#lab">Experiment lab</a><a href="#data">Data desk</a><a href="#fieldnotes">Field notes</a><a href="#approach">Approach</a></nav>
 </div></header>
 <main id="top">
 <section class="hero"><div class="wrap">
@@ -41,6 +72,29 @@
 <div class="studio-intro"><p class="statement">Start with the question. Follow the evidence. Make something people can use.</p><div><p>This studio brings together research, public data, AI-assisted development and digital product thinking. The work is hands-on: investigate a problem, understand the information behind it, prototype an experience, test what works and keep refining.</p><p>Projects are shared as work in progress where appropriate. Their methods, source material, limitations and development status belong with the individual project—not hidden behind a polished presentation.</p></div></div>
 <div class="principle-row"><div class="principle"><b>Evidence before assertion</b><p>Sources, context and uncertainty should be visible.</p></div><div class="principle"><b>Useful before impressive</b><p>Technology should help someone understand, decide or act.</p></div><div class="principle"><b>Iteration is part of the work</b><p>Prototypes improve through testing, critique and revision.</p></div></div>
 </div></section>
+
+<section class="section map-section" id="map-explorer"><div class="wrap">
+<div class="section-head"><div><div class="kicker">Data in place / Interactive concept</div><h2>Explore the country, one place at a time.</h2></div><p class="intro">A portfolio demonstration of how geography can become an entry point to public-interest data. Choose a state to explore the interaction pattern that could connect national context to local questions.</p></div>
+<div class="map-explorer">
+<div class="map-board">
+<div class="map-toolbar">
+<label for="stateSearch">Find a state <input id="stateSearch" type="search" placeholder="Search state…" autocomplete="off"></label>
+<label for="regionFilter">Region <select id="regionFilter"><option value="all">All regions</option><option value="Northeast">Northeast</option><option value="Midwest">Midwest</option><option value="South">South</option><option value="West">West</option></select></label>
+</div>
+<div class="state-grid" id="stateGrid" role="group" aria-label="Schematic United States state tile map">
+</div>
+<div class="map-extras" aria-label="Additional state selections"><button type="button" data-extra="AK" aria-pressed="false">Alaska</button><button type="button" data-extra="HI" aria-pressed="false">Hawaii</button><button type="button" data-extra="DC" aria-pressed="false">District of Columbia</button></div>
+<p class="map-status" id="mapStatus" aria-live="polite">Select a state to see the interaction preview. The tile layout is schematic, not a boundary-accurate map.</p>
+</div>
+<aside class="map-aside">
+<div><div class="kicker">Selected geography / Portfolio preview</div><h3 id="selectedStateTitle">Start with a place.</h3><p id="selectedStateCopy">A visitor could move from a national view to a state, then into ZIP Code Tabulation Areas and the underlying public-data sources.</p>
+<div class="map-selection"><strong id="selectedRegion">United States</strong><span id="selectedMeta">Choose any state tile to begin</span></div>
+<div class="map-disclaimer"><b>Demonstration only.</b> This portfolio interaction does not display poverty rates or ACS estimates. No sample figures are presented as real data. The live Zip Lens project remains the source for its current data and methods.</div></div>
+<div class="map-actions"><a class="primary" href="https://amy-ai-transformation.github.io/zip-lens/" target="_blank" rel="noopener">Explore live Zip Lens ↗</a><a href="https://github.com/amy-ai-transformation/zip-lens" target="_blank" rel="noopener">Methods & source ↗</a></div>
+</aside>
+</div>
+</div></section>
+
 <section class="section work" id="work"><div class="wrap">
 <div class="section-head"><div><div class="kicker">Selected work / 01—02</div><h2>Projects with a question behind them.</h2></div><p class="intro">Two independent projects exploring public data, economic opportunity, interactive learning and the design of accessible digital experiences.</p></div>
 <div class="project-grid">
@@ -102,5 +156,32 @@ const patterns={
 };
 const xs=[50,125,200,275,350,425,500];
 document.querySelectorAll('[data-pattern]').forEach(b=>b.addEventListener('click',()=>{const p=patterns[b.dataset.pattern],line=p.y.map((y,i)=>xs[i]+' '+y).join(' L');document.getElementById('chartLine').setAttribute('d','M'+line);document.getElementById('chartArea').setAttribute('d','M'+line+' L500 190 L50 190Z');document.getElementById('chartDots').innerHTML=p.y.map((y,i)=>'<circle cx="'+xs[i]+'" cy="'+y+'" r="5"/>').join('');document.getElementById('chartCaption').textContent=p.caption;document.querySelectorAll('[data-pattern]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));}));
+
+const stateRows=[
+["WA","Washington","West",1,1],["MT","Montana","West",3,1],["ND","North Dakota","Midwest",5,1],["MN","Minnesota","Midwest",6,1],["WI","Wisconsin","Midwest",7,2],["MI","Michigan","Midwest",8,2],["VT","Vermont","Northeast",10,1],["NH","New Hampshire","Northeast",11,1],["ME","Maine","Northeast",12,1],
+["OR","Oregon","West",1,2],["ID","Idaho","West",2,2],["SD","South Dakota","Midwest",5,2],["IA","Iowa","Midwest",6,2],["IL","Illinois","Midwest",7,3],["IN","Indiana","Midwest",8,3],["OH","Ohio","Midwest",9,3],["NY","New York","Northeast",10,2],["MA","Massachusetts","Northeast",11,2],
+["CA","California","West",1,3],["NV","Nevada","West",2,3],["WY","Wyoming","West",3,3],["NE","Nebraska","Midwest",5,3],["MO","Missouri","Midwest",6,4],["KY","Kentucky","South",7,5],["WV","West Virginia","South",8,4],["PA","Pennsylvania","Northeast",9,4],["NJ","New Jersey","Northeast",10,3],["CT","Connecticut","Northeast",11,3],["RI","Rhode Island","Northeast",12,3],
+["AZ","Arizona","West",2,4],["UT","Utah","West",3,4],["CO","Colorado","West",4,4],["KS","Kansas","Midwest",5,4],["AR","Arkansas","South",6,5],["TN","Tennessee","South",7,6],["VA","Virginia","South",9,5],["MD","Maryland","South",10,5],["DE","Delaware","South",11,4],
+["NM","New Mexico","West",3,5],["OK","Oklahoma","South",5,5],["LA","Louisiana","South",6,6],["MS","Mississippi","South",7,7],["AL","Alabama","South",8,7],["NC","North Carolina","South",9,6],["SC","South Carolina","South",10,6],
+["TX","Texas","South",4,6],["GA","Georgia","South",9,7],["FL","Florida","South",10,8]
+];
+const stateGrid=document.getElementById('stateGrid'),stateSearch=document.getElementById('stateSearch'),regionFilter=document.getElementById('regionFilter'),mapStatus=document.getElementById('mapStatus');
+let selectedState=null;
+function selectState(state){
+ selectedState=state;
+ document.querySelectorAll('.state-tile,[data-extra]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.state===state||b.dataset.extra===state)));
+ const item=stateRows.find(s=>s[0]===state),extra={AK:['Alaska','West'],HI:['Hawaii','West'],DC:['District of Columbia','South']}[state];
+ const name=item?item[1]:extra[0],region=item?item[2]:extra[1];
+ document.getElementById('selectedStateTitle').textContent=name;
+ document.getElementById('selectedRegion').textContent=region+' · '+name;
+ document.getElementById('selectedMeta').textContent='Geography selected · portfolio interaction preview';
+ document.getElementById('selectedStateCopy').textContent='This selection demonstrates a possible path from '+name+' to county and ZIP Code Tabulation Area context, source notes, estimate definitions and uncertainty in a future data experience.';
+ mapStatus.textContent=name+' selected. This is a navigation and interaction demonstration, not a poverty estimate.';
+}
+stateRows.forEach(s=>{const b=document.createElement('button');b.type='button';b.className='state-tile';b.textContent=s[0];b.title=s[1];b.setAttribute('aria-label',s[1]);b.setAttribute('aria-pressed','false');b.dataset.state=s[0];b.dataset.region=s[2];b.style.gridColumn=s[3];b.style.gridRow=s[4];b.addEventListener('click',()=>selectState(s[0]));stateGrid.appendChild(b);});
+function filterStates(){const q=stateSearch.value.trim().toLowerCase(),region=regionFilter.value;let shown=0;document.querySelectorAll('.state-tile').forEach(b=>{const s=stateRows.find(x=>x[0]===b.dataset.state),show=(!q||s[1].toLowerCase().includes(q)||s[0].toLowerCase().includes(q))&&(region==='all'||s[2]===region);b.hidden=!show;if(show)shown++;});mapStatus.textContent=shown+' state'+(shown===1?'':'s')+' shown. Select a tile to explore the preview.';}
+stateSearch.addEventListener('input',filterStates);regionFilter.addEventListener('change',filterStates);
+document.querySelectorAll('[data-extra]').forEach(b=>b.addEventListener('click',()=>selectState(b.dataset.extra)));
+
 </script>
 </body></html>
