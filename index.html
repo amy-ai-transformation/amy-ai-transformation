@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#172d40">
-<meta name="description" content="Amy AI Transformation — the independent AI and innovation practice of Amy Smith, exploring public-interest research, applied AI, data and interactive digital products.">
-<title>Amy AI Transformation | Amy Smith</title>
+<meta name="description" content="Amy AI Innovation Lab — an independent studio exploring public-interest research, applied AI, intelligent workflows, automation and customizable digital learning experiences.">
+<title>Amy AI Innovation Lab | Amy Smith</title>
 <style>
 :root{--navy:#172d40;--deep:#102536;--ink:#203747;--paper:#f3efe5;--white:#fffefa;--green:#47766f;--amber:#d59a48;--clay:#b95f50;--muted:#68766f;--line:#d9d2c5;--serif:Georgia,'Times New Roman',serif;--sans:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.65}a{color:inherit}button,input{font:inherit}button{cursor:pointer}.wrap{width:min(1180px,calc(100% - 48px));margin:auto}.top{position:sticky;top:0;z-index:20;background:#12283a;color:#f8f3e9;border-bottom:1px solid #ffffff20}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.monogram{width:38px;height:38px;border:1px solid #b89a68;color:var(--amber);display:grid;place-items:center;font:24px var(--serif)}.brand b{display:block;font-size:11px;letter-spacing:.17em}.brand small{display:block;color:#c6c8c1;font-size:9px;letter-spacing:.17em}.navlinks{display:flex;align-items:center;gap:24px}.navlinks a{font-size:11px;color:#e2dfd5;text-decoration:none}.navlinks a:hover{color:var(--amber)}.nav-toggle{display:none;background:transparent;color:white;border:1px solid #71808a;padding:8px 11px}
@@ -50,22 +50,71 @@
 @media(max-width:850px){.map-explorer{grid-template-columns:1fr}.state-grid{grid-template-rows:repeat(8,32px)}}
 @media(max-width:520px){.map-board{padding:12px}.state-grid{grid-template-rows:repeat(8,26px);gap:3px}.state-tile{font-size:8px}.map-aside{padding:20px}}
 
+
+/* Innovation Lab expansion */
+.lab-hero-visual{width:100%;max-width:540px;border:1px solid #597482;background:#071a2a;box-shadow:0 24px 60px #06111d80;overflow:hidden}
+.lab-hero-visual svg{display:block;width:100%;height:auto}
+.workflow-section{background:#e8e3d8;border-block:1px solid var(--line)}
+.workflow-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.workflow-card{background:#fffefa;border:1px solid var(--line);padding:22px;min-height:220px}
+.workflow-card .icon{font-size:23px;color:var(--green)}
+.workflow-card h3{font:25px var(--serif);font-weight:400;color:var(--navy);margin:12px 0 7px}
+.workflow-card p{font-size:12px;color:#5c6969}
+.workflow-flow{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin-top:24px}
+.workflow-flow span{background:var(--navy);color:#fff;padding:8px 11px;font-size:10px;letter-spacing:.04em}
+.workflow-flow i{font-style:normal;color:var(--green);font-weight:800}
+.finlearn{background:#f8f5ed;border-block:1px solid var(--line)}
+.finlearn-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}
+.finlearn-panel{background:#172d40;color:#f8f3e9;padding:28px}
+.finlearn-panel h3{font:34px var(--serif);font-weight:400;margin:8px 0}
+.finlearn-panel p{font-size:12px;color:#d2dad5}
+.finlearn-options{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.finlearn-option{background:#fffefa;border:1px solid var(--line);padding:16px}
+.finlearn-option b{font:20px var(--serif);font-weight:400;color:var(--navy)}
+.finlearn-option p{font-size:11px;color:#63706d;margin:6px 0 0}
+@media(max-width:850px){.workflow-grid{grid-template-columns:1fr 1fr}.finlearn-grid{grid-template-columns:1fr}}
+@media(max-width:600px){.workflow-grid,.finlearn-options{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap nav">
-<a class="brand" href="#top"><span class="monogram">A·I</span><span><b>AMY AI</b><small>TRANSFORMATION STUDIO</small></span></a>
+<a class="brand" href="#top"><span class="monogram">A·I</span><span><b>AMY AI</b><small>INNOVATION LAB</small></span></a>
 <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">Menu</button>
-<nav class="navlinks" id="navLinks" aria-label="Main navigation"><a href="#studio">Studio</a><a href="#map-explorer">Data map</a><a href="#work">Projects</a><a href="#lab">Experiment lab</a><a href="#data">Data desk</a><a href="#fieldnotes">Field notes</a><a href="#approach">Approach</a></nav>
+<nav class="navlinks" id="navLinks" aria-label="Main navigation"><a href="#studio">Studio</a><a href="#map-explorer">Data map</a><a href="#work">Projects</a><a href="#workflow">Workflow AI</a><a href="#finlearn">FinLearn</a><a href="#lab">Experiment lab</a><a href="#data">Data desk</a><a href="#fieldnotes">Field notes</a><a href="#approach">Approach</a></nav>
 </div></header>
 <main id="top">
 <section class="hero"><div class="wrap">
-<div class="hero-grid"><div><div class="eyebrow">AMY AI TRANSFORMATION · Research / Experiment / Build</div>
+<div class="hero-grid"><div><div class="eyebrow">AMY AI INNOVATION LAB · Research / Experiment / Build</div>
 <h1>Exploring ideas.<br><em>Building possibilities.</em></h1>
-<p class="hero-copy">An independent AI & Innovation Studio exploring how public information, emerging technology and thoughtful design can help people understand complex questions—and do something useful with what they learn.</p>
+<p class="hero-copy">An independent AI innovation studio exploring public-interest data, applied AI, intelligent workflows and digital products—turning complex questions and repetitive processes into useful experiences.</p>
 <div class="actions"><a class="button primary" href="#work">Explore the work ↗</a><a class="button" href="#approach">How the studio works</a></div></div>
-<div class="hero-art" aria-label="Studio model: research, experimentation and making"><div class="orbit"><div class="orbit-core">Ideas<br>into<br>practice</div><span class="orbit-label one">Research</span><span class="orbit-label two">Build</span><span class="orbit-label three">Experiment</span></div></div></div>
-<div class="hero-foot"><span><b>01</b> Public-interest research</span><span><b>02</b> AI experimentation</span><span><b>03</b> Interactive products</span><span><b>04</b> Continuous learning</span></div>
+<div class="hero-art" aria-label="Original conceptual heat-map visualization of the United States">
+<div class="lab-hero-visual">
+<svg viewBox="0 0 620 390" role="img" aria-label="Stylized futuristic United States heat map with connected data points">
+<defs>
+<radialGradient id="glow"><stop stop-color="#19c5d7" stop-opacity=".5"/><stop offset="1" stop-color="#19c5d7" stop-opacity="0"/></radialGradient>
+<linearGradient id="heat" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#16b8c7"/><stop offset=".48" stop-color="#d49b45"/><stop offset="1" stop-color="#ed6944"/></linearGradient>
+<pattern id="cells" width="13" height="13" patternUnits="userSpaceOnUse"><path d="M1 1h10v10H1z" fill="none" stroke="#a7e4e4" stroke-opacity=".28" stroke-width=".7"/></pattern>
+<filter id="blur"><feGaussianBlur stdDeviation="13"/></filter>
+</defs>
+<rect width="620" height="390" fill="#071a2a"/>
+<circle cx="160" cy="110" r="120" fill="url(#glow)"/><circle cx="490" cy="260" r="140" fill="url(#glow)"/>
+<g fill="none" stroke="#1b8da7" stroke-opacity=".45"><path d="M0 85Q220 20 620 90M0 290Q260 210 620 300M45 0Q100 190 45 390M560 0Q480 180 580 390"/></g>
+<g transform="translate(52 55)">
+<path d="M42 55l48-20 34 10 27-12 29 15 32-4 28 15 29-5 26 13 29-3 21 16 24-2 14 18 22-4 16 22 20-2 12 24-14 20-20 7-8 23-22 9-10 30-27 8-9 29-25 13-12 34-23-5-15-28-22-4-18-18-24 0-15-15-29 4-18-18-23 3-14-21-30 2-15-17-26 1-14-19-25 3-15-19-22 1-17-20-21 1-13-17-20 4-9-19z" fill="#0e5668" stroke="#8bd9df" stroke-width="2"/>
+<path d="M42 55l48-20 34 10 27-12 29 15 32-4 28 15 29-5 26 13 29-3 21 16 24-2 14 18 22-4 16 22 20-2 12 24-14 20-20 7-8 23-22 9-10 30-27 8-9 29-25 13-12 34-23-5-15-28-22-4-18-18-24 0-15-15-29 4-18-18-23 3-14-21-30 2-15-17-26 1-14-19-25 3-15-19-22 1-17-20-21 1-13-17-20 4-9-19z" fill="url(#heat)" opacity=".76"/>
+<path d="M42 55l48-20 34 10 27-12 29 15 32-4 28 15 29-5 26 13 29-3 21 16 24-2 14 18 22-4 16 22 20-2 12 24-14 20-20 7-8 23-22 9-10 30-27 8-9 29-25 13-12 34-23-5-15-28-22-4-18-18-24 0-15-15-29 4-18-18-23 3-14-21-30 2-15-17-26 1-14-19-25 3-15-19-22 1-17-20-21 1-13-17-20 4-9-19z" fill="url(#cells)"/>
+<g fill="none" stroke="#e6b65d" stroke-width="1.2" opacity=".8"><path d="M90 35l12 280M145 30l9 295M202 40l8 285M260 52l3 275M320 55l2 260M375 72l-4 230M425 100l-15 180M35 110l470 35M25 165l480 5M45 220l425-15"/></g>
+<g fill="#ffb74d"><circle cx="75" cy="80" r="5"/><circle cx="145" cy="140" r="4"/><circle cx="260" cy="180" r="5"/><circle cx="365" cy="145" r="5"/><circle cx="425" cy="210" r="6"/><circle cx="470" cy="165" r="4"/></g>
+<g fill="#48e0e4"><circle cx="185" cy="85" r="4"/><circle cx="305" cy="110" r="4"/><circle cx="340" cy="240" r="4"/><circle cx="105" cy="245" r="4"/></g>
+</g>
+<g fill="none" stroke="#24c5d4" stroke-width="1" opacity=".7"><path d="M90 315Q180 230 270 250T530 95M105 70Q280 5 500 55M170 350Q360 280 575 330"/></g>
+<g fill="#f4b65d"><circle cx="90" cy="315" r="3"/><circle cx="270" cy="250" r="3"/><circle cx="530" cy="95" r="4"/><circle cx="500" cy="55" r="3"/><circle cx="575" cy="330" r="3"/></g>
+<text x="24" y="27" fill="#d7e9e5" font-size="10" letter-spacing="2">NATIONAL DATA OBSERVATORY / CONCEPT</text>
+<text x="24" y="370" fill="#8fb9ba" font-size="9" letter-spacing="1.5">GEOGRAPHY · SIGNALS · CONNECTIONS</text>
+</svg></div></div></div>
+<div class="hero-foot"><span><b>01</b> Public-interest research</span><span><b>02</b> Workflow optimization</span><span><b>03</b> Applied AI tools</span><span><b>04</b> Customizable experiences</span></div>
 </div></section>
 <section class="section" id="studio"><div class="wrap">
 <div class="section-head"><div><div class="kicker">The studio / A point of view</div><h2>Curiosity, with a purpose.</h2></div><p class="intro">A working space for independent projects, applied research and experiments in making information and technology more useful.</p></div>
@@ -107,6 +156,26 @@
 <details class="project-details"><summary>Open the project brief</summary><div class="detail-body"><b>The question</b><p>Why can two people doing similar work experience very different financial realities?</p><b>What is included</b><ul><li>An interactive budget sandbox for exploring trade-offs.</li><li>A learning experience designed for grades 6–12.</li><li>Dashboards drawing on Census and Bureau of Labor Statistics figures.</li></ul><b>Purpose</b><p>Make economic mobility concepts easier to discuss through scenarios and data.</p></div></details>
 <div class="project-links"><a href="https://amy-ai-transformation.github.io/Same-Job-Different-Odds/" target="_blank" rel="noopener">Open live project ↗</a></div></div></article>
 </div></div></section>
+
+<section class="section workflow-section" id="workflow"><div class="wrap">
+<div class="section-head"><div><div class="kicker">Workflow intelligence / Process innovation</div><h2>Make work flow better.</h2></div><p class="intro">Exploring how AI, automation and thoughtful process design can reduce friction across an entire workflow—not just automate an isolated task.</p></div>
+<div class="workflow-grid">
+<article class="workflow-card"><div class="icon">↗</div><h3>Process optimization</h3><p>Map how work moves, identify bottlenecks and duplicated effort, and redesign the process around better outcomes.</p></article>
+<article class="workflow-card"><div class="icon">⇄</div><h3>Intelligent handoffs</h3><p>Explore the transitions between people, teams, applications and AI agents—with clear ownership, context and verification.</p></article>
+<article class="workflow-card"><div class="icon">✳</div><h3>AI-assisted automation</h3><p>Prototype multi-step workflows that use tools and agents to carry work forward while keeping human review where it matters.</p></article>
+</div>
+<div class="workflow-flow" aria-label="Illustrative workflow sequence"><span>Intake</span><i>→</i><span>Understand</span><i>→</i><span>Route</span><i>→</i><span>AI + human work</span><i>→</i><span>Verify</span><i>→</i><span>Handoff</span></div>
+</div></section>
+<section class="section finlearn" id="finlearn"><div class="wrap">
+<div class="section-head"><div><div class="kicker">Customizable learning experiences / FinLearn concept</div><h2>Make learning adaptable.</h2></div><p class="intro">A potential customization kit inspired by Same Job, Different Odds: configurable learning experiences that organizations can adapt to their audience, goals and subject matter.</p></div>
+<div class="finlearn-grid">
+<div class="finlearn-panel"><div class="kicker">FINLEARN / CONCEPT</div><h3>Learning that fits the people using it.</h3><p>A flexible foundation for scenario-based learning, financial decision-making and practical education. The concept can be tailored with different content, branding, scenarios and learning objectives.</p><p><b>Customization concept—not a launched product or confirmed service offering.</b></p></div>
+<div class="finlearn-options">
+<div class="finlearn-option"><b>Audience</b><p>Students, employees, community groups or program participants.</p></div>
+<div class="finlearn-option"><b>Scenarios</b><p>Budgets, career choices, household decisions and real-world trade-offs.</p></div>
+<div class="finlearn-option"><b>Brand & content</b><p>Organization-specific language, visual identity and learning material.</p></div>
+<div class="finlearn-option"><b>Insights</b><p>Progress, reflection prompts and learning outcomes appropriate to the program.</p></div>
+</div></div></div></section>
 <section class="section lab" id="lab"><div class="wrap">
 <div class="section-head"><div><div class="kicker">The workbench / Open explorations</div><h2>Ideas in motion.</h2></div><p class="intro">A searchable field of questions and methods being explored across AI, research and digital product design.</p></div>
 <div class="lab-layout"><aside class="lab-aside"><div class="kicker">How to use this space</div><p>Explore the themes, search for a topic or narrow the collection by area. These are areas of inquiry—not claims that every experiment is a finished product.</p><div class="note">The studio is a practice of learning in public: prototypes and explorations are identified as such, and project-specific facts stay with their source projects.</div></aside>
@@ -133,7 +202,7 @@
 <section class="section" id="approach"><div class="wrap"><div class="process"><div><div class="kicker">The studio method</div><h2>Question first.<br>Build with purpose.</h2></div><div><p class="intro">The process is intentionally iterative. Each stage should produce something that can be examined, challenged and improved.</p><div class="process-steps"><div class="process-step"><b>01</b><span>Frame the question</span></div><div class="process-step"><b>02</b><span>Research the evidence</span></div><div class="process-step"><b>03</b><span>Prototype a response</span></div><div class="process-step"><b>04</b><span>Build and test</span></div><div class="process-step"><b>05</b><span>Refine and document</span></div></div></div></div></div></section>
 <section class="cta"><div class="wrap cta-inner"><div><div class="kicker">Continue the conversation</div><h2>Good questions lead somewhere.</h2><p>Explore the projects, follow the experiments or connect about research, implementation and thoughtful uses of technology.</p></div><div class="actions"><a class="button primary" href="https://www.linkedin.com/in/amy-smithfl2026" target="_blank" rel="noopener">Connect on LinkedIn ↗</a><a class="button" href="https://github.com/amy-ai-transformation" target="_blank" rel="noopener">View GitHub ↗</a></div></div></section>
 </main>
-<footer class="footer"><div class="wrap"><div class="footer-inner"><div><strong>Amy AI Transformation</strong><p>An independent AI and innovation practice by Amy Smith. Research, experimentation and ideas made tangible.</p></div><div><a href="https://github.com/amy-ai-transformation" target="_blank" rel="noopener">GitHub ↗</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/amy-smithfl2026" target="_blank" rel="noopener">LinkedIn ↗</a></div></div><div class="fineprint">© 2026 Amy Smith · Amy AI Transformation. Independent projects. Project-specific documentation remains the source of truth for status, methods, data sources and licensing. No endorsement by referenced public agencies or organizations is implied.</div></div></footer>
+<footer class="footer"><div class="wrap"><div class="footer-inner"><div><strong>Amy AI Innovation Lab</strong><p>An independent AI innovation studio by Amy Smith: research, workflow innovation, applied AI and digital products.</p></div><div><a href="https://github.com/amy-ai-transformation" target="_blank" rel="noopener">GitHub ↗</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/amy-smithfl2026" target="_blank" rel="noopener">LinkedIn ↗</a></div></div><div class="fineprint">© 2026 Amy Smith · Amy AI Transformation. Independent projects. Project-specific documentation remains the source of truth for status, methods, data sources and licensing. No endorsement by referenced public agencies or organizations is implied.</div></div></footer>
 <script>
 const navToggle=document.getElementById('navToggle'),navLinks=document.getElementById('navLinks');
 navToggle.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');navToggle.setAttribute('aria-expanded',String(open));});
