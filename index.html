@@ -109,6 +109,12 @@
 @media(max-width:520px){.tool-grid,.case-grid,.milestone-grid{grid-template-columns:1fr}.added-section{padding:55px 0}}
 
 
+/* Make tour playback unmistakable */
+.tour-status{display:block;flex-basis:100%;font-size:10px;letter-spacing:.08em;color:#d9b77f;min-height:18px}
+.tour-visual.is-playing .tour-orbit{animation-duration:2.4s}
+.tour-visual.is-playing .tour-node{animation-duration:.8s}
+.tour-visual.is-playing .tour-core{box-shadow:0 0 28px #d59a48aa}
+.tour-visual.is-playing:after{content:"PLAYING";position:absolute;right:14px;top:14px;padding:6px 9px;border:1px solid #d59a48;background:#102536;color:#f8f3e9;font-size:9px;letter-spacing:.16em}
 /* 60-second motion-led studio reel */
 .tour-visual{isolation:isolate}
 .tour-visual:before{content:"";position:absolute;inset:-35%;z-index:-1;background:conic-gradient(from 0deg,transparent,#48b9b0aa,transparent,#d59a4880,transparent);opacity:.45;animation:reelSpin 24s linear infinite}
@@ -163,7 +169,7 @@
 <div class="hero-grid"><div><div class="eyebrow">AMY AI TRANSFORMATION · Research / Experiment / Build</div>
 <h1>Exploring ideas.<br><em>Building possibilities.</em></h1>
 <p class="hero-copy">An independent AI innovation studio exploring public-interest data, applied AI, intelligent workflows and digital products—turning complex questions and repetitive processes into useful experiences.</p>
-<div class="actions"><a class="button primary" href="#portfolio-tour">Take the one-minute tour ↗</a><a class="button" href="#work">Explore the projects</a><a class="button" href="#approach">How the studio works</a></div></div>
+<div class="actions"><a class="button primary" href="#portfolio-tour" id="startTourLink">▶ Play the one-minute tour</a><a class="button" href="#work">Explore the projects</a><a class="button" href="#approach">How the studio works</a></div></div>
 <div class="hero-art" aria-label="Original conceptual heat-map visualization of the United States">
 <div class="lab-hero-visual">
 <svg viewBox="0 0 620 390" role="img" aria-label="Stylized futuristic United States heat map with connected data points">
@@ -196,7 +202,7 @@
 <div class="section-head"><div><div class="kicker">Start here / A one-minute tour</div><h2>See the work in action.</h2></div><p class="intro">A motion-led, one-minute introduction with four short chapters and direct paths into three hands-on demonstrations.</p></div>
 <div class="tour-shell">
 <div class="tour-visual" id="tourVisual" data-scene="studio" role="img" aria-label="Animated motion graphic representing research, data and human-centered AI workflows"><div class="tour-orbit"><div class="tour-core" id="tourCore">Ideas<br>to impact</div><span class="tour-node n1">Research</span><span class="tour-node n2">Build</span><span class="tour-node n3">Improve</span></div><div class="tour-visual-caption">AMY AI TRANSFORMATION <span>·</span> STUDIO REEL</div></div>
-<div class="tour-copy"><div><div class="kicker" id="tourLabel">01 / The studio</div><h3 id="tourTitle">A practical approach to transformation.</h3><p id="tourText" aria-live="polite">Amy AI Transformation is an independent project studio exploring how research, data and AI-assisted development can turn meaningful questions into useful digital experiences.</p></div><div><div class="tour-progress" role="progressbar" aria-label="60-second tour progress" aria-valuemin="0" aria-valuemax="60" aria-valuenow="0" id="tourProgress"><span id="tourProgressBar"></span></div><div class="tour-controls"><button type="button" class="primary" id="tourPlay" aria-pressed="false">▶ Play 60-second tour</button><button type="button" id="tourNext">Next chapter →</button><button type="button" id="tourRestart">Restart</button><span id="tourCount" class="section-note" style="color:#c5cfce">1 of 4 · 00:00</span></div></div></div>
+<div class="tour-copy"><div><div class="kicker" id="tourLabel">01 / The studio</div><h3 id="tourTitle">A practical approach to transformation.</h3><p id="tourText" aria-live="polite">Amy AI Transformation is an independent project studio exploring how research, data and AI-assisted development can turn meaningful questions into useful digital experiences.</p></div><div><div class="tour-progress" role="progressbar" aria-label="60-second tour progress" aria-valuemin="0" aria-valuemax="60" aria-valuenow="0" id="tourProgress"><span id="tourProgressBar"></span></div><div class="tour-controls"><button type="button" class="primary" id="tourPlay" aria-pressed="false">▶ Play 60-second tour</button><button type="button" id="tourNext">Next chapter →</button><button type="button" id="tourRestart">Restart</button><span id="tourCount" class="section-note" style="color:#c5cfce">1 of 4 · 00:00</span><span id="tourStatus" class="tour-status" role="status" aria-live="polite">Ready · press Play to begin</span></div></div></div>
 </div>
 <div class="tour-demos" aria-label="Explore interactive demonstrations">
 <a class="tour-demo" href="#map-explorer"><b>01</b><strong>Explore community geography</strong><span>Try the state selector and see how geographic exploration can work.</span></a>
@@ -407,13 +413,15 @@ const tourChapters=[
 ];
 let tourIndex=0,tourElapsed=0,tourTimer=null,tourLastTick=0;
 const TOUR_DURATION=60000,CHAPTER_DURATION=15000;
-const tourPlay=document.getElementById("tourPlay"),tourProgress=document.getElementById("tourProgress");
-function stopTour(){if(tourTimer!==null){clearInterval(tourTimer);tourTimer=null;}tourPlay.textContent="▶ Resume tour";tourPlay.setAttribute("aria-pressed","false");}
+const tourPlay=document.getElementById("tourPlay"),tourProgress=document.getElementById("tourProgress"),tourStatus=document.getElementById("tourStatus");
+function stopTour(){if(tourTimer!==null){clearInterval(tourTimer);tourTimer=null;}tourPlay.textContent="▶ Resume tour";tourPlay.setAttribute("aria-pressed","false");tourStatus.textContent="Paused · press Resume to continue";document.getElementById("tourVisual").classList.remove("is-playing");}
 function renderTour(){const c=tourChapters[tourIndex];document.getElementById("tourLabel").textContent=c.label;document.getElementById("tourTitle").textContent=c.title;document.getElementById("tourText").textContent=c.text;document.getElementById("tourCore").innerHTML=c.core.replace("\\n","<br>");document.getElementById("tourVisual").dataset.scene=["studio","data","learning","workflow"][tourIndex];document.getElementById("tourProgressBar").style.width=(tourElapsed/TOUR_DURATION*100)+"%";tourProgress.setAttribute("aria-valuenow",String(Math.floor(tourElapsed/1000)));document.getElementById("tourCount").textContent=(tourIndex+1)+" of 4 · "+String(Math.floor(tourElapsed/1000/60)).padStart(2,"0")+":"+String(Math.floor(tourElapsed/1000)%60).padStart(2,"0");document.getElementById("tourNext").textContent=tourIndex===3?"Back to beginning ↺":"Next chapter →";}
-function tickTour(){const now=Date.now();tourElapsed=Math.min(TOUR_DURATION,tourElapsed+(now-tourLastTick));tourLastTick=now;const nextIndex=Math.min(3,Math.floor(tourElapsed/CHAPTER_DURATION));if(nextIndex!==tourIndex){tourIndex=nextIndex;renderTour();}else{document.getElementById("tourProgressBar").style.width=(tourElapsed/TOUR_DURATION*100)+"%";tourProgress.setAttribute("aria-valuenow",String(Math.floor(tourElapsed/1000)));document.getElementById("tourCount").textContent=(tourIndex+1)+" of 4 · "+String(Math.floor(tourElapsed/1000/60)).padStart(2,"0")+":"+String(Math.floor(tourElapsed/1000)%60).padStart(2,"0");}if(tourElapsed>=TOUR_DURATION){stopTour();tourPlay.textContent="↺ Play again";}}
-tourPlay.addEventListener("click",()=>{if(tourTimer!==null){stopTour();return;}if(tourElapsed>=TOUR_DURATION){tourElapsed=0;tourIndex=0;renderTour();}tourPlay.textContent="Ⅱ Pause tour";tourPlay.setAttribute("aria-pressed","true");tourLastTick=Date.now();tourTimer=setInterval(tickTour,250);});
+function tickTour(){const now=Date.now();tourElapsed=Math.min(TOUR_DURATION,tourElapsed+(now-tourLastTick));tourLastTick=now;const nextIndex=Math.min(3,Math.floor(tourElapsed/CHAPTER_DURATION));if(nextIndex!==tourIndex){tourIndex=nextIndex;renderTour();}else{document.getElementById("tourProgressBar").style.width=(tourElapsed/TOUR_DURATION*100)+"%";tourProgress.setAttribute("aria-valuenow",String(Math.floor(tourElapsed/1000)));document.getElementById("tourCount").textContent=(tourIndex+1)+" of 4 · "+String(Math.floor(tourElapsed/1000/60)).padStart(2,"0")+":"+String(Math.floor(tourElapsed/1000)%60).padStart(2,"0");}if(tourElapsed>=TOUR_DURATION){stopTour();tourPlay.textContent="↺ Play again";tourStatus.textContent="Tour complete · replay whenever you like";document.getElementById("tourVisual").classList.remove("is-playing");}}
+function startTour(){if(tourTimer!==null)return;if(tourElapsed>=TOUR_DURATION){tourElapsed=0;tourIndex=0;renderTour();}tourPlay.textContent="Ⅱ Pause tour";tourPlay.setAttribute("aria-pressed","true");tourStatus.textContent="Playing · chapter "+(tourIndex+1)+" of 4";document.getElementById("tourVisual").classList.add("is-playing");tourLastTick=Date.now();tickTour();tourTimer=setInterval(tickTour,100);}
+tourPlay.addEventListener("click",()=>{if(tourTimer!==null){stopTour();return;}startTour();});
+document.getElementById("startTourLink").addEventListener("click",()=>{setTimeout(startTour,350);});
 
-document.getElementById("tourNext").addEventListener("click",()=>{stopTour();tourIndex=(tourIndex+1)%tourChapters.length;tourElapsed=tourIndex*CHAPTER_DURATION;renderTour();});
+document.getElementById("tourNext").addEventListener("click",()=>{const wasPlaying=tourTimer!==null;stopTour();tourIndex=(tourIndex+1)%tourChapters.length;tourElapsed=tourIndex*CHAPTER_DURATION;renderTour();if(wasPlaying)startTour();});
 document.getElementById("tourRestart").addEventListener("click",()=>{stopTour();tourIndex=0;tourElapsed=0;renderTour();});
 document.addEventListener("visibilitychange",()=>{if(document.hidden&&tourTimer!==null)stopTour();});
 
