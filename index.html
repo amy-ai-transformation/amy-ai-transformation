@@ -173,13 +173,40 @@
 @media(max-width:760px){.tour-shell{grid-template-columns:1fr}.tour-visual{min-height:245px}.tour-demos{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.tour-progress span,.tour-demo{transition:none}}
 
+
+/* Mission and organization collaboration sections */
+.mission-section{background:#f3efe5;border-block:1px solid #d9d1c3}
+.mission-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:34px;align-items:start;padding:28px 0}
+.mission-lead,.mission-copy{font-size:14px;line-height:1.8;color:#344454}
+.mission-quote{font:clamp(27px,3.4vw,43px)/1.12 Georgia,serif;color:#172d40;margin:0 0 20px}
+.mission-pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;border-top:1px solid #c9c1b2;padding-top:18px}
+.mission-pillars div,.org-fit>div{display:flex;flex-direction:column;gap:6px}
+.mission-pillars b,.org-fit b{font:20px Georgia,serif;color:#172d40}
+.mission-pillars span,.org-fit p{font-size:12px;line-height:1.65;color:#52616c;margin:0}
+.organization-section{background:#102536;color:#f3efe5}
+.organization-section .section-head h2{color:#fff}
+.organization-section .intro{color:#c5cfce}
+.org-intro{display:grid;grid-template-columns:.8fr 1.2fr;gap:30px;padding:18px 0 28px;border-bottom:1px solid #526873}
+.org-intro p{font-size:13px;line-height:1.8;color:#d1dad6;margin:0}
+.org-statement{font:clamp(26px,3vw,39px)/1.15 Georgia,serif!important;color:#e8c58b!important}
+.org-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:24px 0}
+.org-grid article{padding:22px;background:#20394b;border:1px solid #536d78}
+.org-grid article span{font-size:9px;letter-spacing:.15em;color:#e2b66d}
+.org-grid h3{font:23px/1.2 Georgia,serif;font-weight:400;color:#fff;margin:12px 0 8px}
+.org-grid article p{font-size:12px;line-height:1.7;color:#d1dad6;margin:0}
+.org-fit{display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:20px 0;border-top:1px solid #526873}
+.org-fit b{color:#e8c58b}
+.org-fit p{color:#d1dad6;margin-top:4px}
+.organization-section .section-note{color:#c5cfce}
+@media(max-width:700px){.mission-grid,.org-intro{grid-template-columns:1fr;gap:12px}.mission-pillars{grid-template-columns:1fr}.org-grid,.org-fit{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap nav">
 <a class="brand" href="#top"><span class="monogram">A·I</span><span><b>AMY AI</b><small>TRANSFORMATION</small></span></a>
 <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">Menu</button>
-<nav class="navlinks" id="navLinks" aria-label="Main navigation"><a href="#portfolio-tour">Start here</a><a href="#studio">Studio</a><a href="#map-explorer">Data map</a><a href="#work">Projects</a><a href="#workflow">Workflow AI</a><a href="#future-skills">Women &amp; girls in tech</a><a href="#learning-customizer">Learning Experience</a><a href="#lab">Experiment lab</a><a href="#data">Data desk</a><a href="#fieldnotes">Field notes</a><a href="#approach">Approach</a></nav>
+<nav class="navlinks" id="navLinks" aria-label="Main navigation"><a href="#portfolio-tour">Start here</a><a href="#studio">Studio</a><a href="#mission">Mission</a><a href="#organizations">For organizations</a><a href="#map-explorer">Data map</a><a href="#work">Projects</a><a href="#workflow">Workflow AI</a><a href="#future-skills">Women &amp; girls in tech</a><a href="#learning-customizer">Learning Experience</a><a href="#lab">Experiment lab</a><a href="#data">Data desk</a><a href="#fieldnotes">Field notes</a><a href="#approach">Approach</a></nav>
 </div></header>
 <main id="top">
 <section class="hero"><div class="wrap">
@@ -213,6 +240,26 @@
 <text x="24" y="370" fill="#8fb9ba" font-size="9" letter-spacing="1.5">GEOGRAPHY · SIGNALS · CONNECTIONS</text>
 </svg></div></div></div>
 <div class="hero-foot"><span><b>01</b> Public-interest research</span><span><b>02</b> Workflow optimization</span><span><b>03</b> Applied AI tools</span><span><b>04</b> Customizable experiences</span></div>
+</div></section>
+<section class="section mission-section" id="mission"><div class="wrap">
+<div class="section-head"><div><div class="kicker">The purpose / Opportunity and impact</div><h2>Building technology. Expanding opportunity. Preparing people for what’s next.</h2></div><p class="intro">A lifelong commitment to economic mobility, education and making opportunity more accessible.</p></div>
+<div class="mission-grid">
+<div class="mission-lead"><p class="mission-quote">Opportunity should not depend on where you start.</p><p>Economic mobility has been a lifelong passion of mine. I believe people should have access to the knowledge, skills, resources and opportunities they need to build better futures for themselves and their families.</p></div>
+<div class="mission-copy"><p>Amy AI Transformation is my independent exploration of how data, education, artificial intelligence and technology can help make those opportunities more accessible.</p><p>Through public-interest research, hands-on application development and experimentation with AI-assisted tools, I explore real-world problems and turn ideas into practical digital experiences.</p><p>I’m especially interested in the future of work: helping people build confidence with AI, supporting workforce upskilling, and encouraging more women and girls to explore technology, coding and digital creation.</p></div>
+</div>
+<div class="mission-pillars"><div><b>Understand</b><span>Use research and data to see challenges clearly.</span></div><div><b>Build</b><span>Turn questions into useful tools and experiences.</span></div><div><b>Expand access</b><span>Make learning and emerging skills more approachable.</span></div></div>
+</div></section>
+<section class="section organization-section" id="organizations"><div class="wrap">
+<div class="section-head"><div><div class="kicker">For organizations / Collaboration and contribution</div><h2>Helping organizations turn complex needs into practical progress.</h2></div><p class="intro">A combination of implementation experience, operational understanding and hands-on AI-assisted product development.</p></div>
+<div class="org-intro"><p class="org-statement">I help connect the people, processes and technology behind successful change.</p><p>Organizations adopting new platforms and AI-enabled ways of working need more than technology alone. They need clear requirements, thoughtful workflows, effective communication, user-centered implementation and people who can help translate between business needs and technical teams.</p></div>
+<div class="org-grid">
+<article><span>01 / IMPLEMENTATION</span><h3>Platform and process implementation</h3><p>Support the translation of operational needs into requirements, workflows, documentation, testing priorities and practical rollout considerations.</p></article>
+<article><span>02 / AI ADOPTION</span><h3>AI enablement and upskilling</h3><p>Help teams explore useful AI applications, develop responsible usage practices and build confidence through accessible learning and enablement.</p></article>
+<article><span>03 / PRODUCT COLLABORATION</span><h3>Product and development support</h3><p>Bring structured problem-solving, user perspective, feature organization and clear communication to collaboration with product owners and software development teams.</p></article>
+<article><span>04 / WORKFLOW DESIGN</span><h3>Workflow analysis and improvement</h3><p>Examine processes, identify friction and repetitive work, and help define opportunities for automation while keeping human review and accountability in view.</p></article>
+</div>
+<div class="org-fit"><div><b>Ways I can contribute</b><p>Implementation · Client onboarding · Product operations · AI adoption · Training and enablement · Workflow improvement · Technical project coordination</p></div><div><b>How I work</b><p>Listen and understand the problem. Organize the work. Communicate clearly. Collaborate across roles. Test, learn and improve.</p></div></div>
+<p class="section-note">This section describes areas where I’m interested in contributing to organizations and teams. It is not a claim of an established consulting firm, enterprise client roster or services already delivered under this studio.</p>
 </div></section>
 
 <section class="tour-section" id="portfolio-tour"><div class="wrap">
