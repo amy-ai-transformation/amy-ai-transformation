@@ -17,6 +17,34 @@ footer{background:var(--deep);color:#e6e4dc;padding:30px 0;font-size:11px}footer
 @media(max-width:850px){.layout{grid-template-columns:1fr}.catalog{position:static;display:grid;grid-template-columns:repeat(2,1fr);gap:4px}.catalog .catalog-label{grid-column:1/-1}.catalog label{grid-column:1/-1}.catalog input{grid-column:1/-1}.transform-grid{grid-template-columns:1fr}.pillars{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.wrap{width:calc(100% - 28px)}.hero{padding:50px 0}.section{padding:48px 0}.app-head{padding:15px}.app-body{padding:14px}.stats{grid-template-columns:1fr 1fr}.data-table{font-size:9px}.data-table th,.data-table td{padding:7px 5px}.catalog{grid-template-columns:1fr 1fr}.pillars,.field-grid{grid-template-columns:1fr}.demo-label{white-space:normal}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* Beauty & lifestyle brand console: a more editorial, launch-oriented workspace. */
+.creator-console { background:linear-gradient(180deg,#ebe5d9 0%,#f3efe5 100%); border-block:1px solid var(--line); }
+.creator-console .section-head { align-items:end; }
+.creator-console .section-head h2 { max-width:18ch; }
+.creator-console .creator-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+.creator-console .creator-panel { min-width:0; padding:22px; background:#fffefa; border:1px solid #d9d2c5; border-top:4px solid var(--green); box-shadow:0 8px 24px #172d400b; }
+.creator-console .creator-panel h3 { margin:0 0 7px; color:var(--navy); font:25px/1.15 var(--serif); }
+.creator-console .creator-panel > p { color:var(--muted); font-size:12px; }
+.creator-console .creator-form { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; margin:16px 0; }
+.creator-console .creator-form > div { min-width:0; }
+.creator-console .creator-form .wide { grid-column:1/-1; }
+.creator-console .creator-form label { display:block; margin-bottom:5px; color:#52625f; font-size:10px; font-weight:800; }
+.creator-console .creator-form input,.creator-console .creator-form select { width:100%; min-height:42px; padding:9px 10px; border:1px solid #c9c3b8; background:#fff; color:var(--navy); }
+.creator-console .creator-form button { min-height:42px; padding:10px 14px; border:1px solid var(--navy); background:var(--navy); color:white; font-size:11px; font-weight:800; }
+.creator-console .creator-table { width:100%; border-collapse:collapse; font-size:11px; }
+.creator-console .creator-table th { padding:9px; background:#e9eee8; color:var(--navy); text-align:left; }
+.creator-console .creator-table td { padding:9px; border-bottom:1px solid #e4dfd5; }
+.creator-console .creator-stat { display:flex; justify-content:space-between; align-items:center; gap:12px; margin:10px 0; padding:12px; background:#f2f0e9; border:1px solid var(--line); }
+.creator-console .creator-stat span { color:#63716f; font-size:10px; }
+.creator-console .creator-stat strong { color:var(--navy); font:23px var(--serif); }
+.creator-console .creator-result { margin-top:12px; padding:12px; background:var(--navy); color:white; }
+.creator-console .creator-result .creator-stat { background:#29485b; border-color:#54717d; }
+.creator-console .creator-result .creator-stat span,.creator-console .creator-result .creator-stat strong { color:white; }
+.creator-console .creator-items { display:grid; gap:8px; padding-left:18px; font-size:12px; }
+.creator-console .creator-disclaimer { margin-top:18px; padding:14px 16px; border-left:4px solid var(--amber); background:#f8f1e5; color:#5d6967; font-size:11px; }
+@media(max-width:700px){.creator-console .creator-grid{grid-template-columns:1fr}.creator-console .creator-panel{padding:16px}}
+
 </style>
 </head>
 <body>
@@ -39,21 +67,21 @@ footer{background:var(--deep);color:#e6e4dc;padding:30px 0;font-size:11px}footer
 <section class="app" aria-labelledby="appTitle"><div class="app-head"><div><div class="eyebrow" id="appKicker">01 / AI &amp; automation</div><h3 id="appTitle">AI workflow automation</h3><p id="appSubtitle">Coordinate a request from intake through human-approved handoff.</p></div><span class="demo-label">Interactive prototype · Sample data</span></div><div class="app-body" id="appBody"></div></section></div></div></section>
 
 <section class="section creator-console" id="creator-console"><div class="wrap">
-<div class="section-head"><div><div class="eyebrow">Software Lab / Small-business operations</div><h2>Creator Business Console.</h2></div><p class="intro">An interactive concept for organizing a small creator business. Add sample leads, estimate a package and sketch a content plan. Changes stay in this page only.</p></div>
+<div class="section-head"><div><div class="eyebrow">Software Lab / Small-business operations</div><h2>Beauty &amp; Lifestyle Brand Console.</h2></div><p class="intro">A concept dashboard for a small beauty or lifestyle brand: organize collaborations, model campaign economics and plan a consistent content calendar. All records and figures are fictional examples.</p></div>
 <div class="creator-grid">
-<section class="creator-panel" aria-labelledby="creatorLeadsTitle"><h3 id="creatorLeadsTitle">Lead pipeline</h3><p>Track a few fictional prospects and their next action.</p>
+<section class="creator-panel" aria-labelledby="creatorLeadsTitle"><h3 id="creatorLeadsTitle">Brand &amp; partnership pipeline</h3><p>Track potential stockists, creators and collaboration partners from first contact to booked campaign.</p>
 <form id="creatorLeadForm" class="creator-form"><div><label for="creatorLeadName">Prospect name</label><input id="creatorLeadName" required maxlength="50" placeholder="e.g. Juniper Studio"></div><div><label for="creatorLeadStage">Stage</label><select id="creatorLeadStage"><option>New</option><option>Contacted</option><option>Proposal</option><option>Booked</option></select></div><div class="wide"><button type="submit">Add sample lead</button></div></form>
-<div style="overflow-x:auto"><table class="creator-table"><thead><tr><th>Prospect</th><th>Stage</th><th>Next step</th></tr></thead><tbody id="creatorLeadRows"><tr><td>Juniper House</td><td>New</td><td>Qualify needs</td></tr><tr><td>Northline Market</td><td>Proposal</td><td>Follow up</td></tr><tr><td>Harbor Goods</td><td>Contacted</td><td>Schedule call</td></tr></tbody></table></div>
+<div style="overflow-x:auto"><table class="creator-table"><thead><tr><th>Partner</th><th>Stage</th><th>Next step</th></tr></thead><tbody id="creatorLeadRows"><tr><td>Sunday Ritual</td><td>New</td><td>Review brand fit</td></tr><tr><td>The Glow Edit</td><td>Proposal</td><td>Review campaign terms</td></tr><tr><td>Kindred Market</td><td>Contacted</td><td>Schedule introduction</td></tr></tbody></table></div>
 <p id="creatorLeadStatus" role="status" aria-live="polite">Sample leads shown. Add a prospect to try the pipeline.</p></section>
-<section class="creator-panel" aria-labelledby="creatorRatesTitle"><h3 id="creatorRatesTitle">Rate &amp; revenue calculator</h3><p>Estimate a package using your own example assumptions.</p>
-<div class="creator-form"><div><label for="creatorRate">Rate per deliverable ($)</label><input id="creatorRate" type="number" min="0" max="100000" step="5" value="350"></div><div><label for="creatorQuantity">Number of deliverables</label><input id="creatorQuantity" type="number" min="1" max="100" step="1" value="3"></div><div><label for="creatorCosts">Estimated costs ($)</label><input id="creatorCosts" type="number" min="0" max="100000" step="5" value="150"></div><div><label for="creatorDiscount">Discount (%)</label><input id="creatorDiscount" type="number" min="0" max="100" step="1" value="0"></div></div>
+<section class="creator-panel" aria-labelledby="creatorRatesTitle"><h3 id="creatorRatesTitle">Campaign economics</h3><p>Model a sponsored content package or small brand campaign using editable assumptions.</p>
+<div class="creator-form"><div><label for="creatorRate">Campaign fee per deliverable ($)</label><input id="creatorRate" type="number" min="0" max="100000" step="5" value="350"></div><div><label for="creatorQuantity">Deliverables in package</label><input id="creatorQuantity" type="number" min="1" max="100" step="1" value="3"></div><div><label for="creatorCosts">Production &amp; fulfillment costs ($)</label><input id="creatorCosts" type="number" min="0" max="100000" step="5" value="150"></div><div><label for="creatorDiscount">Discount (%)</label><input id="creatorDiscount" type="number" min="0" max="100" step="1" value="0"></div></div>
 <div class="creator-result" aria-live="polite"><div class="creator-stat"><span>Estimated package revenue</span><strong id="creatorRevenue">$1,050</strong></div><div class="creator-stat"><span>Estimated after costs</span><strong id="creatorNet">$900</strong></div><p id="creatorRateMessage">Illustrative estimate before taxes and other business expenses.</p></div></section>
-<section class="creator-panel" aria-labelledby="creatorContentTitle"><h3 id="creatorContentTitle">Content planning</h3><p>Add a simple content idea and choose its format.</p>
-<form id="creatorContentForm" class="creator-form"><div class="wide"><label for="creatorContentTitleInput">Content idea</label><input id="creatorContentTitleInput" required maxlength="90" placeholder="e.g. Behind the scenes: how I plan a launch"></div><div><label for="creatorContentFormat">Format</label><select id="creatorContentFormat"><option>Short video</option><option>Carousel</option><option>Photo</option><option>Newsletter</option><option>Blog post</option></select></div><div><label for="creatorContentDate">Target date</label><input id="creatorContentDate" type="date"></div><div class="wide"><button type="submit">Add to content plan</button></div></form>
+<section class="creator-panel" aria-labelledby="creatorContentTitle"><h3 id="creatorContentTitle">Editorial calendar</h3><p>Plan product education, routines, launches and community stories across formats.</p>
+<form id="creatorContentForm" class="creator-form"><div class="wide"><label for="creatorContentTitleInput">Campaign or content concept</label><input id="creatorContentTitleInput" required maxlength="90" placeholder="e.g. The five-minute morning routine"></div><div><label for="creatorContentFormat">Format</label><select id="creatorContentFormat"><option>Short video</option><option>Carousel</option><option>Photo</option><option>Newsletter</option><option>Blog post</option></select></div><div><label for="creatorContentDate">Target date</label><input id="creatorContentDate" type="date"></div><div class="wide"><button type="submit">Add to content plan</button></div></form>
 <ul class="creator-items" id="creatorContentList"><li>Behind the scenes · Short video</li><li>Product education · Carousel</li></ul><p id="creatorContentStatus" role="status" aria-live="polite">Your planning list is local to this demonstration.</p></section>
-<section class="creator-panel" aria-labelledby="creatorSummaryTitle"><h3 id="creatorSummaryTitle">A clearer operating rhythm</h3><div class="creator-stat"><span>Leads in this sample</span><strong id="creatorLeadCount">3</strong></div><div class="creator-stat"><span>Content ideas</span><strong id="creatorContentCount">2</strong></div><div class="creator-stat"><span>Next operating step</span><strong style="font-size:16px">Follow up</strong></div><p>Keep prospect follow-up, pricing assumptions and publishing plans visible in one place. A real product would need secure storage, user accounts and integrations.</p></section>
+<section class="creator-panel" aria-labelledby="creatorSummaryTitle"><h3 id="creatorSummaryTitle">Brand operating snapshot</h3><div class="creator-stat"><span>Leads in this sample</span><strong id="creatorLeadCount">3</strong></div><div class="creator-stat"><span>Content ideas</span><strong id="creatorContentCount">2</strong></div><div class="creator-stat"><span>Next operating step</span><strong style="font-size:16px">Follow up</strong></div><p>Bring partner conversations, campaign assumptions and publishing plans into one operating view. A production product would need secure accounts, persistent storage, permissions and approved platform integrations.</p></section>
 </div>
-<div class="creator-disclaimer"><b>Prototype notice:</b> This is a front-end demonstration with fictional sample records. It does not save data after the page is refreshed, connect to payment platforms, send outreach or publish content.</div>
+<div class="creator-disclaimer"><b>Prototype notice:</b> This is a front-end concept with fictional beauty and lifestyle brand examples. It does not save data after refresh, connect to social platforms or payment systems, send outreach, or publish content.</div>
 </div></section>
 
 <section class="section transformation" id="research-assistant">
