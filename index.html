@@ -286,6 +286,24 @@ body{background:radial-gradient(ellipse at 78% 8%,#102c58 0,transparent 36%),var
 .footer p,.fineprint{color:#a5b9cb}
 @media(max-width:650px){.hero{padding-top:48px}.hero h1{font-size:clamp(38px,12vw,60px)}}
 
+
+.community-wellbeing{background:#f8f5ed;border-block:1px solid #d9d2c5}
+.community-wellbeing-intro{display:grid;grid-template-columns:.8fr 1.2fr;gap:34px;margin:12px 0 28px}
+.community-statement{font:clamp(24px,3vw,35px)/1.22 Georgia,serif;color:#172d40;margin:0}
+.community-wellbeing-intro p:not(.community-statement){font-size:13px;color:#53666a;margin:0 0 12px}
+.community-dimensions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.community-dimension{background:#fffefa;border:1px solid #d9d2c5;border-top:3px solid #47766f;padding:20px;min-height:190px}
+.community-dimension span{font-size:9px;letter-spacing:.13em;text-transform:uppercase;font-weight:800;color:#47766f}
+.community-dimension h3{font:24px/1.12 Georgia,serif;font-weight:400;color:#172d40;margin:12px 0 8px}
+.community-dimension p{font-size:11px;color:#5c6969;margin:0}
+.community-action-band{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;background:#172d40;color:#f8f3e9;padding:26px;margin-top:16px}
+.community-action-band h3{font:27px/1.14 Georgia,serif;font-weight:400;margin:8px 0}
+.community-action-band p{font-size:12px;color:#d2dad5;max-width:68ch;margin:0}
+.community-action-links{display:grid;gap:10px}
+.community-action-links a{font-size:11px;font-weight:800;color:#edc47f;text-decoration:none;border-bottom:1px solid #66777b;padding:8px 0}
+@media(max-width:800px){.community-wellbeing-intro,.community-action-band{grid-template-columns:1fr}.community-dimensions{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.community-dimensions{grid-template-columns:1fr}.community-action-band{padding:20px}}
+
 </style>
 </head>
 <body>
@@ -590,21 +608,3 @@ document.addEventListener("visibilitychange",()=>{if(document.hidden&&tourTimer!
 
 <!-- Local prototype helpers: rule-based templates only; no network calls or persistence. -->
 </body></html>
-<style>
-.community-wellbeing{background:#f8f5ed;border-block:1px solid #d9d2c5}
-.community-wellbeing-intro{display:grid;grid-template-columns:.8fr 1.2fr;gap:34px;margin:12px 0 28px}
-.community-statement{font:clamp(24px,3vw,35px)/1.22 Georgia,serif;color:#172d40;margin:0}
-.community-wellbeing-intro p:not(.community-statement){font-size:13px;color:#53666a;margin:0 0 12px}
-.community-dimensions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.community-dimension{background:#fffefa;border:1px solid #d9d2c5;border-top:3px solid #47766f;padding:20px;min-height:190px}
-.community-dimension span{font-size:9px;letter-spacing:.13em;text-transform:uppercase;font-weight:800;color:#47766f}
-.community-dimension h3{font:24px/1.12 Georgia,serif;font-weight:400;color:#172d40;margin:12px 0 8px}
-.community-dimension p{font-size:11px;color:#5c6969;margin:0}
-.community-action-band{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;background:#172d40;color:#f8f3e9;padding:26px;margin-top:16px}
-.community-action-band h3{font:27px/1.14 Georgia,serif;font-weight:400;margin:8px 0}
-.community-action-band p{font-size:12px;color:#d2dad5;max-width:68ch;margin:0}
-.community-action-links{display:grid;gap:10px}
-.community-action-links a{font-size:11px;font-weight:800;color:#edc47f;text-decoration:none;border-bottom:1px solid #66777b;padding:8px 0}
-@media(max-width:800px){.community-wellbeing-intro,.community-action-band{grid-template-columns:1fr}.community-dimensions{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.community-dimensions{grid-template-columns:1fr}.community-action-band{padding:20px}}
-</style>
