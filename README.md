@@ -70,6 +70,11 @@ The portfolio’s Field Notes describe lessons from building the projects in pla
 - [LinkedIn](https://www.linkedin.com/in/amy-smithfl2026)
 - [GitHub](https://github.com/amy-ai-transformation)
 
+
+## Ownership and reuse
+
+Original portfolio code, design, written materials, and project presentation are protected intellectual property. This public repository is provided for viewing and evaluation; no general open-source license is granted. Third-party materials remain subject to their own terms. See [Ownership and IP Notice](IP_NOTICE.md).
+
 ---
 
 *Independent projects. Evidence before assertion. Useful before impressive.*
