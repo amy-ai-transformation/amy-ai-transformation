@@ -1,10 +1,10 @@
-# Amy Smith | AI Adoption, Technology Implementation & Product Operations
+# Amy Smith | Technology Implementation, AI Adoption & Product Operations
 
-**Independent project portfolio · Research · Digital products · Practical technology**
+**Independent project portfolio · AI-assisted tools · Research · Digital experiences**
 
 Building practical technology around **people, data, and opportunity**.
 
-I’m seeking a full-time role in technology implementation, AI adoption and enablement, or product operations. This portfolio presents two independent projects and the decisions, methods and learning behind them.
+I’m seeking a full-time role in technology implementation, AI adoption and enablement, or product operations. I independently explore problems, develop digital projects and experiment with ways technology can make information and workflows more useful.
 
 **[Visit the portfolio](https://amy-ai-transformation.github.io/amy-ai-transformation/)** · **[Connect on LinkedIn](https://www.linkedin.com/in/amy-smithfl2026)**
 
@@ -35,6 +35,14 @@ An interactive educational experience exploring how choices, financial constrain
 
 [Open Same Job, Different Odds](https://amy-ai-transformation.github.io/Same-Job-Different-Odds/)
 
+## Software Lab
+
+The separate [Software Lab](https://amy-ai-transformation.github.io/amy-ai-transformation/software-lab.html) contains interactive front-end concepts for implementation, workflow improvement, education, program operations and business processes.
+
+Two guided tools organize research material and help structure a workflow/AI adoption discussion. **They are rule-based prototypes, not real AI agents.** Their logic runs in the browser, does not call an AI model or external service, and does not save visitor input to a server. The other demonstrations use fictional sample records and are not connected to live organizations or systems.
+
+Do not enter confidential, personal, health, financial or proprietary information into any demonstration.
+
 ## How I approach the work
 
 I start by understanding the people and the problem, then research the evidence, organize the experience, build and test the solution, and document what is known and what remains uncertain.
@@ -50,12 +58,6 @@ My work emphasizes clear communication, thoughtful implementation, accessible ex
 - Research, data quality and digital product development
 
 These are role interests and areas where I want to contribute—not claims of a separate consulting practice or unverified client engagements.
-
-## Additional experiments
-
-Smaller prototypes and ideas are kept separate from the two featured projects. They are explorations, not representations of completed client deployments.
-
-[Explore the Software Lab](https://amy-ai-transformation.github.io/amy-ai-transformation/software-lab.html)
 
 ## Field notes
 
