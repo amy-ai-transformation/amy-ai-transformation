@@ -446,17 +446,49 @@ body{background:radial-gradient(ellipse at 78% 8%,#102c58 0,transparent 36%),var
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
 @media(max-width:760px){.display-panel{right:0;max-height:70vh;overflow:auto}.display-settings>summary{font-size:12px}}
 
+
+/* Site-wide accessibility: prominent entry point and stronger default reading contrast. */
+.accessibility-topbar{position:relative;z-index:30;background:#e8e3d8;border-bottom:1px solid #9b988f;padding:8px 0}
+.accessibility-topbar>.wrap{display:flex;justify-content:flex-end;align-items:center}
+.accessibility-topbar .display-settings{position:relative}
+.accessibility-topbar .display-settings>summary{background:#172d40;color:#fffefa;border:2px solid #172d40;border-radius:4px;min-height:46px;padding:10px 16px;font-size:14px;font-weight:800;letter-spacing:.01em}
+.accessibility-topbar .display-settings>summary:focus-visible{outline:3px solid #9a5b00;outline-offset:3px}
+.accessibility-topbar .display-panel{top:calc(100% + 7px);right:0}
+@media(max-width:650px){.accessibility-topbar>.wrap{justify-content:stretch}.accessibility-topbar .display-settings{width:100%}.accessibility-topbar .display-settings>summary{justify-content:center;width:100%}.accessibility-topbar .display-panel{width:100%;max-height:70vh;overflow:auto}}
+/* Default light-surface copy is dark enough to read without changing the brand palette. */
+:root:not([data-theme="dark"]):not([data-theme="contrast"]) .section:not(.lab) p,
+:root:not([data-theme="dark"]):not([data-theme="contrast"]) .section:not(.lab) li,
+:root:not([data-theme="dark"]):not([data-theme="contrast"]) .section:not(.lab) small,
+:root:not([data-theme="dark"]):not([data-theme="contrast"]) .work p,
+:root:not([data-theme="dark"]):not([data-theme="contrast"]) .work li,
+:root:not([data-theme="dark"]):not([data-theme="contrast"]) .data-section p,
+:root:not([data-theme="dark"]):not([data-theme="contrast"]) .notebook p,
+:root:not([data-theme="dark"]):not([data-theme="contrast"]) .notebook li,
+:root:not([data-theme="dark"]):not([data-theme="contrast"]) .map-section p,
+:root:not([data-theme="dark"]):not([data-theme="contrast"]) .future-skills p,
+:root:not([data-theme="dark"]):not([data-theme="contrast"]) .workflow-section p,
+:root:not([data-theme="dark"]):not([data-theme="contrast"]) .learning-customizer p,
+:root:not([data-theme="dark"]):not([data-theme="contrast"]) .added-section p,
+:root:not([data-theme="dark"]):not([data-theme="contrast"]) .project p,
+:root:not([data-theme="dark"]):not([data-theme="contrast"]) .project .detail-body,
+:root:not([data-theme="dark"]):not([data-theme="contrast"]) .intro,
+:root:not([data-theme="dark"]):not([data-theme="contrast"]) .viz-caption,
+:root:not([data-theme="dark"]):not([data-theme="contrast"]) .map-status,
+:root:not([data-theme="dark"]):not([data-theme="contrast"]) .future-pathway small,
+:root:not([data-theme="dark"]):not([data-theme="contrast"]) .process-step span{color:#263b4a!important}
+:root:not([data-theme="dark"]):not([data-theme="contrast"]) .project-meta,
+:root:not([data-theme="dark"]):not([data-theme="contrast"]) .project h4,
+:root:not([data-theme="dark"]):not([data-theme="contrast"]) .principle b,
+:root:not([data-theme="dark"]):not([data-theme="contrast"]) .process-step b{color:#244e4a!important}
+:root[data-theme="light"] .accessibility-topbar{background:#fff;border-color:#334155}
+:root[data-theme="contrast"] .accessibility-topbar{background:#000;border-color:#fff}
+:root[data-theme="contrast"] .accessibility-topbar .display-settings>summary{background:#000;color:#ff0;border-color:#ff0}
+
 </style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
-<header class="top" id="top"><div class="wrap nav">
-<a class="brand" href="#top" aria-label="Amy AI Transformation home"><span class="monogram">A<span>✦</span></span><span class="brand-name"><b>Amy AI Transformation</b><small>Independent AI &amp; Innovation Studio</small></span></a>
-<button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks">Menu</button>
-<nav class="navlinks" id="navLinks" aria-label="Main navigation">
-<a href="#top" aria-current="page">Home</a><a href="#opportunities">Open to work</a><a href="#work">Featured projects</a><a href="#approach">Approach</a><a href="#fieldnotes">Field notes</a><a href="#about">About</a><a href="#software-lab">Software Lab</a><a href="#contact">Contact</a>
-</nav>
-<details class="display-settings" id="displaySettings">
+<div class="accessibility-topbar"><div class="wrap"><details class="display-settings" id="displaySettings">
 <summary aria-label="Accessibility and display settings"><span aria-hidden="true">◐</span><span>Accessibility</span></summary>
 <div class="display-panel">
 <fieldset><legend>Color display</legend>
@@ -471,7 +503,14 @@ body{background:radial-gradient(ellipse at 78% 8%,#102c58 0,transparent 36%),var
 </fieldset>
 <p class="display-note">These settings apply while this page is open. They reset when you reload the page.</p>
 </div>
-</details>
+</details></div></div>
+<header class="top" id="top"><div class="wrap nav">
+<a class="brand" href="#top" aria-label="Amy AI Transformation home"><span class="monogram">A<span>✦</span></span><span class="brand-name"><b>Amy AI Transformation</b><small>Independent AI &amp; Innovation Studio</small></span></a>
+<button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks">Menu</button>
+<nav class="navlinks" id="navLinks" aria-label="Main navigation">
+<a href="#top" aria-current="page">Home</a><a href="#opportunities">Open to work</a><a href="#work">Featured projects</a><a href="#approach">Approach</a><a href="#fieldnotes">Field notes</a><a href="#about">About</a><a href="#software-lab">Software Lab</a><a href="#contact">Contact</a>
+</nav>
+
 </div></header>
 <main id="main-content">
 <section class="hero hero-reference"><div class="hero-backdrop" aria-hidden="true"></div><div class="wrap hero-grid">
