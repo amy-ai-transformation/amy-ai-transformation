@@ -45,11 +45,33 @@ footer{background:var(--deep);color:#e6e4dc;padding:30px 0;font-size:11px}footer
 .creator-console .creator-disclaimer { margin-top:18px; padding:14px 16px; border-left:4px solid var(--amber); background:#f8f1e5; color:#5d6967; font-size:11px; }
 @media(max-width:700px){.creator-console .creator-grid{grid-template-columns:1fr}.creator-console .creator-panel{padding:16px}}
 
+
+/* Accessibility pass: stronger reading contrast and comfortable control sizing */
+p,li,.intro,.section-note,.fineprint,figcaption{font-size:max(1em, 15px);line-height:1.7}
+small,.tag,.project-meta,.future-pathway span,.future-pathway small,.map-toolbar label{font-size:13px;line-height:1.55}
+button,input,select,textarea{font-size:16px;line-height:1.5}
+button{min-height:42px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #005fcc!important;outline-offset:3px!important}
+
+/* Software Lab: enforce high-contrast default text on light catalog panels */
+body{background:#ffffff;color:#111827}
+.catalog,.app-panel,.demo-card,.transformation,.section{color:#111827}
+.catalog p,.app-panel p,.demo-card p,.transformation p,.intro{color:#263442}
+label{color:#111827;font-size:16px;line-height:1.6}
+input,select,textarea{background:#ffffff!important;color:#111827!important;border:2px solid #334155!important}
+input::placeholder,textarea::placeholder{color:#526170!important;opacity:1}
+button,.action-button{color:#ffffff}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid #005fcc!important;outline-offset:3px!important}
+.skip-link{position:absolute;left:12px;top:-100px;z-index:1000;background:#ffffff;color:#111827;padding:12px 16px;border:3px solid #005fcc;font-weight:700}
+.skip-link:focus{top:12px}
+.data-table{font-size:14px}
+
 </style>
 </head>
 <body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <header><div class="wrap nav"><a class="brand" href="index.html">Amy AI Transformation<small>Independent AI &amp; Innovation Studio</small></a><nav class="navlinks" aria-label="Software Lab navigation"><a href="index.html">Studio home</a><a href="#demonstrations">Demonstrations</a><a href="#research-assistant">Research Assistant</a><a href="#ai-adoption-planner">AI Adoption Planner</a><a href="#transformation">Transformation explorer</a><a href="index.html#opportunities">Open to opportunities</a></nav></div></header>
-<main>
+<main id="main-content">
 <section class="hero"><div class="wrap"><div class="eyebrow">Ideas into interactive products / Software Lab</div><h1>The Software Lab.<br><em>Explore what technology could make possible.</em></h1><p>Choose a front-end prototype. The two guided planners use local, rule-based guidance with fictional examples or text you enter. They are not connected to live company systems or an AI model; do not enter confidential information.</p><div class="actions"><a class="btn primary" href="#demonstrations">Explore the demonstrations ↓</a><a class="btn" href="index.html#work">See the real projects</a></div></div></section>
 <section class="section" id="demonstrations"><div class="wrap"><div class="eyebrow">Ten operational concepts + two guided planners</div><h2>Choose a software experience.</h2><p class="intro">Each concept includes functional controls and clearly labeled sample records. Use the selector to switch between application ideas.</p>
 <div class="layout"><aside class="catalog" aria-label="Software demonstration selector"><div class="catalog-label"><b>SOFTWARE CATALOG</b></div><label for="demoSearch">Find a concept</label><input id="demoSearch" type="search" placeholder="Search demonstrations…"><div id="demoMenu">
@@ -132,7 +154,7 @@ if(id==="onboarding"){document.querySelectorAll("[data-onboard]").forEach(b=>b.o
 if(id==="grants"){const rows=[["Northside Learning","Youth Skills","4/4","On track","ok"],["River County Services","Community Support","2/4","Missing documents","risk"],["Bright Futures","Digital Access","3/4","Review needed","risk"],["Pine Community Hub","Workforce","4/4","On track","ok"]];const paint=()=>{const f=document.getElementById("grantFilter").value;document.getElementById("grantRows").innerHTML=rows.filter(r=>f==="all"||(f==="risk"?r[4]==="risk":r[4]==="ok")).map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td><span class="status ${r[4]==="risk"?"risk":""}">${r[3]}</span></td></tr>`).join("");};document.getElementById("grantFilter").onchange=paint;paint();}
 if(id==="bi"){const values={cycle:["4.8 days","6.1 days","↓ 21%","Processing time is trending down.","This illustrative comparison suggests faster processing. Validate definitions, volume and case mix before interpreting the change."],service:["842","790","↑ 7%","More service requests were completed.","Check whether demand, staffing and completion definitions stayed comparable."],quality:["6.2%","8.5%","↓ 27%","Fewer records needed correction.","Review error categories and sample size before concluding quality improved."]};document.getElementById("biMetric").onchange=e=>{const v=values[e.target.value];["biCurrent","biPrior","biDirection","biTitle","biExplain"].forEach((id,i)=>document.getElementById(id).textContent=v[i]);};}
 if(id==="projects"){document.querySelectorAll("[data-task]").forEach(b=>b.onclick=()=>{b.textContent="Complete ✓";b.disabled=true;document.getElementById("pmProgress").textContent=String(4+document.querySelectorAll("[data-task]:disabled").length);document.getElementById("pmMessage").textContent="Task state updated in the sample board.";});}
-if(id==="training"){const items=["New employee onboarding guide","Responsible AI use policy","Client implementation checklist","Information security essentials","Process mapping playbook"];const paint=()=>{const q=document.getElementById("kbSearch").value.toLowerCase();document.getElementById("kbRows").innerHTML=items.filter(x=>x.toLowerCase().includes(q)).map((x,i)=>`<div class="task"><div><strong>${x}</strong><small>Knowledge article · Sample library</small></div><button data-save="${i}">Save</button></div>`).join("")||"<p>No resources match. Try another search.</p>";document.querySelectorAll("[data-save]").forEach(b=>b.onclick=()=>{b.textContent="Saved ✓";b.disabled=true;document.getElementById("kbMessage").textContent="Added to your local follow-up list for this preview.";});};document.getElementById("kbSearch").oninput=paint;paint();}
+if(id==="training"){const items=["New employee onboarding guide","Responsible AI use policy","Client implementation checklist","Information security essentials","Process mapping playbook"];const paint=()=>{const q=document.getElementById("kbSearch").value.toLowerCase();document.getElementById("kbRows").innerHTML=items.filter(x=>x.toLowerCase().includes(q)).map((x,i)=>`<div class="task"><div><strong>${x}</strong><small>Knowledge article · Sample library</small></div><button type="button" data-save="${i}">Save</button></div>`).join("")||"<p>No resources match. Try another search.</p>";document.querySelectorAll("[data-save]").forEach(b=>b.onclick=()=>{b.textContent="Saved ✓";b.disabled=true;document.getElementById("kbMessage").textContent="Added to your local follow-up list for this preview.";});};document.getElementById("kbSearch").oninput=paint;paint();}
 if(id==="health"){document.querySelectorAll("[data-health]").forEach(b=>b.onclick=()=>{b.textContent="Advanced ✓";b.disabled=true;});}
 if(id==="education"){document.getElementById("edBuild").onclick=()=>{const a=document.getElementById("edAudience").value,g=document.getElementById("edGoal").value;document.getElementById("edResult").innerHTML="<h4>"+g+" pathway</h4><p>"+a+": begin with a short introduction, practice with a guided example, complete a small applied project, then reflect on what worked and what needs checking.</p>";};}
 if(id==="change"){document.getElementById("chMap").onclick=()=>{const a=document.getElementById("chArea").value,p=document.getElementById("chPain").value;document.getElementById("chResult").innerHTML="<h4>"+a+": improvement opportunity</h4><p>Challenge: "+p+". Next: observe the current process, identify root causes, define a small pilot, assign an accountable owner and measure baseline versus pilot results.</p>";};}
