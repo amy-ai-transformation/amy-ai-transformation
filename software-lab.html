@@ -20,10 +20,10 @@ footer{background:var(--deep);color:#e6e4dc;padding:30px 0;font-size:11px}footer
 </style>
 </head>
 <body>
-<header><div class="wrap nav"><a class="brand" href="index.html">Amy AI Transformation<small>Independent AI &amp; Innovation Studio</small></a><nav class="navlinks" aria-label="Software Lab navigation"><a href="index.html">Studio home</a><a href="#demonstrations">Demonstrations</a><a href="#transformation">Transformation explorer</a><a href="index.html#opportunities">Open to opportunities</a></nav></div></header>
+<header><div class="wrap nav"><a class="brand" href="index.html">Amy AI Transformation<small>Independent AI &amp; Innovation Studio</small></a><nav class="navlinks" aria-label="Software Lab navigation"><a href="index.html">Studio home</a><a href="#demonstrations">Demonstrations</a><a href="#research-assistant">Research Assistant</a><a href="#ai-adoption-planner">AI Adoption Planner</a><a href="#transformation">Transformation explorer</a><a href="index.html#opportunities">Open to opportunities</a></nav></div></header>
 <main>
-<section class="hero"><div class="wrap"><div class="eyebrow">Ideas into interactive products / Software Lab</div><h1>The Software Lab.<br><em>Explore what technology could make possible.</em></h1><p>Choose a working front-end demonstration. Explore sample workflows, update statuses, filter records and configure a fictional organization's transformation scenario. These are self-contained prototypes—not connected to live company systems.</p><div class="actions"><a class="btn primary" href="#demonstrations">Explore the demonstrations ↓</a><a class="btn" href="index.html#work">See the real projects</a></div></div></section>
-<section class="section" id="demonstrations"><div class="wrap"><div class="eyebrow">Ten interactive concepts</div><h2>Choose a software experience.</h2><p class="intro">Each concept includes functional controls and clearly labeled sample records. Use the selector to switch between application ideas.</p>
+<section class="hero"><div class="wrap"><div class="eyebrow">Ideas into interactive products / Software Lab</div><h1>The Software Lab.<br><em>Explore what technology could make possible.</em></h1><p>Choose a front-end prototype. The two guided planners use local, rule-based guidance with fictional examples or text you enter. They are not connected to live company systems or an AI model; do not enter confidential information.</p><div class="actions"><a class="btn primary" href="#demonstrations">Explore the demonstrations ↓</a><a class="btn" href="index.html#work">See the real projects</a></div></div></section>
+<section class="section" id="demonstrations"><div class="wrap"><div class="eyebrow">Ten operational concepts + two guided planners</div><h2>Choose a software experience.</h2><p class="intro">Each concept includes functional controls and clearly labeled sample records. Use the selector to switch between application ideas.</p>
 <div class="layout"><aside class="catalog" aria-label="Software demonstration selector"><div class="catalog-label"><b>SOFTWARE CATALOG</b></div><label for="demoSearch">Find a concept</label><input id="demoSearch" type="search" placeholder="Search demonstrations…"><div id="demoMenu">
 <button type="button" data-demo="workflow" aria-pressed="true"><span>01 · AI &amp; automation</span>AI workflow automation</button>
 <button type="button" data-demo="onboarding" aria-pressed="false"><span>02 · Implementation</span>Client onboarding</button>
@@ -55,6 +55,29 @@ footer{background:var(--deep);color:#e6e4dc;padding:30px 0;font-size:11px}footer
 </div>
 <div class="creator-disclaimer"><b>Prototype notice:</b> This is a front-end demonstration with fictional sample records. It does not save data after the page is refreshed, connect to payment platforms, send outreach or publish content.</div>
 </div></section>
+
+<section class="section transformation" id="research-assistant">
+<div class="wrap"><div class="eyebrow">Guided tool 01 / Research organization</div><h2>Research Assistant</h2>
+<p class="intro">A local, rule-based research organizer. Add a question and paste material you are allowed to use. The prototype structures your work; it does not independently research, verify facts or generate AI summaries.</p>
+<div class="transform-grid"><div class="transform-panel">
+<div class="field"><label for="raQuestion">Research question</label><textarea id="raQuestion" maxlength="600" placeholder="What do you want to understand?"></textarea></div>
+<div class="field"><label for="raScope">Scope or audience</label><input id="raScope" maxlength="240" placeholder="e.g. A plain-language briefing for program staff"></div>
+<div class="field"><label for="raMaterial">User-supplied notes or excerpts</label><textarea id="raMaterial" maxlength="8000" placeholder="Paste non-confidential material here. Include source titles or URLs in the text if useful."></textarea></div>
+<button class="action-button" id="raBuild" type="button">Organize my research brief</button>
+<p id="raStatus" class="app-note" role="status" aria-live="polite">Your text stays in this page. Nothing is transmitted.</p>
+</div><div class="transform-output" aria-live="polite"><div class="eyebrow">Draft structure / Human review required</div><h3 id="raTitle">Your research outline will appear here.</h3><div id="raBody"><p>Add a question and optional notes, then organize your research brief.</p></div></div></div>
+<div class="app-note"><b>Limitations:</b> This is not a real AI agent. It uses transparent formatting rules and word-count heuristics. It does not browse, cite-check, judge source quality or store your work. Verify every claim against the original source.</div></div></section>
+<section class="section" id="ai-adoption-planner">
+<div class="wrap"><div class="eyebrow">Guided tool 02 / Workflow &amp; AI adoption</div><h2>Workflow &amp; AI Adoption Planner</h2>
+<p class="intro">Describe a recurring workflow and get a structured first-pass discussion guide. The fixed guidance is a starting point—not an assessment or an AI-generated recommendation.</p>
+<div class="transform-grid"><div class="transform-panel">
+<div class="field"><label for="waWorkflow">What process are you exploring?</label><textarea id="waWorkflow" maxlength="700" placeholder="Describe the steps, people involved and desired outcome."></textarea></div>
+<div class="field"><label for="waPain">Main friction point</label><select id="waPain"><option value="rework">Repeated data entry or rework</option><option value="handoff">Slow or unclear handoffs</option><option value="search">Finding and organizing information</option><option value="volume">High volume of routine requests</option><option value="judgment">Decisions requiring context or judgment</option></select></div>
+<div class="field"><label for="waRisk">Risk sensitivity</label><select id="waRisk"><option value="low">Low-stakes internal support</option><option value="medium">Operational or customer-facing impact</option><option value="high">High-stakes, regulated or eligibility decisions</option></select></div>
+<button class="action-button" id="waBuild" type="button">Draft an adoption plan</button>
+<p id="waStatus" class="app-note" role="status" aria-live="polite">This tool runs locally and does not send your description anywhere.</p>
+</div><div class="transform-output" aria-live="polite"><div class="eyebrow">Starting-point plan / Review before use</div><h3 id="waTitle">Your adoption outline will appear here.</h3><div id="waBody"><p>Describe the workflow, select the context and create a draft.</p></div></div></div>
+<div class="app-note"><b>Limitations:</b> This is not a real AI agent. It applies a small set of prewritten patterns based on the selections. It does not inspect systems, integrate with tools, measure actual performance, assess legal compliance or make deployment decisions.</div></div></section>
 <section class="section transformation" id="transformation"><div class="wrap"><div class="eyebrow">Organizational transformation experience</div><h2>What could change inside an organization?</h2><p class="intro">Select a fictional organization type and operational challenge. The explorer generates a starting-point transformation plan with discovery questions, possible technology patterns and human safeguards.</p><div class="transform-grid"><div class="transform-panel"><h3>Describe the scenario</h3><div class="field"><label for="orgType">Organization type</label><select id="orgType"><option>Community nonprofit</option><option>Healthcare organization</option><option>Government program</option><option>Growing small business</option><option>Education or workforce provider</option></select></div><div class="field"><label for="orgChallenge">Primary challenge</label><select id="orgChallenge"><option value="intake">Manual intake and fragmented information</option><option value="compliance">Tracking requirements and compliance</option><option value="handoffs">Slow handoffs and unclear ownership</option><option value="insight">Limited visibility into performance</option><option value="training">Inconsistent training and knowledge sharing</option></select></div><div class="field"><label for="orgScale">Approximate team size</label><select id="orgScale"><option>1–10 people</option><option>11–50 people</option><option>51–250 people</option><option>250+ people</option></select></div><button class="action-button" id="buildPlan" type="button">Build a transformation starting plan</button></div><div class="transform-output" aria-live="polite"><div class="eyebrow">Illustrative output / Not an assessment</div><h3 id="planTitle">A clearer intake and information flow</h3><p id="planIntro">A possible starting point for a community nonprofit.</p><ol id="planSteps"><li>Map how requests arrive and where information is re-entered.</li><li>Define a consistent intake and required fields.</li><li>Prototype triage and routing with human review.</li><li>Measure completeness, cycle time and user experience.</li></ol><p id="planGuardrail" class="app-note">Safeguard: do not automate eligibility or consequential decisions without accountable human review, appropriate policy and testing.</p></div></div></div></section>
 <section class="section"><div class="wrap"><div class="eyebrow">Four connected pillars</div><h2>One studio. Multiple fields of exploration.</h2><div class="pillars"><article class="pillar"><b>AI &amp; software innovation</b><p>AI-assisted development, agents, automation, prototypes and emerging technologies.</p></article><article class="pillar"><b>Organizational transformation</b><p>Implementation, process improvement, adoption, operational intelligence and change.</p></article><article class="pillar"><b>People &amp; opportunity</b><p>Learning, workforce transitions, accessibility, economic mobility and inclusion.</p></article><article class="pillar"><b>Research &amp; intelligence</b><p>Civic data, geographic context, statistical reasoning and evidence-led decisions.</p></article></div></div></section>
 </main><footer><div class="wrap">Amy AI Transformation · Interactive concept demonstrations use fictional sample data and do not connect to live systems. <a href="index.html">Return to the portfolio</a>.</div></footer>
@@ -106,5 +129,40 @@ insight:["Operational intelligence with context","Build a small, trusted measure
 training:["A repeatable learning and knowledge system","Make approved guidance easier to find, use and keep current.",["Identify priority roles and moments where help is needed.","Organize approved guidance by task and audience.","Pilot searchable knowledge with clear source dates.","Collect feedback and assign content owners."],"Do not let AI answers replace authoritative policy or expert guidance."]
 };
 document.getElementById("buildPlan").onclick=()=>{const type=document.getElementById("orgType").value,scale=document.getElementById("orgScale").value,c=document.getElementById("orgChallenge").value,p=plans[c];document.getElementById("planTitle").textContent=p[0];document.getElementById("planIntro").textContent="Starting point for a "+type.toLowerCase()+" with a team of "+scale+".";document.getElementById("planSteps").innerHTML=p[2].map(x=>"<li>"+x+"</li>").join("");document.getElementById("planGuardrail").textContent="Human safeguard: "+p[3];};
+</script>
+
+<script>
+(()=>{
+const el=id=>document.getElementById(id);
+const esc=value=>String(value).replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+el("raBuild")?.addEventListener("click",()=>{
+ const q=el("raQuestion").value.trim(),scope=el("raScope").value.trim(),raw=el("raMaterial").value.trim();
+ if(!q){el("raStatus").textContent="Please enter a research question.";el("raQuestion").focus();return;}
+ const words=raw?raw.split(/\s+/).filter(Boolean).length:0;
+ const paragraphs=raw?raw.split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean):[];
+ const html="<h4>Question</h4><p>"+esc(q)+"</p>"+(scope?"<h4>Audience / scope</h4><p>"+esc(scope)+"</p>":"")+
+ "<h4>Material supplied</h4><p>"+(raw?esc(raw).replace(/\n/g,"<br>"):"No source material supplied. Add approved source material before drawing conclusions.")+"</p>"+
+ "<h4>Review prompts</h4><ul><li>Identify the author, publication date and original source for each claim.</li><li>Separate directly supported facts from interpretation and unanswered questions.</li><li>Check whether the material is current, relevant and complete for this question.</li><li>Look for conflicting evidence, missing perspectives and limitations.</li><li>Record citations and verify quotations against the original material.</li></ul>";
+ el("raTitle").textContent="Research brief structure";
+ el("raBody").innerHTML=html;
+ el("raStatus").textContent="Structured "+(words?words+" supplied words across "+paragraphs.length+" paragraph(s).":"your question; no source notes were provided.")+" Nothing was uploaded or sent.";
+});
+el("waBuild")?.addEventListener("click",()=>{
+ const workflow=el("waWorkflow").value.trim(),pain=el("waPain").value,risk=el("waRisk").value;
+ if(!workflow){el("waStatus").textContent="Please describe the workflow first.";el("waWorkflow").focus();return;}
+ const patterns={
+ rework:["Document the repeated fields, handoffs and error points.","Test standardized forms, validation rules or assisted data extraction on a small, low-risk sample."],
+ handoff:["Map who owns each step, what information is lost and where work waits.","Test clearer routing, status visibility and AI-assisted handoff summaries with owner review."],
+ search:["List the approved sources, content owners, update frequency and common questions.","Test a searchable knowledge structure with source dates and links; require users to open authoritative material."],
+ volume:["Classify request types, volumes, exceptions and response requirements.","Test draft responses or routing for routine cases while a person approves every external response."],
+ judgment:["Define the policy, evidence, context and accountable decision owner.","Use technology only to organize information or surface missing fields; keep the judgment and decision with a qualified person."]
+ };
+ const impact=risk==="high"?"Do not automate decisions or eligibility. Require accountable expert review, documented policy, privacy/security review and formal testing before any operational use.":risk==="medium"?"Keep human approval for customer-facing actions. Test accuracy, accessibility, privacy and escalation paths with representative cases.":"Begin with a reversible internal pilot, use fictional or approved test data, and measure time saved alongside error and user-impact rates.";
+ const items=[...patterns[pain],"Name a process owner and define a baseline before piloting.","Set a stop condition, escalation route and review date."];
+ el("waTitle").textContent="A cautious adoption starting plan";
+ el("waBody").innerHTML="<h4>Workflow described</h4><p>"+esc(workflow)+"</p><h4>Suggested exploration steps</h4><ol>"+items.map(x=>"<li>"+esc(x)+"</li>").join("")+"</ol><h4>Risk safeguard</h4><p>"+esc(impact)+"</p><h4>Questions before proceeding</h4><ul><li>What data is involved, who may access it and how long is it retained?</li><li>Who is accountable when the system is wrong or unavailable?</li><li>How can affected people request help or challenge an error?</li><li>What evidence would show improvement without creating new harm?</li></ul>";
+ el("waStatus").textContent="Created a local draft using fixed guidance for your selections. This is not an AI-generated assessment.";
+});
+})();
 </script>
 </body></html>
