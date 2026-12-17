@@ -66,6 +66,16 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 .skip-link:focus{top:12px}
 .data-table{font-size:14px}
 
+
+/* Software Lab: remove reliance on tiny helper text */
+.catalog-label,.catalog button span,.app-kicker,.stat small,.data-table th,.data-table td,
+.transformation .eyebrow,.step small,.demo-meta,.field small,.app-note,.validation-note{
+ font-size:14px!important;line-height:1.55!important
+}
+.intro,p,li,label,.field,.catalog button{font-size:16px;line-height:1.7}
+button{min-height:44px}
+.data-table{font-size:14px!important}
+
 </style>
 </head>
 <body>
@@ -85,8 +95,8 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 <button type="button" data-demo="education" aria-pressed="false"><span>08 · Learning</span>Education &amp; workforce</button>
 <button type="button" data-demo="change" aria-pressed="false"><span>09 · Transformation</span>Organizational change</button>
 <button type="button" data-demo="smallbiz" aria-pressed="false"><span>10 · Small business</span>Small business operations</button>
-</div><p class="catalog-status" id="catalogStatus" role="status" aria-live="polite">Showing 10 demonstrations.</p></aside>
-<section class="app" aria-labelledby="appTitle"><div class="app-head"><div><div class="eyebrow" id="appKicker">01 / AI &amp; automation</div><h3 id="appTitle">AI workflow automation</h3><p id="appSubtitle">Coordinate a request from intake through human-approved handoff.</p></div><span class="demo-label">Interactive prototype · Sample data</span></div><div class="app-body" id="appBody"></div></section></div></div></section>
+</div><p class="catalog-status" id="catalogStatus" role="status" aria-live="polite" role="status" aria-live="polite">Showing 10 demonstrations.</p></aside>
+<section class="app" aria-labelledby="appTitle"><div class="app-head"><div><div class="eyebrow" id="appKicker">01 / AI &amp; automation</div><h3 id="appTitle">AI workflow automation</h3><p id="appSubtitle">Coordinate a request from intake through human-approved handoff.</p></div><span class="demo-label">Interactive prototype · Sample data</span></div><div class="app-body" id="appBody" aria-live="polite" aria-atomic="true"></div></section></div></div></section>
 
 <section class="section creator-console" id="creator-console"><div class="wrap">
 <div class="section-head"><div><div class="eyebrow">Software Lab / Small-business operations</div><h2>Beauty &amp; Lifestyle Brand Console.</h2></div><p class="intro">A concept dashboard for a small beauty or lifestyle brand: organize collaborations, model campaign economics and plan a consistent content calendar. All records and figures are fictional examples.</p></div>
