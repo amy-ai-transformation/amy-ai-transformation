@@ -4,7 +4,7 @@
 
 Building practical technology around **people, data, and opportunity**.
 
-I’m seeking a full-time role in technology implementation, AI adoption and enablement, or product operations. I independently explore problems, develop digital projects and experiment with ways technology can make information and workflows more useful.
+I’m seeking a full-time remote role in technology implementation, client onboarding, customer success, training and enablement, AI adoption, or product operations. My professional background includes supporting platform implementations, translating undocumented processes into operational requirements, training users, developing standard operating procedures and coordinating work toward launch. My independent projects demonstrate how I research a problem, organize information and turn ideas into usable digital experiences.
 
 **[Visit the portfolio](https://amy-ai-transformation.github.io/amy-ai-transformation/)** · **[Connect on LinkedIn](https://www.linkedin.com/in/amy-smithfl2026)**
 
