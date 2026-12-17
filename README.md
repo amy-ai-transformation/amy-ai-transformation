@@ -4,7 +4,7 @@
 
 Building practical technology around **people, data, and opportunity**.
 
-I’m seeking a full-time remote role in technology implementation, client onboarding, customer success, training and enablement, AI adoption, or product operations. My professional background includes supporting platform implementations, translating undocumented processes into operational requirements, training users, developing standard operating procedures and coordinating work toward launch. My independent projects demonstrate how I research a problem, organize information and turn ideas into usable digital experiences.
+I’m seeking a full-time remote role in technology implementation, client onboarding, customer success, training and enablement, AI adoption, or product operations. This portfolio focuses on my independent projects and how I research problems, organize information, explore practical uses of technology and turn ideas into interactive digital experiences. For my professional background and work history, please visit LinkedIn.
 
 **[Visit the portfolio](https://amy-ai-transformation.github.io/amy-ai-transformation/)** · **[Connect on LinkedIn](https://www.linkedin.com/in/amy-smithfl2026)**
 
@@ -18,7 +18,7 @@ An independent civic-data project bringing public information together so people
 - **My contribution:** Independent project research, information architecture, interface and experience design, AI-assisted application development, data-context presentation, and project documentation.
 - **A design decision:** Keep data sources and uncertainty visible, including margins of error where available, and distinguish ZIP Codes from Census ZIP Code Tabulation Areas (ZCTAs).
 - **Next validation:** Continue reviewing geographic matching, statistical calculations, data freshness, accessibility and usability with residents and research users.
-- **Status:** Active development. Consult the live application and source repository for the current implementation and limitations.
+- **Status:** Active development. The live application describes the current experience and its stated limitations.
 
 [Open Zip Lens](https://amy-ai-transformation.github.io/zip-lens/) · [View source repository](https://github.com/amy-ai-transformation/zip-lens)
 
