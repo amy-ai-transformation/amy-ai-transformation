@@ -20,7 +20,7 @@ An independent civic-data project bringing public information together so people
 - **Next validation:** Continue reviewing geographic matching, statistical calculations, data freshness, accessibility and usability with residents and research users.
 - **Status:** Active development. The live application describes the current experience and its stated limitations.
 
-[Open Zip Lens](https://amy-ai-transformation.github.io/zip-lens/) · [View source repository](https://github.com/amy-ai-transformation/zip-lens)
+[Explore the live Zip Lens experience](https://amy-ai-transformation.github.io/zip-lens/)
 
 ### 2. [Same Job, Different Odds](https://amy-ai-transformation.github.io/Same-Job-Different-Odds/)
 **Interactive learning · Economic mobility · Financial literacy**
