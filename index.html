@@ -316,16 +316,13 @@ body{background:radial-gradient(ellipse at 78% 8%,#102c58 0,transparent 36%),var
 :root{--paper:#ffffff;--white:#ffffff}
 html,body{background:#ffffff;color:#111827}
 body{line-height:1.7}
-p,li,dd,dt,label,figcaption,.intro,.section-note,.fineprint{color:#263442}
-.section:not(.lab) .kicker,
-.section:not(.lab) .eyebrow{color:#704600}
-.section:not(.lab) h2,
-.section:not(.lab) h3,
-.section:not(.lab) h4{color:#101820}
-.section:not(.lab) a:not(.button){text-decoration-thickness:1.5px;text-underline-offset:3px}
+.section:not(.lab):not(.organization-section):not(.tour-section) .kicker{color:#704600}
+.section:not(.lab):not(.organization-section):not(.tour-section) .intro{color:#263442}
+.section:not(.lab):not(.organization-section):not(.tour-section) h2{color:#101820}
+.section:not(.lab):not(.organization-section):not(.tour-section) a:not(.button){text-decoration-thickness:1.5px;text-underline-offset:3px}
 button,input,select,textarea{color:#111827}
 :focus-visible{outline:3px solid #005fcc!important;outline-offset:3px!important}
-@media(prefers-contrast:more){body{color:#000}p,li,dd,dt,label,figcaption,.intro,.section-note,.fineprint{color:#111!important}a{ text-decoration:underline!important}}
+@media(prefers-contrast:more){body{color:#000}a{text-decoration:underline!important}}
 </style>
 </head>
 <body>
