@@ -76,11 +76,41 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 button{min-height:44px}
 .data-table{font-size:14px!important}
 
+
+/* Site-wide display and accessibility controls */
+:root[data-display="light"]{color-scheme:light}
+:root[data-display="light"] body{background:#f3efe5;color:#172d40}
+:root[data-display="light"] .section{background:#f3efe5}
+:root[data-display="light"] .app,:root[data-display="light"] .project,:root[data-display="light"] .panel{background:#fffefa;color:#172d40}
+:root[data-display="dark"]{color-scheme:dark}
+:root[data-display="dark"] body,:root[data-display="dark"] .section{background:#142330;color:#f3efe5}
+:root[data-display="dark"] .app,:root[data-display="dark"] .project,:root[data-display="dark"] .panel{background:#1b2f3e;color:#f3efe5;border-color:#526675}
+:root[data-display="dark"] h2,:root[data-display="dark"] h3,:root[data-display="dark"] .app-head h3{color:#f3efe5}
+:root[data-display="dark"] p,:root[data-display="dark"] .intro{color:#d1d8d7}
+:root[data-display="contrast"]{color-scheme:dark}
+:root[data-display="contrast"] body,:root[data-display="contrast"] .section,:root[data-display="contrast"] .hero{background:#000!important;color:#fff!important}
+:root[data-display="contrast"] *{border-color:#fff!important;box-shadow:none!important}
+:root[data-display="contrast"] h1,:root[data-display="contrast"] h2,:root[data-display="contrast"] h3,:root[data-display="contrast"] p,:root[data-display="contrast"] label,:root[data-display="contrast"] a{color:#fff!important}
+:root[data-display="contrast"] button,:root[data-display="contrast"] .btn{background:#000!important;color:#ff0!important;border:2px solid #ff0!important}
+:root[data-large-text="true"]{font-size:120%}
+:root[data-large-text="true"] p,:root[data-large-text="true"] li,:root[data-large-text="true"] label,:root[data-large-text="true"] input,:root[data-large-text="true"] button,:root[data-large-text="true"] .intro,:root[data-large-text="true"] small{font-size:1.12em}
+:root[data-reduce-motion="true"] *, :root[data-reduce-motion="true"] *::before, :root[data-reduce-motion="true"] *::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}
+.display-settings{position:relative}
+.display-settings summary{cursor:pointer;border:1px solid #9eaaab;padding:8px 11px;font-size:11px;color:inherit;list-style:none}
+.display-settings summary::-webkit-details-marker{display:none}
+.display-settings[open] .display-panel{position:absolute;right:0;top:calc(100% + 8px);z-index:30;width:min(300px,85vw);padding:15px;background:#fffefa;color:#172d40;border:1px solid #9eaaab;box-shadow:0 12px 32px #0003}
+.display-panel fieldset{border:0;border-top:1px solid #d9d2c5;padding:10px 0;margin:0}
+.display-panel legend{font-weight:800;font-size:11px;padding-top:8px}
+.display-panel label{display:block;font-size:12px;padding:5px 0}
+.display-panel input{margin-right:7px}
+.display-panel .display-note{font-size:10px;color:#52616b;margin:8px 0 0}
+@media(max-width:760px){.display-settings[open] .display-panel{right:0}}
+
 </style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
-<header><div class="wrap nav"><a class="brand" href="index.html">Amy AI Transformation<small>Independent AI &amp; Innovation Studio</small></a><nav class="navlinks" aria-label="Software Lab navigation"><a href="index.html">Studio home</a><a href="#demonstrations">Demonstrations</a><a href="#research-assistant">Research Assistant</a><a href="#ai-adoption-planner">AI Adoption Planner</a><a href="#transformation">Transformation explorer</a><a href="index.html#opportunities">Open to opportunities</a></nav></div></header>
+<header><div class="wrap nav"><a class="brand" href="index.html">Amy AI Transformation<small>Independent AI &amp; Innovation Studio</small></a><nav class="navlinks" aria-label="Software Lab navigation"><a href="index.html">Studio home</a><a href="#demonstrations">Demonstrations</a><a href="#research-assistant">Research Assistant</a><a href="#ai-adoption-planner">AI Adoption Planner</a><a href="#transformation">Transformation explorer</a><a href="index.html#opportunities">Open to opportunities</a><details class="display-settings" id="displaySettings"><summary aria-label="Accessibility and display settings">Accessibility ▾</summary><div class="display-panel"><fieldset><legend>Color display</legend><label><input type="radio" name="displayTheme" value="default" checked> Original design</label><label><input type="radio" name="displayTheme" value="light"> Light</label><label><input type="radio" name="displayTheme" value="dark"> Dark</label><label><input type="radio" name="displayTheme" value="contrast"> High contrast</label></fieldset><fieldset><legend>Text and motion</legend><label><input type="checkbox" id="displayLargeText"> Larger text</label><label><input type="checkbox" id="displayReduceMotion"> Reduce motion</label></fieldset><p class="display-note">Settings are saved in this browser on this device.</p></div></details></nav></div></header>
 <main id="main-content">
 <section class="hero"><div class="wrap"><div class="eyebrow">Ideas into interactive products / Software Lab</div><h1>The Software Lab.<br><em>Explore what technology could make possible.</em></h1><p>Choose a front-end prototype. The two guided planners use local, rule-based guidance with fictional examples or text you enter. They are not connected to live company systems or an AI model; do not enter confidential information.</p><div class="actions"><a class="btn primary" href="#demonstrations">Explore the demonstrations ↓</a><a class="btn" href="index.html#work">See the real projects</a></div></div></section>
 <section class="section" id="demonstrations"><div class="wrap"><div class="eyebrow">Ten operational concepts + two guided planners</div><h2>Choose a software experience.</h2><p class="intro">Each concept includes functional controls and clearly labeled sample records. Use the selector to switch between application ideas.</p>
@@ -224,5 +254,9 @@ el("waBuild")?.addEventListener("click",()=>{
  el("waStatus").textContent="Created a local draft using fixed guidance for your selections. This is not an AI-generated assessment.";
 });
 })();
+</script>
+<script>
+/* Accessible display preferences */
+(()=>{const root=document.documentElement;const key='amy-software-lab-';const themeInputs=[...document.querySelectorAll('input[name="displayTheme"]')];const large=document.getElementById('displayLargeText');const motion=document.getElementById('displayReduceMotion');function set(k,v){try{localStorage.setItem(key+k,v)}catch(e){}}function get(k){try{return localStorage.getItem(key+k)}catch(e){return null}}const theme=get('theme')||'default';root.dataset.display=theme==='default'?'':theme;themeInputs.forEach(i=>i.checked=i.value===theme);large.checked=get('large')==='true';motion.checked=get('motion')==='true';root.dataset.largeText=String(large.checked);root.dataset.reduceMotion=String(motion.checked);themeInputs.forEach(i=>i.addEventListener('change',()=>{if(i.checked){root.dataset.display=i.value==='default'?'':i.value;set('theme',i.value)}}));large.addEventListener('change',()=>{root.dataset.largeText=String(large.checked);set('large',large.checked)});motion.addEventListener('change',()=>{root.dataset.reduceMotion=String(motion.checked);set('motion',motion.checked)});})();
 </script>
 </body></html>
