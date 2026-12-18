@@ -1,838 +1,457 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#172d40">
-<meta name="description" content="Amy Smith is seeking a full-time remote role in enterprise implementation, client onboarding, customer success, training and enablement, AI adoption or product operations. Explore two independent digital projects.">
-<title>Amy Smith | AI Adoption, Technology Implementation &amp; Product Operations</title>
-<style>
-:root{--navy:#172d40;--deep:#102536;--ink:#203747;--paper:#f3efe5;--white:#fffefa;--green:#47766f;--amber:#d59a48;--clay:#b95f50;--muted:#68766f;--line:#d9d2c5;--serif:Georgia,'Times New Roman',serif;--sans:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.65}a{color:inherit}button,input{font:inherit}button{cursor:pointer}.wrap{width:min(1180px,calc(100% - 48px));margin:auto}.top{position:sticky;top:0;z-index:20;background:#12283a;color:#f8f3e9;border-bottom:1px solid #ffffff20}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.monogram{width:38px;height:38px;border:1px solid #b89a68;color:var(--amber);display:grid;place-items:center;font:24px var(--serif)}.brand b{display:block;font-size:11px;letter-spacing:.17em}.brand small{display:block;color:#c6c8c1;font-size:9px;letter-spacing:.17em}.navlinks{display:flex;align-items:center;gap:24px}.navlinks a{font-size:11px;color:#e2dfd5;text-decoration:none}.navlinks a:hover{color:var(--amber)}.nav-toggle{display:none;background:transparent;color:white;border:1px solid #71808a;padding:8px 11px}
-.hero{background:var(--navy);color:#f8f3e9;position:relative;overflow:hidden;padding:92px 0 52px}.hero:before{content:"";position:absolute;width:650px;height:650px;border:1px solid #ffffff18;border-radius:50%;right:-120px;top:-360px;box-shadow:0 0 0 54px #ffffff08,0 0 0 108px #ffffff05}.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:60px;align-items:center;position:relative}.eyebrow,.kicker{font-size:10px;letter-spacing:.2em;text-transform:uppercase;font-weight:800;color:var(--amber)}h1{font:clamp(48px,7vw,88px)/.98 var(--serif);font-weight:400;letter-spacing:-.05em;max-width:760px;margin:23px 0}.hero h1 em{color:#d9b77f;font-weight:400}.hero-copy{font-size:16px;line-height:1.85;color:#d4dad7;max-width:650px}.actions{display:flex;gap:11px;flex-wrap:wrap;margin-top:28px}.button{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 17px;border:1px solid #9eaaab;text-decoration:none;font-size:11px;letter-spacing:.04em;transition:.2s;background:transparent;color:inherit}.button.primary{background:var(--amber);border-color:var(--amber);color:var(--navy);font-weight:800}.button:hover{transform:translateY(-2px)}.hero-art{min-height:330px;position:relative;display:grid;place-items:center}.orbit{width:min(330px,90%);aspect-ratio:1;border:1px solid #8d9b9b80;border-radius:50%;position:relative;display:grid;place-items:center}.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #8d9b9b55;border-radius:50%;inset:13%}.orbit:after{inset:27%}.orbit-core{width:112px;height:112px;border-radius:50%;background:#d59a48;color:#172d40;display:grid;place-items:center;text-align:center;font:20px/1.1 var(--serif);z-index:1}.orbit-label{position:absolute;background:#20394b;border:1px solid #71838b;padding:8px 11px;color:#e9e4d9;font-size:10px;letter-spacing:.12em;text-transform:uppercase}.orbit-label.one{top:9%;left:6%}.orbit-label.two{right:-4%;top:43%}.orbit-label.three{bottom:9%;left:13%}.hero-foot{position:relative;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-top:65px;padding-top:20px;border-top:1px solid #ffffff30;color:#c7d0cf;font-size:10px;letter-spacing:.14em;text-transform:uppercase}.hero-foot b{color:white}
-.section{padding:82px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:34px}.section h2{font:clamp(36px,4.4vw,54px)/1.05 var(--serif);font-weight:400;letter-spacing:-.035em;color:var(--navy);margin:9px 0 0}.intro{max-width:550px;color:#5d6b6c;font-size:13px}.studio-intro{display:grid;grid-template-columns:.75fr 1.25fr;gap:65px;align-items:start}.studio-intro .statement{font:clamp(26px,3vw,38px)/1.25 var(--serif);color:var(--navy);margin:0}.studio-intro p{margin:0 0 15px;color:#5c6b6b;font-size:14px}.principle-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:38px}.principle{border-top:2px solid var(--green);padding:16px 0}.principle b{font:21px var(--serif);font-weight:400;color:var(--navy)}.principle p{font-size:11px;color:#65716f;margin:5px 0}
-.work{background:#e8e3d8;border-block:1px solid var(--line)}.project-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:20px}.project{background:var(--white);border:1px solid var(--line);display:flex;flex-direction:column;min-width:0}.project-visual{height:230px;background:#e3e4db;position:relative;overflow:hidden}.project-visual svg{width:100%;height:100%;display:block}.project-content{padding:26px;display:flex;flex-direction:column;flex:1}.project-meta{display:flex;justify-content:space-between;gap:12px;align-items:center;color:var(--green);font-size:9px;letter-spacing:.14em;text-transform:uppercase;font-weight:800}.project h3{font:34px/1.1 var(--serif);font-weight:400;color:var(--navy);margin:15px 0 6px}.project h4{font-size:12px;color:var(--green);margin:0 0 12px;font-weight:700}.project p{font-size:12px;color:#5c6969;margin:0 0 15px}.tags{display:flex;gap:6px;flex-wrap:wrap;margin:5px 0 20px}.tag{font-size:9px;letter-spacing:.03em;padding:5px 8px;background:#edf1eb;color:#45675f;border:1px solid #d9e1d8}.project-details{border-top:1px solid var(--line);padding-top:12px;margin:0 0 17px}.project-details summary{list-style:none;cursor:pointer;font-size:11px;font-weight:800;color:var(--navy);display:flex;justify-content:space-between}.project-details summary::-webkit-details-marker{display:none}.project-details summary:after{content:"＋";color:var(--green)}.project-details[open] summary:after{content:"−"}.detail-body{padding:13px 0 2px;font-size:11px;color:#5d6a69}.detail-body ul{padding-left:18px}.project-links{margin-top:auto;display:flex;gap:15px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:15px}.project-links a{font-size:11px;color:var(--navy);font-weight:800;text-decoration:none}.project-links a:hover{color:var(--green)}.project.secondary .project-visual{height:190px}.project.secondary h3{font-size:29px}.project.secondary .project-content{padding:23px}
-.lab{background:var(--navy);color:#f7f2e8}.lab .section h2{color:white}.lab .intro{color:#c5cfce}.lab .kicker{color:var(--amber)}.lab-layout{display:grid;grid-template-columns:.72fr 1.28fr;gap:42px;align-items:start}.lab-aside{border-top:1px solid #60717a;padding-top:17px}.lab-aside p{font-size:12px;color:#c5cfce}.lab-aside .note{border-left:2px solid var(--amber);padding:10px 13px;background:#20394b;font-size:11px;color:#dbe0d9}.lab-main{min-width:0}.searchbar{display:flex;gap:10px;align-items:center;margin:0 0 15px}.searchbar input{width:100%;background:#f8f5ed;border:1px solid #87969a;padding:11px 13px;color:var(--navy);font-size:12px}.searchbar input:focus-visible,button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--amber);outline-offset:3px}.filters{display:flex;gap:7px;flex-wrap:wrap;margin:0 0 18px}.filters button,.chart-controls button,.note-tabs button{background:transparent;border:1px solid #657680;color:#e8e5dc;padding:7px 10px;font-size:10px}.filters button[aria-pressed=true],.chart-controls button[aria-pressed=true],.note-tabs button[aria-selected=true]{background:var(--amber);border-color:var(--amber);color:var(--navy);font-weight:800}.lab-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:11px}.lab-card{border:1px solid #536773;background:#20394b;padding:19px;min-height:170px;transition:.2s}.lab-card:hover{transform:translateY(-3px);border-color:var(--amber)}.lab-card[hidden]{display:none}.lab-card .num{font:25px var(--serif);color:var(--amber)}.lab-card h3{font:22px var(--serif);font-weight:400;margin:10px 0 6px}.lab-card p{font-size:11px;color:#c5cfce;margin:0}.lab-card small{display:block;color:#d6b77f;font-size:9px;letter-spacing:.12em;text-transform:uppercase;margin-top:14px}.lab-empty{display:none;padding:17px;border:1px dashed #83939a;color:#dce1dc;font-size:12px}.lab-empty.show{display:block}.count{font-size:10px;color:#c5cfce;margin:0 0 12px}
-.data-section{background:#f8f5ed}.data-layout{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:center}.data-copy p{font-size:13px;color:#5e6c6c}.data-callout{border-left:3px solid var(--clay);padding:12px 15px;background:#eee9df;font-size:11px;color:#586665}.viz{background:white;border:1px solid var(--line);padding:22px}.viz-head{display:flex;justify-content:space-between;gap:15px;align-items:start}.viz-head strong{font:22px var(--serif);font-weight:400;color:var(--navy)}.viz-head span{font-size:9px;color:#6a7773;letter-spacing:.1em;text-transform:uppercase}.viz svg{width:100%;height:auto;display:block;margin-top:14px}.chart-controls{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}.chart-controls button{color:#526266;border-color:var(--line)}.chart-controls button[aria-pressed=true]{color:var(--navy);border-color:var(--amber)}.viz-caption{font-size:10px;color:#7b817a;margin-top:10px}
-.notebook{background:#e9e5da;border-block:1px solid var(--line)}.notebook-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:48px}.note-list{display:grid;gap:8px}.note-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}.note-tabs button{color:#53636a;border-color:#aeb5ad}.note-panel{background:#fffefa;border:1px solid var(--line);padding:25px;min-height:190px}.note-panel .stamp{font-size:9px;color:var(--green);font-weight:800;letter-spacing:.16em;text-transform:uppercase}.note-panel h3{font:27px var(--serif);font-weight:400;color:var(--navy);margin:9px 0}.note-panel p{font-size:12px;color:#5d6b6b;margin:0}.note-panel ul{font-size:11px;color:#5d6b6b;padding-left:18px}
-.process{display:grid;grid-template-columns:.7fr 1.3fr;gap:45px}.process-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:9px}.process-step{border-top:2px solid var(--green);padding-top:12px}.process-step b{display:block;font:24px var(--serif);color:var(--green)}.process-step span{font-size:10px;color:#5d6b6b}.cta{background:var(--navy);color:#f7f2e8;padding:58px 0}.cta-inner{display:flex;align-items:center;justify-content:space-between;gap:30px}.cta h2{font:clamp(30px,4vw,45px)/1.1 var(--serif);font-weight:400;margin:8px 0;color:white}.cta p{font-size:12px;color:#c5cfce;max-width:540px}.footer{background:var(--deep);color:#dce0d8;padding:30px 0}.footer-inner{display:flex;justify-content:space-between;gap:20px;align-items:center}.footer strong{font:21px var(--serif);font-weight:400}.footer p,.fineprint{font-size:10px;color:#b7c0bc;margin:4px 0 0}.footer a{color:#e4c18a;font-size:11px;text-decoration:none}.fineprint{border-top:1px solid #ffffff25;padding-top:14px;margin-top:20px}
-@media(max-width:850px){.hero-grid{grid-template-columns:1fr .65fr;gap:20px}.project-grid{grid-template-columns:1fr 1fr}.lab-layout,.data-layout,.notebook-grid,.process,.studio-intro{grid-template-columns:1fr;gap:25px}.section-head{display:block}.section-head .intro{margin-top:12px}}
-@media(max-width:650px){.wrap{width:min(100% - 34px,1180px)}.nav{height:auto;min-height:68px;flex-wrap:wrap;padding:10px 0}.nav-toggle{display:block}.navlinks{display:none;order:3;width:100%;padding:8px 0 12px;gap:16px;flex-wrap:wrap}.navlinks.open{display:flex}.hero{padding:62px 0 38px}.hero-grid{grid-template-columns:1fr}.hero-art{min-height:245px}.orbit{width:235px}.orbit-core{width:88px;height:88px;font-size:17px}.hero-foot{margin-top:35px}.section{padding:58px 0}.project-grid{grid-template-columns:1fr}.project.secondary .project-visual{height:210px}.lab-grid{grid-template-columns:1fr}.principle-row{grid-template-columns:1fr}.process-steps{grid-template-columns:repeat(2,1fr);row-gap:18px}.cta-inner,.footer-inner{align-items:flex-start;flex-direction:column}.viz{padding:15px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amy Smith | Implementation, Onboarding & AI Adoption</title>
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FAF9F6;
+      --surface: #FFFFFF;
+      --surface-tint: #F1F5F4;
+      --text: #111827;
+      --text-muted: #4B5563;
+      --accent: #0F5C58;
+      --accent-hover: #0B4643;
+      --accent-soft: #E6F2F1;
+      --border: #E5E7EB;
+      --radius: 14px;
+      --shadow: 0 4px 20px rgba(17, 24, 39, 0.05);
+    }
 
-/* Interactive portfolio map */
-.map-section{background:#f3efe5;border-block:1px solid var(--line)}
-.map-explorer{display:grid;grid-template-columns:1.25fr .75fr;gap:22px;align-items:stretch}
-.map-board{background:#fffefa;border:1px solid var(--line);padding:22px;min-width:0}
-.map-toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin-bottom:18px}
-.map-toolbar label{font-size:10px;color:#5c6969;display:flex;gap:8px;align-items:center}
-.map-toolbar select,.map-toolbar input{font:inherit;font-size:11px;border:1px solid #c9c3b8;background:#fffefa;color:var(--navy);padding:9px 10px;max-width:100%}
-.state-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-template-rows:repeat(8,36px);gap:5px;min-width:0}
-.state-tile{border:1px solid #b8c8bb;background:#e5ece5;color:#24473f;font-size:10px;font-weight:800;padding:0;min-width:0;transition:background .15s,border-color .15s,transform .15s}
-.state-tile:hover{background:#d2dfd4;transform:translateY(-2px)}
-.state-tile[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:white;box-shadow:0 0 0 2px var(--amber)}
-.state-tile[hidden]{display:none}
-.map-extras{display:flex;gap:7px;margin-top:12px;flex-wrap:wrap}
-.map-extras button{border:1px solid #b8c8bb;background:#edf1eb;color:#24473f;padding:7px 10px;font-size:10px}
-.map-extras button[aria-pressed=true]{background:var(--navy);color:white}
-.map-aside{background:var(--navy);color:#f8f3e9;padding:25px;display:flex;flex-direction:column;justify-content:space-between}
-.map-aside .kicker{color:var(--amber)}
-.map-aside h3{font:32px/1.1 var(--serif);font-weight:400;margin:12px 0}
-.map-aside p{font-size:12px;color:#cbd4d0}
-.map-selection{border-top:1px solid #ffffff35;margin-top:20px;padding-top:17px}
-.map-selection strong{display:block;font:24px var(--serif);font-weight:400}
-.map-selection span{font-size:10px;color:#cbd4d0}
-.map-disclaimer{margin-top:14px;padding:12px 14px;border-left:3px solid var(--amber);background:#20394b;color:#dce2dc;font-size:10px}
-.map-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
-.map-actions a,.map-actions button{border:1px solid #aebbb7;background:transparent;color:white;padding:10px 12px;text-decoration:none;font-size:10px}
-.map-actions a.primary{background:var(--amber);border-color:var(--amber);color:var(--navy);font-weight:800}
-.map-status{font-size:10px;color:#5d6b6b;margin:10px 0 0}
-@media(max-width:850px){.map-explorer{grid-template-columns:1fr}.state-grid{grid-template-rows:repeat(8,32px)}}
-@media(max-width:520px){.map-board{padding:12px}.state-grid{grid-template-rows:repeat(8,26px);gap:3px}.state-tile{font-size:8px}.map-aside{padding:20px}}
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
+    html {
+      scroll-behavior: smooth;
+    }
 
-/* Innovation Lab expansion */
-.lab-hero-visual{width:100%;max-width:540px;border:1px solid #597482;background:#071a2a;box-shadow:0 24px 60px #06111d80;overflow:hidden}
-.lab-hero-visual svg{display:block;width:100%;height:auto}
-.workflow-section{background:#e8e3d8;border-block:1px solid var(--line)}
-.workflow-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.workflow-card{background:#fffefa;border:1px solid var(--line);padding:22px;min-height:220px}
-.workflow-card .icon{font-size:23px;color:var(--green)}
-.workflow-card h3{font:25px var(--serif);font-weight:400;color:var(--navy);margin:12px 0 7px}
-.workflow-card p{font-size:12px;color:#5c6969}
-.workflow-flow{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin-top:24px}
-.workflow-flow span{background:var(--navy);color:#fff;padding:8px 11px;font-size:10px;letter-spacing:.04em}
-.workflow-flow i{font-style:normal;color:var(--green);font-weight:800}
-.learning-customizer{background:#f8f5ed;border-block:1px solid var(--line)}
-.learning-customizer-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}
-.learning-customizer-panel{background:#172d40;color:#f8f3e9;padding:28px}
-.learning-customizer-panel h3{font:34px var(--serif);font-weight:400;margin:8px 0}
-.learning-customizer-panel p{font-size:12px;color:#d2dad5}
-.learning-customizer-options{display:grid;grid-template-columns:1fr 1fr;gap:9px}
-.learning-customizer-option{background:#fffefa;border:1px solid var(--line);padding:16px}
-.learning-customizer-option b{font:20px var(--serif);font-weight:400;color:var(--navy)}
-.learning-customizer-option p{font-size:11px;color:#63706d;margin:6px 0 0}
-@media(max-width:850px){.workflow-grid{grid-template-columns:1fr 1fr}.learning-customizer-grid{grid-template-columns:1fr}}
-@media(max-width:600px){.workflow-grid,.learning-customizer-options{grid-template-columns:1fr}}
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 17px;
+      -webkit-font-smoothing: antialiased;
+    }
 
+    h1, h2, h3, h4 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      line-height: 1.25;
+      color: var(--text);
+    }
 
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
 
-.future-skills-art{margin:0 0 28px;background:#172d40;border:1px solid #c9c1b2;overflow:hidden}.future-skills-art img{display:block;width:100%;height:auto;max-height:420px;object-fit:cover}.future-skills-art figcaption{padding:10px 16px;color:#e8c58b;background:#172d40;font-size:10px;letter-spacing:.12em;text-transform:uppercase}
-/* Women and girls: future skills pathway */
-.future-skills{background:#f8f5ed;border-block:1px solid var(--line)}
-.future-skills-intro{display:grid;grid-template-columns:.8fr 1.2fr;gap:35px;align-items:start;margin:8px 0 30px}
-.future-skills-statement{font:clamp(25px,3vw,36px)/1.2 var(--serif);color:var(--navy);margin:0}
-.future-skills-intro p:last-child{font-size:13px;color:#5c6969;margin:0}
-.future-pathways{display:grid;grid-template-columns:repeat(4,1fr);gap:11px}
-.future-pathway{background:#fffefa;border:1px solid var(--line);border-top:3px solid var(--green);padding:19px;min-width:0}
-.future-pathway span{font-size:9px;letter-spacing:.13em;font-weight:800;color:var(--green)}
-.future-pathway h3{font:23px/1.1 var(--serif);font-weight:400;color:var(--navy);margin:12px 0 8px}
-.future-pathway p{font-size:11px;color:#5c6969;min-height:105px}
-.future-pathway small{display:block;border-top:1px solid var(--line);padding-top:10px;font-size:9px;color:#68766f;line-height:1.6}
-.future-skills-footer{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:15px}
-.future-skills-footer>div{background:#e9e5da;padding:18px}
-.future-skills-footer b{font:20px var(--serif);font-weight:400;color:var(--navy)}
-.future-skills-footer p{font-size:11px;color:#5c6969;margin:5px 0 0}
-@media(max-width:850px){.future-pathways{grid-template-columns:1fr 1fr}.future-skills-intro{grid-template-columns:1fr;gap:14px}}
-@media(max-width:560px){.future-pathways,.future-skills-footer{grid-template-columns:1fr}.future-pathway p{min-height:0}}
-/* Added portfolio showcases */
-.added-section{padding:78px 0;border-top:1px solid var(--line)}
-.workflow-demo{display:grid;grid-template-columns:.8fr 1.2fr;gap:24px}
-.workflow-controls{display:grid;gap:8px}
-.workflow-controls button{border:1px solid #b9c4bb;background:#fffefa;color:var(--navy);padding:13px;text-align:left;font-size:12px}
-.workflow-controls button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
-.workflow-stage{background:#172d40;color:#f8f3e9;padding:25px;min-height:280px}
-.workflow-stage h3{font:30px var(--serif);font-weight:400;margin:5px 0 12px}
-.workflow-stage p{font-size:12px;color:#d2dbd7}
-.handoff{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:20px}
-.handoff span{border:1px solid #82949a;padding:9px 11px;font-size:10px}
-.handoff b{color:var(--amber)}
-.customizer{display:grid;grid-template-columns:.8fr 1.2fr;gap:22px}
-.customizer-controls,.customizer-preview{padding:22px;border:1px solid var(--line);background:#fffefa}
-.customizer-controls label{display:block;font-size:11px;font-weight:700;margin:0 0 14px}
-.customizer-controls select,.customizer-controls input{display:block;width:100%;margin-top:6px;padding:10px;border:1px solid #c9c3b8;background:white;color:var(--navy)}
-.learn-preview{padding:24px;background:#172d40;color:white;min-height:230px;border-top:6px solid var(--amber)}
-.learn-preview h3{font:30px var(--serif);font-weight:400;margin:8px 0}
-.learn-preview p{font-size:12px;color:#d5dfda}
-.tool-grid,.case-grid,.milestone-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.tool-card,.case-card,.milestone{background:#fffefa;border:1px solid var(--line);padding:19px}
-.tool-card h3,.case-card h3{font:22px var(--serif);font-weight:400;color:var(--navy);margin:8px 0}
-.tool-card p,.case-card p,.milestone p{font-size:11px;color:#5c6969}
-.tool-card small,.case-card small,.milestone small{font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--green);font-weight:800}
-.milestone{border-top:3px solid var(--green)}
-.milestone b{font:24px var(--serif);color:var(--navy)}
-.heat-art{background:#102536;padding:18px;border:1px solid #49616d}
-.heat-art svg{width:100%;height:auto;display:block}
-.section-note{font-size:10px;color:#6b7772;margin-top:12px}
-@media(max-width:750px){.workflow-demo,.customizer{grid-template-columns:1fr}.tool-grid,.case-grid,.milestone-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:520px){.tool-grid,.case-grid,.milestone-grid{grid-template-columns:1fr}.added-section{padding:55px 0}}
+    a:hover {
+      text-decoration: underline;
+    }
 
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
 
-/* Make tour playback unmistakable */
-.tour-status{display:block;flex-basis:100%;font-size:10px;letter-spacing:.08em;color:#d9b77f;min-height:18px}
-.tour-visual.is-playing .tour-orbit{animation-duration:2.4s}
-.tour-visual.is-playing .tour-node{animation-duration:.8s}
-.tour-visual.is-playing .tour-core{box-shadow:0 0 28px #d59a48aa}
-.tour-visual.is-playing:after{content:"PLAYING";position:absolute;right:14px;top:14px;padding:6px 9px;border:1px solid #d59a48;background:#102536;color:#f8f3e9;font-size:9px;letter-spacing:.16em}
-/* 60-second motion-led studio reel */
-.tour-visual{isolation:isolate}
-.tour-visual:before{content:"";position:absolute;inset:-35%;z-index:-1;background:conic-gradient(from 0deg,transparent,#48b9b0aa,transparent,#d59a4880,transparent);opacity:.45;animation:reelSpin 24s linear infinite}
-.tour-orbit{animation:reelFloat 7s ease-in-out infinite}
-.tour-orbit:before{animation:reelPulse 4s ease-in-out infinite}
-.tour-node{animation:reelGlow 3.2s ease-in-out infinite alternate}
-.tour-node.n2{animation-delay:.8s}.tour-node.n3{animation-delay:1.6s}
-.tour-visual[data-scene="data"]{background:radial-gradient(circle at 50% 45%,#47766f 0,#12394c 42%,#071a2a 78%)}
-.tour-visual[data-scene="learning"]{background:radial-gradient(circle at 50% 45%,#9b7040 0,#3b3940 42%,#071a2a 78%)}
-.tour-visual[data-scene="workflow"]{background:radial-gradient(circle at 50% 45%,#356d88 0,#18364b 42%,#071a2a 78%)}
-.tour-visual-caption{position:absolute;left:17px;bottom:13px;font-size:8px;letter-spacing:.18em;color:#dce5df}
-.tour-visual-caption span{color:#d59a48}
-.tour-controls button:disabled{opacity:.45;cursor:not-allowed}
-.tour-progress span{width:0;transition:width .25s linear}
-@keyframes reelSpin{to{transform:rotate(360deg)}}
-@keyframes reelFloat{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-7px) scale(1.025)}}
-@keyframes reelPulse{0%,100%{opacity:.45;transform:scale(.98)}50%{opacity:1;transform:scale(1.03)}}
-@keyframes reelGlow{from{box-shadow:0 0 0 #d59a4800}to{box-shadow:0 0 18px #d59a4870}}
-@media(prefers-reduced-motion:reduce){.tour-visual:before,.tour-orbit,.tour-orbit:before,.tour-node{animation:none!important}}
-/* Visitor-first interactive portfolio tour */
-.tour-section{background:#102536;color:#f8f3e9;padding:72px 0;border-block:1px solid #435966}
-.tour-section .section-head h2{color:#fff}
-.tour-section .intro{color:#c5cfce}
-.tour-shell{display:grid;grid-template-columns:.8fr 1.2fr;gap:20px;align-items:stretch}
-.tour-visual{position:relative;overflow:hidden;min-height:300px;background:radial-gradient(circle at 50% 45%,#1d7180 0,#12394c 38%,#071a2a 76%);border:1px solid #597482;display:grid;place-items:center;padding:24px}
-.tour-orbit{width:min(250px,75%);aspect-ratio:1;border:1px solid #76c6c8;border-radius:50%;display:grid;place-items:center;position:relative;box-shadow:0 0 50px #1aa9b855}
-.tour-orbit:before,.tour-orbit:after{content:"";position:absolute;inset:13%;border:1px solid #d59a4877;border-radius:50%}
-.tour-orbit:after{inset:29%;border-color:#83c7c5}
-.tour-core{z-index:1;width:94px;height:94px;border-radius:50%;background:#d59a48;color:#102536;display:grid;place-items:center;text-align:center;font:19px/1.1 Georgia,serif}
-.tour-node{position:absolute;padding:7px 10px;background:#173c50;border:1px solid #6c9ba2;color:#fff;font-size:9px;letter-spacing:.1em;text-transform:uppercase}
-.tour-node.n1{top:7%;left:-8%}.tour-node.n2{right:-17%;top:44%}.tour-node.n3{bottom:8%;left:-9%}
-.tour-copy{background:#20394b;border:1px solid #536d78;padding:28px;display:flex;flex-direction:column;justify-content:space-between}
-.tour-copy .kicker{color:#e2b66d}.tour-copy h3{font:clamp(28px,3vw,40px)/1.1 Georgia,serif;font-weight:400;margin:12px 0}.tour-copy p{font-size:13px;color:#d1dad6;max-width:580px}
-.tour-progress{height:4px;background:#526873;margin:22px 0 16px}.tour-progress span{display:block;height:100%;width:25%;background:#d59a48;transition:width .25s}
-.tour-controls{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.tour-controls button{border:1px solid #a8b6b4;background:transparent;color:white;padding:10px 14px;font-size:11px}.tour-controls button.primary{background:#d59a48;color:#102536;border-color:#d59a48;font-weight:800}
-.tour-demos{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
-.tour-demo{display:block;text-decoration:none;background:#173447;border:1px solid #536d78;padding:17px;transition:transform .2s,border-color .2s}
-.tour-demo:hover{transform:translateY(-3px);border-color:#d59a48}.tour-demo b{display:block;color:#e4bd7b;font:22px Georgia,serif;font-weight:400}.tour-demo strong{display:block;color:#fff;font-size:12px;margin:8px 0 4px}.tour-demo span{font-size:10px;color:#c5cfce}
-@media(max-width:760px){.tour-shell{grid-template-columns:1fr}.tour-visual{min-height:245px}.tour-demos{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){.tour-progress span,.tour-demo{transition:none}}
+    /* Navigation */
+    header {
+      background: rgba(250, 249, 246, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
 
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 72px;
+      gap: 16px;
+    }
 
-/* Mission and organization collaboration sections */
-.mission-section{background:#ffffff;border-block:2px solid #172d40;color:#111827}
-.mission-section .kicker{color:#173f35}
-.mission-section .section-head .intro{color:#202b36;font-size:16px;line-height:1.75}
-.mission-section h2{color:#101820}
-.mission-grid{display:grid;grid-template-columns:minmax(0,900px);gap:10px;align-items:start;padding:28px 0;max-width:960px;margin:0 auto}
-.mission-lead,.mission-copy{font-size:18px;line-height:1.9;color:#111827;max-width:78ch}
-.mission-lead p,.mission-copy p{margin:0 0 20px}
-.mission-copy{padding-top:0}
-.mission-quote{max-width:25ch}
-.mission-quote{font:clamp(29px,3.4vw,44px)/1.2 Georgia,serif;color:#101820;margin:0 0 24px}
-.mission-section .fineprint{color:#263442;font-size:14px;line-height:1.7;border-top:1px solid #65717c;padding-top:14px;margin-top:22px}
-.mission-pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;border-top:2px solid #263442;padding-top:20px}
-.mission-pillars div,.org-fit>div{display:flex;flex-direction:column;gap:8px}
-.mission-pillars b,.org-fit b{font:22px Georgia,serif;color:#101820}
-.mission-pillars span,.org-fit p{font-size:15px;line-height:1.7;color:#202b36;margin:0}
-.organization-section{background:#102536;color:#f3efe5}
-.organization-section .section-head h2{color:#fff}
-.organization-section .intro{color:#c5cfce}
-.org-intro{display:grid;grid-template-columns:.8fr 1.2fr;gap:30px;padding:18px 0 28px;border-bottom:1px solid #526873}
-.org-intro p{font-size:13px;line-height:1.8;color:#d1dad6;margin:0}
-.org-statement{font:clamp(26px,3vw,39px)/1.15 Georgia,serif!important;color:#e8c58b!important}
-.org-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:24px 0}
-.org-grid article{padding:22px;background:#20394b;border:1px solid #536d78}
-.org-grid article span{font-size:9px;letter-spacing:.15em;color:#e2b66d}
-.org-grid h3{font:23px/1.2 Georgia,serif;font-weight:400;color:#fff;margin:12px 0 8px}
-.org-grid article p{font-size:12px;line-height:1.7;color:#d1dad6;margin:0}
-.org-fit{display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:20px 0;border-top:1px solid #526873}
-.org-fit b{color:#e8c58b}
-.org-fit p{color:#d1dad6;margin-top:4px}
-.organization-section .section-note{color:#c5cfce}
-@media(max-width:700px){.mission-grid,.org-intro{grid-template-columns:1fr;gap:12px}.mission-pillars{grid-template-columns:1fr}.org-grid,.org-fit{grid-template-columns:1fr}}
+    .brand {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 1.15rem;
+      color: var(--text);
+      letter-spacing: -0.02em;
+    }
 
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
 
-/* Reference-inspired homepage interface */
-:root{--gold:#f2bd62;--night:#061c35;--midnight:#092747}
-html{scroll-padding-top:92px}
-.top{background:rgba(4,24,47,.97);backdrop-filter:blur(12px);border-bottom:1px solid #f4c66a45}
-.nav{height:84px}.brand{gap:15px}.monogram{width:66px;height:58px;border:0;border-right:1px solid #e7c27b;font:italic 55px Georgia;color:#fff;position:relative}.monogram span{position:absolute;color:#f3bc59;font:20px Georgia;right:5px;top:1px}.brand-name b{font:29px Georgia,serif;letter-spacing:-.04em;text-transform:none;color:#fff}.brand-name small{font:italic 16px Georgia;color:#f2c66f;letter-spacing:0}.navlinks{gap:clamp(12px,2vw,28px)}.navlinks a{font-size:12px;font-weight:650;color:#f7f2e9}.navlinks a[aria-current=page]{border-bottom:3px solid var(--gold);padding-bottom:24px;margin-bottom:-27px}.navlinks .nav-connect{background:linear-gradient(110deg,#f7d38a,#efb84e);color:#132a43;border-radius:30px;padding:11px 18px;font-weight:800}.nav-connect span{display:inline-grid;place-items:center;border-radius:4px;background:#123451;color:white;padding:1px 4px;margin-left:6px}
-.hero-reference{padding:36px 0 20px;min-height:405px;background:linear-gradient(105deg,#041b34 0%,#07365b 50%,#12385a 100%)}.hero-reference:before{display:none}.hero-reference .hero-grid{grid-template-columns:1.1fr 1fr;gap:5px;min-height:390px}.hero-copy-block{position:relative;z-index:2;padding:18px 0 28px}.hero-reference .eyebrow{font-size:9px;color:#f5c46f;letter-spacing:.18em}.hero-reference h1{font-size:clamp(39px,4.2vw,66px);line-height:1.02;max-width:800px;margin:19px 0 16px;letter-spacing:-.035em}.hero-reference h1 em{color:#f4bd5d;font-weight:700;font-style:normal}.hero-reference .hero-copy{font:16px/1.45 Georgia,serif;max-width:560px;color:#f3f4f5}.hero-reference .button.primary{border-radius:28px;padding:14px 24px;font:700 14px Georgia;background:linear-gradient(110deg,#f8d58c,#efb346);box-shadow:0 7px 20px #0004}.hero-world{min-height:390px;position:relative;align-self:stretch;overflow:hidden}.hero-world svg{width:100%;height:100%;max-height:410px;position:absolute;inset:0}.world-caption{position:absolute;bottom:12px;right:12px;font-size:8px;letter-spacing:.18em;color:#d6f4f7}.hero-tagline{position:absolute;right:0;top:20px;font:italic 18px/1.2 Georgia;color:#fff;text-shadow:0 2px 10px #000}
-.gateway-section{padding:0 0 20px;background:linear-gradient(#123b5d,#d8e5eb 90%)}.gateway-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;position:relative;z-index:3}.gateway-card{min-height:210px;position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:flex-start;padding:16px 15px 0;background:linear-gradient(160deg,#fff 0%,#f4f1e8 66%,#b7d6e8 100%);border:1px solid #d6e2e9;border-radius:16px 16px 13px 13px;text-decoration:none;color:#102e4b;box-shadow:0 8px 22px #051b3040;transition:transform .2s,box-shadow .2s}.gateway-card:hover,.gateway-card:focus-visible{transform:translateY(-6px);box-shadow:0 15px 28px #051b3060}.gateway-icon{font:34px/1 Georgia;color:#0c355b;margin-bottom:7px}.gateway-card strong{font:700 17px/1.02 Georgia;max-width:100%;position:relative;z-index:1}.gateway-card>span:not(.gateway-icon):not(.gateway-art){font:12px/1.2 Georgia;margin-top:6px;max-width:95%;position:relative;z-index:1}.gateway-art{height:85px;width:calc(100% + 30px);margin:8px -15px 0;position:relative;display:block;overflow:hidden;background:linear-gradient(145deg,#062c59,#0877b4 55%,#f2c879)}.gateway-art:before{content:"";position:absolute;inset:0;background-image:radial-gradient(#fff8 1px,transparent 1px);background-size:12px 12px;opacity:.6}.gateway-arrow{position:absolute;right:9px;bottom:8px;z-index:2;border-radius:50%;background:#f4c46b;color:#102b48;width:34px;height:34px;display:grid;place-items:center;font-size:21px;box-shadow:0 2px 7px #0003}.art-map:after{content:"";position:absolute;inset:12px 24px;background:linear-gradient(130deg,#18a8dc,#f7be57);clip-path:polygon(3% 20%,20% 5%,32% 15%,44% 8%,60% 18%,73% 12%,92% 30%,85% 50%,96% 67%,72% 78%,62% 95%,45% 75%,27% 83%,12% 58%);filter:drop-shadow(0 0 9px #8feaff)}.art-path{background:linear-gradient(145deg,#e8d6a9,#7ba4bd)}.art-path:after{content:"";position:absolute;left:48%;top:-10px;height:120px;border-left:5px solid #fff;transform:rotate(8deg);box-shadow:12px 0 #9d5c35,-12px 0 #47766f}.art-ai{display:grid;place-items:center}.art-ai i{font:italic 36px Georgia;color:#8defff;border:2px solid #8defff;padding:4px 20px;box-shadow:0 0 25px #26caff}.art-people{display:flex;justify-content:center;align-items:flex-end;gap:10px;background:linear-gradient(#f8b7a0,#394b78)}.art-people i{font:38px Georgia;color:#101d39;text-shadow:0 -14px 0 #101d39;margin-bottom:14px}.art-flow{display:flex;justify-content:center;align-items:center;gap:8px}.art-flow i{width:29px;height:29px;border:2px solid #a3f1ff;border-radius:7px;box-shadow:0 0 12px #48caff;position:relative}.art-flow i:after{content:"";position:absolute;left:100%;top:12px;width:8px;border-top:1px solid #fff}.art-buildings{display:flex;align-items:end;justify-content:center;gap:4px;background:linear-gradient(#9cc9e2,#f4c77a)}.art-buildings i{width:24px;height:58px;background:linear-gradient(90deg,#0a3156,#2579a5);border:1px solid #c8e8f4}.art-buildings i:nth-child(2){height:72px;width:32px}
-.mission-ribbon{padding:0 0 24px;background:linear-gradient(#d8e5eb,#0a2948)}.ribbon-grid{display:grid;grid-template-columns:1fr 1.1fr 1fr;align-items:center;min-height:138px;background:#061e3a;border:1px solid #d6b875;border-radius:18px;color:#fff;padding:16px 26px;box-shadow:0 10px 30px #06182e55}.ribbon-mission,.ribbon-github{display:flex;align-items:center;gap:15px}.ribbon-mission{border-right:1px solid #d4bd92;padding-right:18px}.ribbon-github{border-left:1px solid #d4bd92;padding-left:22px}.ribbon-bulb,.github-mark{font-size:42px;color:#f4c66d;min-width:55px;text-align:center}.github-mark{color:white}.ribbon-grid h2{font:22px Georgia;color:#f4c66d;margin:0 0 4px}.ribbon-grid p{font:12px/1.3 Georgia;margin:0 0 8px;color:#e5eaf0}.ribbon-grid a{display:inline-block;border-radius:20px;padding:8px 15px;background:#f4c66d;color:#102b48;text-decoration:none;font:700 11px Georgia}.ribbon-center{text-align:center;font:italic clamp(20px,2.6vw,34px) Georgia;padding:12px;color:#fff}.ribbon-center em{color:#f4c66d}
-@media(max-width:1000px){.gateway-grid{grid-template-columns:repeat(3,1fr)}.gateway-card{min-height:200px}.navlinks{gap:12px}.brand-name b{font-size:23px}}
-@media(max-width:760px){.nav{height:auto;min-height:72px;flex-wrap:wrap;padding:9px 0}.brand-name b{font-size:21px}.brand-name small{font-size:13px}.nav-toggle{display:block;border-radius:20px}.navlinks{display:none;order:3;width:100%;padding:10px 0 14px;gap:15px;flex-wrap:wrap}.navlinks.open{display:flex}.navlinks a[aria-current=page]{padding-bottom:0;margin-bottom:0}.hero-reference .hero-grid{grid-template-columns:1fr;gap:0}.hero-reference{padding-top:25px}.hero-reference h1{font-size:clamp(37px,8vw,55px)}.hero-world{min-height:260px;max-height:290px}.hero-tagline{font-size:14px;top:8px}.gateway-grid{grid-template-columns:repeat(2,1fr);gap:9px}.gateway-card{min-height:190px;padding:13px 12px 0}.gateway-card strong{font-size:16px}.gateway-card>span:not(.gateway-icon):not(.gateway-art){font-size:11px}.gateway-art{width:calc(100% + 24px);margin-left:-12px;margin-right:-12px;height:80px}.ribbon-grid{grid-template-columns:1fr;gap:14px;padding:18px}.ribbon-mission{border-right:0;border-bottom:1px solid #d4bd92;padding:0 0 13px}.ribbon-center{border-bottom:1px solid #d4bd92}.ribbon-github{border-left:0;padding:0}.hero-reference .hero-copy{font-size:15px}}
-@media(max-width:390px){.gateway-grid{grid-template-columns:1fr 1fr}.gateway-card{min-height:180px}.brand-name b{font-size:18px}.monogram{width:50px;font-size:46px}}
+    .nav-links a {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      font-weight: 500;
+    }
 
-\n/* Four-pillar, Software Lab and opportunity additions */\n.pillar-section{background:#f8f5ed;border-block:1px solid var(--line)}.pillar-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.pillar-grid article{background:#fffefa;border:1px solid var(--line);border-top:3px solid var(--green);padding:20px}.pillar-grid article span{font-size:9px;letter-spacing:.14em;color:var(--green);font-weight:800}.pillar-grid h3{font:24px/1.12 var(--serif);font-weight:400;color:var(--navy);margin:12px 0 8px}.pillar-grid p{font-size:11px;color:#5c6969}.software-gateway{background:var(--navy);color:#f8f3e9;padding:68px 0}.software-gateway h2{color:#fff}.software-gateway p{max-width:620px;color:#cbd5d0;font-size:13px}.software-gateway .section-note{color:#cbd5d0}.software-gateway-grid{display:grid;grid-template-columns:1fr .8fr;gap:45px;align-items:center}.software-gateway-art{min-height:280px;position:relative;display:grid;place-items:center;background:radial-gradient(circle,#24536a 0,transparent 65%)}.software-orbit{width:210px;aspect-ratio:1;border:1px solid #7bbfc1;border-radius:50%;box-shadow:0 0 0 28px #ffffff08,0 0 0 58px #ffffff05}.software-node{position:absolute;padding:9px 12px;background:#20394b;border:1px solid #66818a;color:#f7f2e8;font-size:10px}.software-node.n1{top:8%;left:8%}.software-node.n2{top:42%;right:0}.software-node.n3{bottom:9%;left:8%}.software-node.n4{top:8%;right:9%}.opportunity-section{background:#e9e5da;border-block:1px solid var(--line)}.opportunity-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:45px;align-items:center}.opportunity-section h2{font:clamp(38px,5vw,58px)/1.05 var(--serif);font-weight:400;color:var(--navy);margin:10px 0}.opportunity-section p{font-size:13px;color:#5b6967}.opportunity-lead{font:22px/1.35 var(--serif)!important;color:var(--navy)!important}.opportunity-aside{background:var(--navy);color:white;padding:25px}.open-indicator{display:inline-flex;align-items:center;gap:8px;background:#294a45;color:#d8f0df;border:1px solid #689487;padding:7px 10px;font-size:9px;letter-spacing:.1em}.open-indicator i{width:7px;height:7px;border-radius:50%;background:#8ed0a1}.opportunity-aside h3{font:27px var(--serif);font-weight:400;margin:18px 0 8px}.opportunity-aside ul{padding-left:18px;color:#d5ded8;font-size:11px}.opportunity-aside p{color:#c3cfca;font-size:11px}@media(max-width:850px){.pillar-grid{grid-template-columns:1fr 1fr}.software-gateway-grid,.opportunity-grid{grid-template-columns:1fr;gap:24px}}@media(max-width:560px){.pillar-grid{grid-template-columns:1fr}.software-gateway-art{min-height:220px}}\n
-/* Creator Business Console concept prototype */
-.creator-console{background:#f8f5ed;border-block:1px solid var(--line)}
-.creator-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.creator-panel{background:#fffefa;border:1px solid var(--line);padding:22px;min-width:0}
-.creator-panel h3{font:25px var(--serif);font-weight:400;color:var(--navy);margin:0 0 8px}
-.creator-panel p,.creator-panel label{font-size:11px;color:#5d6b6b}
-.creator-panel input,.creator-panel select{width:100%;padding:10px;border:1px solid #c9c3b8;background:#fffefa;color:var(--navy);font:inherit;font-size:12px}
-.creator-form{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:12px 0}
-.creator-form .wide{grid-column:1/-1}
-.creator-panel button{border:1px solid var(--navy);background:var(--navy);color:#fff;padding:10px 13px;font-size:11px}
-.creator-table{width:100%;border-collapse:collapse;font-size:11px;margin-top:12px}
-.creator-table th,.creator-table td{text-align:left;padding:9px 6px;border-bottom:1px solid var(--line)}
-.creator-table th{color:#60706c;font-size:9px;text-transform:uppercase;letter-spacing:.08em}
-.creator-stat{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line);padding:9px 0;font-size:11px;color:#5c6969}
-.creator-stat strong{font:20px var(--serif);color:var(--navy)}
-.creator-result{background:#e9e5da;padding:13px;margin-top:12px;color:var(--navy)}
-.creator-result strong{font:28px var(--serif)}
-.creator-items{padding-left:18px;font-size:11px;color:#5c6969}
-.creator-disclaimer{border-left:3px solid var(--amber);padding:10px 13px;background:#eee9df;font-size:10px;color:#586665;margin-top:14px}
-@media(max-width:760px){.creator-grid{grid-template-columns:1fr}}
-@media(max-width:520px){.creator-form{grid-template-columns:1fr}.creator-form .wide{grid-column:auto}}
+    .nav-links a:hover {
+      color: var(--accent);
+      text-decoration: none;
+    }
 
-/* Software-studio visual direction preview — isolated branch, not yet published */
-:root{--navy:#07182b;--deep:#040e1c;--ink:#e9f1fa;--paper:#071321;--white:#0d2035;--green:#16c7b3;--amber:#20a4ff;--clay:#8b5cf6;--muted:#a8bbcc;--line:#29435c}
-html{background:var(--paper);color-scheme:dark}
-body{background:radial-gradient(ellipse at 78% 8%,#102c58 0,transparent 36%),var(--paper);color:#e8f0fa}
-.top{background:#061426ee;border-bottom:1px solid #1d4262;backdrop-filter:blur(16px)}
-.brand b,.navlinks a{color:#eaf3ff}.brand small{color:#8fa8be}.monogram{border-color:#159de8;color:#21b8ff}
-.hero{background:linear-gradient(120deg,#061426 0%,#092343 58%,#101a48 100%);padding-top:78px}
-.hero:before{border-color:#1c8bd744;box-shadow:0 0 0 54px #1676c018,0 0 0 108px #1676c00c}
-.hero h1{font-family:var(--sans);font-weight:760;letter-spacing:-.055em;line-height:1.02}
-.hero h1 em{color:#20b8ff}
-.eyebrow,.kicker{color:#28c6df}
-.hero-copy{color:#c2d4e7}
-.button{border-radius:8px;border-color:#315a7c;background:#102943;color:#e8f3ff}
-.button.primary{background:linear-gradient(110deg,#087cf0,#08b9dc);border-color:transparent;color:#fff;box-shadow:0 8px 25px #087cf044}
-.section{color:#e7eff8}
-.section h2{font-family:var(--sans);font-weight:700;letter-spacing:-.04em;color:#eaf3ff}
-.intro,.studio-intro p{color:#a9bfd1}
-.work,.notebook{background:#091a2c;border-color:#1e3b55}
-.project,.viz,.note-panel{background:#0d2137;border-color:#294760;color:#eaf2fb;box-shadow:0 12px 32px #02091455;border-radius:13px;overflow:hidden}
-.project-visual{background:linear-gradient(135deg,#0c3152,#10204a)}
-.project h3,.project h4,.project-links a,.note-panel h3,.viz-head strong{color:#eff7ff}
-.project p,.detail-body,.note-panel p,.note-panel ul{color:#b3c5d5}
-.project-meta,.project.secondary h4{color:#25c7dc}
-.tag{background:#102d45;color:#aee7f1;border-color:#24516d;border-radius:4px}
-.project-details{border-color:#28445d}
-.project-details summary{color:#eaf3ff}
-.data-section{background:#08182a}
-.data-copy p{color:#afc3d5}
-.data-callout{background:#11283e;color:#c5d6e5;border-color:#17b9d0}
-.viz{background:#0d2137}
-.viz-head span,.viz-caption{color:#a7bdcf}
-.lab{background:#061426}
-.lab-card{background:#102a43;border-color:#31516b;border-radius:10px}
-.lab-card h3{font-family:var(--sans);font-weight:650;color:#eef6ff}
-.lab-card p,.lab-aside p{color:#bfd0df}
-.lab-aside .note{background:#112c45;color:#d8e8f4}
-.notebook{background:#0a1b2d}
-.note-panel{background:#10263d}
-.note-panel h3{font-family:var(--sans);font-weight:650}
-.process-step{border-color:#1db9c9}
-.process-step b{color:#23c7d8}
-.cta{background:linear-gradient(110deg,#07172a,#102c55);border-top:1px solid #244969}
-.cta h2{font-family:var(--sans);font-weight:720;color:#fff}
-.footer{background:#040e1c}
-.footer strong{font-family:var(--sans);font-weight:700;color:#eff7ff}
-.footer p,.fineprint{color:#a5b9cb}
-@media(max-width:650px){.hero{padding-top:48px}.hero h1{font-size:clamp(38px,12vw,60px)}}
+    /* Hero */
+    .hero {
+      padding: 84px 0 72px;
+    }
 
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.88rem;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 24px;
+    }
 
-.community-wellbeing{background:#f8f5ed;border-block:1px solid #d9d2c5}
-.community-wellbeing-intro{display:grid;grid-template-columns:.8fr 1.2fr;gap:34px;margin:12px 0 28px}
-.community-statement{font:clamp(24px,3vw,35px)/1.22 Georgia,serif;color:#172d40;margin:0}
-.community-wellbeing-intro p:not(.community-statement){font-size:13px;color:#53666a;margin:0 0 12px}
-.community-dimensions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.community-dimension{background:#fffefa;border:1px solid #d9d2c5;border-top:3px solid #47766f;padding:20px;min-height:190px}
-.community-dimension span{font-size:9px;letter-spacing:.13em;text-transform:uppercase;font-weight:800;color:#47766f}
-.community-dimension h3{font:24px/1.12 Georgia,serif;font-weight:400;color:#172d40;margin:12px 0 8px}
-.community-dimension p{font-size:11px;color:#5c6969;margin:0}
-.community-action-band{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;background:#172d40;color:#f8f3e9;padding:26px;margin-top:16px}
-.community-action-band h3{font:27px/1.14 Georgia,serif;font-weight:400;margin:8px 0}
-.community-action-band p{font-size:12px;color:#d2dad5;max-width:68ch;margin:0}
-.community-action-links{display:grid;gap:10px}
-.community-action-links a{font-size:11px;font-weight:800;color:#edc47f;text-decoration:none;border-bottom:1px solid #66777b;padding:8px 0}
-@media(max-width:800px){.community-wellbeing-intro,.community-action-band{grid-template-columns:1fr}.community-dimensions{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.community-dimensions{grid-template-columns:1fr}.community-action-band{padding:20px}}
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      background: var(--accent);
+      border-radius: 50%;
+    }
 
+    .hero h1 {
+      font-size: clamp(2.1rem, 4.2vw, 3.1rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      max-width: 820px;
+      margin-bottom: 22px;
+    }
 
-/* Readability: preserve the original palette, but use dark, legible type on light surfaces */
-.community-wellbeing,.pillar-section,.creator-console,.opportunity-section,.map-section{color:#17212b}
-.community-wellbeing .community-wellbeing-intro p:not(.community-statement),
-.community-dimension p,.community-dimension span,
-.pillar-grid p,.pillar-grid article span,
-.creator-panel p,.creator-panel label,.creator-stat,.creator-items,
-.creator-table th,.creator-disclaimer,.creator-result,
-.opportunity-grid>div:not(.opportunity-aside) p,
-.map-section .intro,.map-toolbar label,.map-board label,
-.map-status,.map-explainer,.map-caption{color:#263442}
-.community-statement,.community-dimension h3,.pillar-grid h3,
-.creator-panel h3,.creator-stat strong,.creator-result strong,
-.opportunity-section h2,.opportunity-lead,.map-section h2{color:#101820}
-.community-dimension,.creator-panel,.creator-result,.creator-disclaimer,
-.pillar-grid article{color:#17212b}
-.community-action-band,.opportunity-aside{color:#ffffff}
-.community-action-band p,.opportunity-aside p,.opportunity-aside li{color:#f2f5f7}
-.community-action-links a{color:#ffe2a0}
-.gateway-card{color:#102e4b}
+    .hero p {
+      font-size: 1.15rem;
+      color: var(--text-muted);
+      max-width: 68ch;
+      margin-bottom: 34px;
+    }
 
-/* Accessible display controls */
-.display-settings{position:relative;flex:none}
-.display-settings>summary{display:flex;align-items:center;gap:8px;list-style:none;cursor:pointer;border:1px solid #aebdca;border-radius:24px;padding:9px 13px;color:#ffffff;font:600 13px/1.2 var(--sans);min-height:42px}
-.display-settings>summary::-webkit-details-marker{display:none}
-.display-settings>summary:focus-visible{outline:3px solid #ffe500;outline-offset:3px}
-.display-panel{position:absolute;right:0;top:calc(100% + 10px);z-index:100;width:min(330px,calc(100vw - 28px));padding:18px;background:#ffffff;color:#111827;border:2px solid #334155;border-radius:12px;box-shadow:0 12px 36px #0005}
-.display-panel fieldset{border:0;border-bottom:1px solid #cbd5e1;padding:0 0 12px;margin:0 0 12px}
-.display-panel legend{font-weight:800;color:#111827;padding:0 0 8px}
-.display-panel label{display:flex;align-items:center;gap:10px;padding:7px 2px;color:#111827;font-size:15px;line-height:1.4;cursor:pointer}
-.display-panel input{width:18px;height:18px;accent-color:#173f70;flex:none}
-.display-panel .display-note{font-size:13px;line-height:1.5;color:#334155;margin:4px 0 0}
-.skip-link{position:absolute;left:12px;top:-100px;z-index:1000;background:#ffffff;color:#111827;padding:12px 16px;border:3px solid #005fcc;font-weight:800}
-.skip-link:focus{top:12px}
-:focus-visible{outline:3px solid #005fcc;outline-offset:3px}
+    .btn-group {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
 
-/* Optional Light display */
-:root[data-theme="light"]{color-scheme:light;--paper:#ffffff;--white:#ffffff;--ink:#111827;--line:#64748b}
-:root[data-theme="light"] body{background:#ffffff!important;color:#111827!important}
-:root[data-theme="light"] .top,:root[data-theme="light"] .hero,:root[data-theme="light"] .lab,
-:root[data-theme="light"] .software-gateway,:root[data-theme="light"] .cta,:root[data-theme="light"] .footer,
-:root[data-theme="light"] .tour-section,:root[data-theme="light"] .organization-section,
-:root[data-theme="light"] .community-action-band,:root[data-theme="light"] .opportunity-aside{background:#ffffff!important;color:#111827!important;border-color:#475569!important}
-:root[data-theme="light"] .top a,:root[data-theme="light"] .hero h1,:root[data-theme="light"] .hero-copy,
-:root[data-theme="light"] .hero .eyebrow,:root[data-theme="light"] .section h2,
-:root[data-theme="light"] .lab h2,:root[data-theme="light"] .lab p,
-:root[data-theme="light"] .software-gateway h2,:root[data-theme="light"] .software-gateway p,
-:root[data-theme="light"] .cta h2,:root[data-theme="light"] .cta p,
-:root[data-theme="light"] .footer,:root[data-theme="light"] .footer p,
-:root[data-theme="light"] .tour-section,:root[data-theme="light"] .tour-section p,
-:root[data-theme="light"] .organization-section,:root[data-theme="light"] .organization-section p,
-:root[data-theme="light"] .community-action-band,:root[data-theme="light"] .community-action-band p,
-:root[data-theme="light"] .opportunity-aside,:root[data-theme="light"] .opportunity-aside p{color:#111827!important}
-:root[data-theme="light"] .button,:root[data-theme="light"] .nav-toggle{background:#ffffff!important;color:#111827!important;border:2px solid #334155!important}
-:root[data-theme="light"] .button.primary{background:#173f70!important;color:#ffffff!important}
-:root[data-theme="light"] .display-settings>summary{color:#ffffff;background:#173f70}
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 13px 24px;
+      border-radius: 10px;
+      font-size: 0.98rem;
+      font-weight: 600;
+      transition: all 0.18s ease;
+    }
 
-/* Optional Dark display */
-:root[data-theme="dark"]{color-scheme:dark}
-:root[data-theme="dark"] body{background:#061321!important;color:#f5f7fa!important}
-:root[data-theme="dark"] .community-wellbeing,:root[data-theme="dark"] .pillar-section,
-:root[data-theme="dark"] .creator-console,:root[data-theme="dark"] .opportunity-section,
-:root[data-theme="dark"] .map-section,:root[data-theme="dark"] .community-dimension,
-:root[data-theme="dark"] .creator-panel,:root[data-theme="dark"] .creator-result,
-:root[data-theme="dark"] .creator-disclaimer,:root[data-theme="dark"] .pillar-grid article,
-:root[data-theme="dark"] .map-board{background:#0d2137!important;color:#f5f7fa!important;border-color:#64748b!important}
-:root[data-theme="dark"] .community-wellbeing p,:root[data-theme="dark"] .community-dimension p,
-:root[data-theme="dark"] .community-dimension span,:root[data-theme="dark"] .pillar-grid p,
-:root[data-theme="dark"] .creator-panel p,:root[data-theme="dark"] .creator-panel label,
-:root[data-theme="dark"] .creator-stat,:root[data-theme="dark"] .creator-items,
-:root[data-theme="dark"] .creator-table th,:root[data-theme="dark"] .creator-disclaimer,
-:root[data-theme="dark"] .creator-result,:root[data-theme="dark"] .opportunity-section p,
-:root[data-theme="dark"] .map-section p,:root[data-theme="dark"] .map-toolbar label{color:#e5edf5!important}
-:root[data-theme="dark"] .community-dimension h3,:root[data-theme="dark"] .pillar-grid h3,
-:root[data-theme="dark"] .creator-panel h3,:root[data-theme="dark"] .creator-stat strong,
-:root[data-theme="dark"] .creator-result strong,:root[data-theme="dark"] .opportunity-section h2{color:#ffffff!important}
-:root[data-theme="dark"] .community-action-band,:root[data-theme="dark"] .opportunity-aside{background:#061321!important;color:#ffffff!important}
+    .btn-primary {
+      background: var(--accent);
+      color: #FFFFFF;
+    }
 
-/* Optional High Contrast display */
-:root[data-theme="contrast"]{color-scheme:dark}
-:root[data-theme="contrast"] body,:root[data-theme="contrast"] .top,
-:root[data-theme="contrast"] .hero,:root[data-theme="contrast"] .section,
-:root[data-theme="contrast"] .community-wellbeing,:root[data-theme="contrast"] .pillar-section,
-:root[data-theme="contrast"] .creator-console,:root[data-theme="contrast"] .opportunity-section,
-:root[data-theme="contrast"] .map-section,:root[data-theme="contrast"] .community-dimension,
-:root[data-theme="contrast"] .creator-panel,:root[data-theme="contrast"] .creator-result,
-:root[data-theme="contrast"] .creator-disclaimer,:root[data-theme="contrast"] .pillar-grid article,
-:root[data-theme="contrast"] .map-board,:root[data-theme="contrast"] .cta,
-:root[data-theme="contrast"] .footer{background:#000000!important;color:#ffffff!important;border-color:#ffffff!important}
-:root[data-theme="contrast"] *{border-color:#ffffff!important}
-:root[data-theme="contrast"] h1,:root[data-theme="contrast"] h2,:root[data-theme="contrast"] h3,
-:root[data-theme="contrast"] p,:root[data-theme="contrast"] li,:root[data-theme="contrast"] label,
-:root[data-theme="contrast"] small,:root[data-theme="contrast"] span,:root[data-theme="contrast"] strong,
-:root[data-theme="contrast"] .hero-copy,:root[data-theme="contrast"] .intro{color:#ffffff!important}
-:root[data-theme="contrast"] a,:root[data-theme="contrast"] .kicker,:root[data-theme="contrast"] .eyebrow,
-:root[data-theme="contrast"] .hero h1 em{color:#ffff00!important;text-decoration:underline!important}
-:root[data-theme="contrast"] button,:root[data-theme="contrast"] input,:root[data-theme="contrast"] select,
-:root[data-theme="contrast"] textarea{background:#000000!important;color:#ffffff!important;border:2px solid #ffffff!important}
-:root[data-theme="contrast"] .button.primary{background:#ffff00!important;color:#000000!important}
-:root[data-theme="contrast"] .display-panel{background:#000000!important;color:#ffffff!important;border-color:#ffff00!important}
-:root[data-theme="contrast"] .display-panel legend,:root[data-theme="contrast"] .display-panel label,
-:root[data-theme="contrast"] .display-panel .display-note{color:#ffffff!important}
-:root[data-theme="contrast"] .display-settings>summary{background:#000000;color:#ffff00;border-color:#ffff00}
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      text-decoration: none;
+      transform: translateY(-1px);
+    }
 
-/* Larger text and reduced motion are user-controlled */
-:root[data-text="large"]{font-size:115%}
-:root[data-text="large"] p,
-:root[data-text="large"] li,
-:root[data-text="large"] label,
-:root[data-text="large"] input,
-:root[data-text="large"] select,
-:root[data-text="large"] textarea,
-:root[data-text="large"] button,
-:root[data-text="large"] summary,
-:root[data-text="large"] small,
-:root[data-text="large"] .intro,
-:root[data-text="large"] .fineprint,
-:root[data-text="large"] .project-meta,
-:root[data-text="large"] .tag,
-:root[data-text="large"] .project-links a,
-:root[data-text="large"] .detail-body,
-:root[data-text="large"] .viz-caption,
-:root[data-text="large"] .map-toolbar label,
-:root[data-text="large"] .map-disclaimer,
-:root[data-text="large"] .note-panel .stamp,
-:root[data-text="large"] .creator-stat,
-:root[data-text="large"] .creator-items,
-:root[data-text="large"] .creator-disclaimer,
-:root[data-text="large"] .opportunity-aside li,
-:root[data-text="large"] .community-dimension span,
-:root[data-text="large"] .pillar-grid article span{font-size:1.15em!important}
-:root[data-motion="reduce"] *,:root[data-motion="reduce"] *::before,:root[data-motion="reduce"] *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
-@media(max-width:760px){.display-panel{right:0;max-height:70vh;overflow:auto}.display-settings>summary{font-size:12px}}
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
 
+    .btn-secondary:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      text-decoration: none;
+    }
 
-/* Site-wide accessibility: prominent entry point and stronger default reading contrast. */
-.accessibility-topbar{position:relative;z-index:30;background:#e8e3d8;border-bottom:1px solid #9b988f;padding:8px 0}
-.accessibility-topbar>.wrap{display:flex;justify-content:flex-end;align-items:center}
-.accessibility-topbar .display-settings{position:relative}
-.accessibility-topbar .display-settings>summary{background:#172d40;color:#fffefa;border:2px solid #172d40;border-radius:4px;min-height:46px;padding:10px 16px;font-size:14px;font-weight:800;letter-spacing:.01em}
-.accessibility-topbar .display-settings>summary:focus-visible{outline:3px solid #9a5b00;outline-offset:3px}
-.accessibility-topbar .display-panel{top:calc(100% + 7px);right:0}
-@media(max-width:650px){.accessibility-topbar>.wrap{justify-content:stretch}.accessibility-topbar .display-settings{width:100%}.accessibility-topbar .display-settings>summary{justify-content:center;width:100%}.accessibility-topbar .display-panel{width:100%;max-height:70vh;overflow:auto}}
-/* Default light-surface copy is dark enough to read without changing the brand palette. */
-:root:not([data-theme="dark"]):not([data-theme="contrast"]) .section:not(.lab) p,
-:root:not([data-theme="dark"]):not([data-theme="contrast"]) .section:not(.lab) li,
-:root:not([data-theme="dark"]):not([data-theme="contrast"]) .section:not(.lab) small,
-:root:not([data-theme="dark"]):not([data-theme="contrast"]) .work p,
-:root:not([data-theme="dark"]):not([data-theme="contrast"]) .work li,
-:root:not([data-theme="dark"]):not([data-theme="contrast"]) .data-section p,
-:root:not([data-theme="dark"]):not([data-theme="contrast"]) .notebook p,
-:root:not([data-theme="dark"]):not([data-theme="contrast"]) .notebook li,
-:root:not([data-theme="dark"]):not([data-theme="contrast"]) .map-section p,
-:root:not([data-theme="dark"]):not([data-theme="contrast"]) .future-skills p,
-:root:not([data-theme="dark"]):not([data-theme="contrast"]) .workflow-section p,
-:root:not([data-theme="dark"]):not([data-theme="contrast"]) .learning-customizer p,
-:root:not([data-theme="dark"]):not([data-theme="contrast"]) .added-section p,
-:root:not([data-theme="dark"]):not([data-theme="contrast"]) .project p,
-:root:not([data-theme="dark"]):not([data-theme="contrast"]) .project .detail-body,
-:root:not([data-theme="dark"]):not([data-theme="contrast"]) .intro,
-:root:not([data-theme="dark"]):not([data-theme="contrast"]) .viz-caption,
-:root:not([data-theme="dark"]):not([data-theme="contrast"]) .map-status,
-:root:not([data-theme="dark"]):not([data-theme="contrast"]) .future-pathway small,
-:root:not([data-theme="dark"]):not([data-theme="contrast"]) .process-step span{color:#263b4a!important}
-:root:not([data-theme="dark"]):not([data-theme="contrast"]) .project-meta,
-:root:not([data-theme="dark"]):not([data-theme="contrast"]) .project h4,
-:root:not([data-theme="dark"]):not([data-theme="contrast"]) .principle b,
-:root:not([data-theme="dark"]):not([data-theme="contrast"]) .process-step b{color:#244e4a!important}
-:root[data-theme="light"] .accessibility-topbar{background:#fff;border-color:#334155}
-:root[data-theme="contrast"] .accessibility-topbar{background:#000;border-color:#fff}
-:root[data-theme="contrast"] .accessibility-topbar .display-settings>summary{background:#000;color:#ff0;border-color:#ff0}
+    /* Metrics Strip */
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 18px;
+      margin-top: 52px;
+    }
 
-</style>
+    .metric-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .metric-number {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.75rem;
+      font-weight: 800;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+
+    .metric-label {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.4;
+    }
+
+    /* Sections */
+    section {
+      padding: 76px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .section-eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-size: clamp(1.65rem, 3vw, 2.15rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 14px;
+    }
+
+    .section-subtitle {
+      color: var(--text-muted);
+      max-width: 65ch;
+      margin-bottom: 42px;
+    }
+
+    /* Case Studies & Projects */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 26px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 30px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .tag-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+
+    .tag {
+      background: var(--surface-tint);
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    .card h3 {
+      font-size: 1.35rem;
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.98rem;
+      margin-bottom: 18px;
+    }
+
+    .card ul {
+      padding-left: 20px;
+      margin-bottom: 24px;
+      color: var(--text);
+      font-size: 0.95rem;
+    }
+
+    .card li {
+      margin-bottom: 8px;
+    }
+
+    .card-footer {
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+      font-size: 0.95rem;
+    }
+
+    /* Capabilities */
+    .cap-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 20px;
+    }
+
+    .cap-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+
+    .cap-card h3 {
+      font-size: 1.12rem;
+      margin-bottom: 10px;
+      color: var(--text);
+    }
+
+    .cap-card p {
+      font-size: 0.94rem;
+      color: var(--text-muted);
+    }
+
+    /* About */
+    .about-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 36px;
+      box-shadow: var(--shadow);
+    }
+
+    .about-box p {
+      max-width: 68ch;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+    }
+
+    .about-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Contact CTA */
+    .cta-panel {
+      background: var(--accent);
+      color: #FFFFFF;
+      border-radius: 18px;
+      padding: 48px 36px;
+      text-align: center;
+    }
+
+    .cta-panel h2 {
+      color: #FFFFFF;
+      font-size: clamp(1.65rem, 3vw, 2.2rem);
+      margin-bottom: 14px;
+    }
+
+    .cta-panel p {
+      color: rgba(255, 255, 255, 0.9);
+      max-width: 60ch;
+      margin: 0 auto 28px;
+    }
+
+    .cta-panel .btn-primary {
+      background: #FFFFFF;
+      color: var(--accent);
+    }
+
+    .cta-panel .btn-primary:hover {
+      background: #F3F4F6;
+    }
+
+    .cta-panel .btn-secondary {
+      background: transparent;
+      color: #FFFFFF;
+      border-color: rgba(255, 255, 255, 0.45);
+    }
+
+    .cta-panel .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.12);
+      color: #FFFFFF;
+      border-color: #FFFFFF;
+    }
+
+    /* Footer */
+    footer {
+      padding: 36px 0 48px;
+      border-top: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 0.88rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .footer-note {
+      max-width: 68ch;
+      margin-top: 10px;
+      font-size: 0.83rem;
+      color: #6B7280;
+    }
+
+    @media (max-width: 640px) {
+      .hero { padding: 54px 0 48px; }
+      section { padding: 54px 0; }
+      .nav-links { gap: 14px; font-size: 0.88rem; }
+      .cta-panel { padding: 36px 22px; }
+    }
+  </style>
 </head>
 <body>
-<a class="skip-link" href="#main-content">Skip to main content</a>
-<div class="accessibility-topbar"><div class="wrap"><details class="display-settings" id="displaySettings">
-<summary aria-label="Accessibility and display settings"><span aria-hidden="true">◐</span><span>Accessibility</span></summary>
-<div class="display-panel">
-<fieldset><legend>Color display</legend>
-<label><input type="radio" name="portfolioTheme" value="default" checked> Original design</label>
-<label><input type="radio" name="portfolioTheme" value="light"> Light</label>
-<label><input type="radio" name="portfolioTheme" value="dark"> Dark</label>
-<label><input type="radio" name="portfolioTheme" value="contrast"> High contrast</label>
-</fieldset>
-<fieldset><legend>Text and motion</legend>
-<label><input type="checkbox" id="portfolioLargeText"> Larger text</label>
-<label><input type="checkbox" id="portfolioReduceMotion"> Reduce motion</label>
-</fieldset>
-<p class="display-note">These settings apply while this page is open. They reset when you reload the page.</p>
-</div>
-</details></div></div>
-<header class="top" id="top"><div class="wrap nav">
-<a class="brand" href="#top" aria-label="Amy AI Transformation home"><span class="monogram">A<span>✦</span></span><span class="brand-name"><b>Amy AI Transformation</b><small>Independent AI &amp; Innovation Studio</small></span></a>
-<button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks">Menu</button>
-<nav class="navlinks" id="navLinks" aria-label="Main navigation">
-<a href="#top" aria-current="page">Home</a><a href="#opportunities">Open to work</a><a href="#work">Featured projects</a><a href="#approach">Approach</a><a href="#fieldnotes">Field notes</a><a href="#about">About</a><a href="#software-lab">Software Lab</a><a href="#contact">Contact</a>
-</nav>
 
-</div></header>
-<main id="main-content">
-<section class="hero hero-reference"><div class="hero-backdrop" aria-hidden="true"></div><div class="wrap hero-grid">
-<div class="hero-copy-block"><div class="eyebrow">AMY SMITH · INDEPENDENT PROJECT PORTFOLIO</div>
-<h1>Building practical technology around <em>people, data, and opportunity.</em></h1>
-<p class="hero-copy">I turn complex business needs into practical, usable experiences—bringing together implementation thinking, research, process improvement, clear communication and AI-assisted development. My independent projects show how I move from a question to a structured, working digital experience. I’m seeking a full-time remote role in technology implementation, client onboarding, customer success, training and enablement, AI adoption, or product operations.</p>
-<div class="actions"><a class="button primary" id="startTourLink" href="#work">View featured projects <span aria-hidden="true">→</span></a><a class="button" href="https://www.linkedin.com/in/amy-smithfl2026" target="_blank" rel="noopener">Connect on LinkedIn ↗</a></div>
-</div>
-<div class="hero-art hero-world" role="img" aria-label="Illustration of a connected digital world, a rising city and a person looking toward the future">
-<svg viewBox="0 0 720 500" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-<defs><radialGradient id="worldGlow"><stop stop-color="#6feaff" stop-opacity=".9"/><stop offset="1" stop-color="#0874bc" stop-opacity="0"/></radialGradient><linearGradient id="worldOcean" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#29c6ec"/><stop offset=".55" stop-color="#1262a2"/><stop offset="1" stop-color="#071e46"/></linearGradient><linearGradient id="cityLight" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffdb8a"/><stop offset="1" stop-color="#e87937" stop-opacity=".12"/></linearGradient></defs>
-<circle cx="390" cy="205" r="202" fill="url(#worldGlow)"/><circle cx="390" cy="205" r="164" fill="url(#worldOcean)" stroke="#8beaff" stroke-width="3"/>
-<ellipse cx="390" cy="205" rx="77" ry="164" fill="none" stroke="#8beaff" stroke-opacity=".65"/><ellipse cx="390" cy="205" rx="132" ry="164" fill="none" stroke="#8beaff" stroke-opacity=".35"/><path d="M230 205h320M250 130h280M250 280h280" stroke="#8beaff" stroke-opacity=".45" fill="none"/>
-<path d="M310 95l42-22 31 14 14 30-24 24-12 38-33-9-24-37zM420 112l49-8 34 34-14 33-35 8-23-27zM345 205l48-9 29 26-12 42-37 21-35-32zM445 246l42 5 25 35-22 27-44-16-20-26z" fill="#a5e8d9" opacity=".8"/>
-<g fill="none" stroke="#ffe2a0" stroke-width="2"><path d="M92 310Q225 125 390 205T645 112"/><path d="M115 385Q290 240 500 285T670 220"/></g><g fill="#ffe2a0"><circle cx="92" cy="310" r="5"/><circle cx="390" cy="205" r="6"/><circle cx="645" cy="112" r="5"/><circle cx="500" cy="285" r="4"/></g>
-<g fill="url(#cityLight)"><path d="M0 420h45v-95h32v95h17v-130h35v130h20v-75h36v75h22v-155h42v155h18v-105h36v105h20v-185h42v185h20v-115h30v115h20v-145h38v145h25v-95h31v95h18v-130h35v130h25v-75h40v75h25v-115h33v115h30v80H0z"/></g>
-<path d="M0 425Q180 390 360 425T720 410v90H0z" fill="#071b34"/>
-<g transform="translate(480 230)"><path d="M62 40q-15-25-3-50 11-22 34-17 23 5 25 31l-8 32z" fill="#1b1724"/><path d="M47 58q21-24 51-17 29 8 38 48l18 126H16l10-115q2-27 21-42z" fill="#142b52"/><path d="M55 68l56 8 27 128H43z" fill="#a42c73"/><path d="M63 73l-23 84 17 9 29-70M115 80l23 84-16 9-26-69" fill="none" stroke="#e4b4d1" stroke-width="8"/><path d="M45 210h40l-8 55H37zM93 210h40l15 55h-42z" fill="#101b31"/><path d="M36 265h44M104 265h46" stroke="#0a1428" stroke-width="12" stroke-linecap="round"/></g>
-<g fill="#c6f5ff"><circle cx="125" cy="100" r="3"/><circle cx="180" cy="62" r="4"/><circle cx="590" cy="65" r="3"/><circle cx="670" cy="180" r="4"/><circle cx="250" cy="30" r="3"/></g>
-</svg><div class="world-caption">INNOVATING TODAY · CREATING OPPORTUNITY</div></div>
-<div class="hero-tagline">Innovating today.<br>Creating opportunity<br>for tomorrow.</div></div></section>
-<section class="gateway-section"><div class="wrap gateway-grid">
-<a class="gateway-card" href="https://amy-ai-transformation.github.io/zip-lens/" target="_blank" rel="noopener"><span class="gateway-icon">⌖</span><strong>Zip Lens</strong><span>Explore community data with its sources and limitations in view.</span><span class="gateway-art art-map" aria-hidden="true"><i></i></span><b class="gateway-arrow">↗</b></a>
-<a class="gateway-card" href="https://amy-ai-transformation.github.io/Same-Job-Different-Odds/" target="_blank" rel="noopener"><span class="gateway-icon">⚖</span><strong>Same Job,<br>Different Odds</strong><span>Explore how choices and circumstances shape opportunity.</span><span class="gateway-art art-path" aria-hidden="true"><i></i></span><b class="gateway-arrow">↗</b></a>
-</div><div class="wrap" style="padding-bottom:28px"><p class="section-note">These are the two featured projects. Other explorations and unfinished concepts are secondary to this portfolio.</p></div></section>
-<section class="section work" id="work"><div class="wrap">
-<div class="section-head"><div><div class="kicker">Selected work / 01—02</div><h2>Projects with a question behind them.</h2></div><p class="intro">Two independent projects exploring public data, economic opportunity, interactive learning and the design of accessible digital experiences.</p></div>
-<div class="project-grid">
-<article class="project"><div class="project-visual"><svg viewBox="0 0 720 280" role="img" aria-label="Abstract map and public data illustration"><rect width="720" height="280" fill="#e8e3d8"/><g stroke="#c8c2b6" fill="none"><path d="M0 56H720M0 112H720M0 168H720M0 224H720M90 0V280M180 0V280M270 0V280M360 0V280M450 0V280M540 0V280M630 0V280"/></g><path d="M120 65l75-29 68 19 37 42 69-7 45 34-11 48-58 21-20 50-67-3-38-37-70-5-40-54z" fill="#b5c7b8" stroke="#47766f" stroke-width="2"/><path d="M410 75l72-24 68 35 35 62-34 51-67-8-29-42-54-19z" fill="#d8bd8d" stroke="#b88a4a" stroke-width="2"/><g fill="#47766f"><circle cx="196" cy="105" r="7"/><circle cx="260" cy="134" r="5"/><circle cx="306" cy="184" r="8"/><circle cx="235" cy="204" r="5"/><circle cx="453" cy="118" r="6"/><circle cx="516" cy="155" r="8"/></g><text x="30" y="32" fill="#172d40" font-family="Georgia" font-size="17">COMMUNITY DATA ATLAS</text><text x="500" y="260" fill="#172d40" font-family="Arial" font-size="10" letter-spacing="2">PLACE / PEOPLE / PUBLIC DATA</text></svg></div>
-<div class="project-content"><div class="project-meta"><span>01 / Featured project</span><span>Live project · Active development</span></div><h3>Zip Lens</h3><h4>Economic well-being & anti-poverty action</h4><p>An independent civic-data project bringing public information together to help people explore economic conditions, understand their communities and investigate paths forward.</p><div class="tags"><span class="tag">Public data</span><span class="tag">Civic technology</span><span class="tag">Research</span><span class="tag">Data storytelling</span></div>
-<details class="project-details"><summary>Open the project brief</summary><div class="detail-body"><b>The question</b><p>How can residents explore economic conditions in their communities without losing the context and uncertainty behind the numbers?</p><b>What is being built</b><ul><li>ZIP Code Tabulation Area exploration using ACS five-year data.</li><li>Source information and margins of error alongside estimates.</li><li>Readable presentation and accessibility considerations.</li></ul><b>My role</b><p>I independently developed this project as a public-data research and digital product exploration. My work includes organizing the research and data experience, shaping the interface and its two audience pathways, building the application with AI-assisted development tools, and documenting data sources, uncertainty and limitations.</p><b>A design decision</b><p>I chose to keep source information and margins of error visible rather than presenting estimates as exact facts. I also distinguish ZIP Codes from Census ZIP Code Tabulation Areas (ZCTAs), because the geography matters.</p><b>What I would validate next</b><p>Continue reviewing geographic matching, calculations, source freshness and usability with residents and research users. The live project is the place to explore the current experience and its stated limitations.</p></div></details>
-<div class="project-links"><a href="https://amy-ai-transformation.github.io/zip-lens/" target="_blank" rel="noopener">Explore live Zip Lens ↗</a></div></div></article>
-<article class="project secondary"><div class="project-visual"><svg viewBox="0 0 520 250" role="img" aria-label="Illustration of pathways, choices and outcomes"><rect width="520" height="250" fill="#e5e8df"/><path d="M40 185C120 185 120 55 210 65S300 190 385 180 440 100 480 105" fill="none" stroke="#47766f" stroke-width="4" stroke-linecap="round"/><path d="M40 185C120 185 120 55 210 65S300 190 385 180 440 100 480 105" fill="none" stroke="#fff" stroke-width="1" stroke-dasharray="5 8"/><g fill="#d59a48" stroke="#172d40" stroke-width="2"><circle cx="40" cy="185" r="11"/><circle cx="210" cy="65" r="11"/><circle cx="385" cy="180" r="11"/><circle cx="480" cy="105" r="11"/></g><g fill="#172d40" font-family="Georgia" font-size="15"><text x="20" y="215">CHOICE</text><text x="160" y="34">CIRCUMSTANCE</text><text x="350" y="213">OUTCOME</text></g><g fill="#b95f50"><rect x="92" y="94" width="65" height="34" rx="3"/><rect x="290" y="99" width="62" height="34" rx="3"/></g><g fill="white" font-size="9" font-family="Arial"><text x="103" y="115">BUDGET</text><text x="301" y="120">PATH</text></g></svg></div>
-<div class="project-content"><div class="project-meta"><span>02 / Featured project</span><span>Live interactive project · Further validation needed</span></div><h3>Same Job, Different Odds</h3><h4>Choice, circumstance & economic mobility</h4><p>An interactive learning experience exploring how choices, economic constraints and life circumstances can shape financial outcomes and opportunity.</p><div class="tags"><span class="tag">Interactive learning</span><span class="tag">Economic mobility</span><span class="tag">Data storytelling</span></div>
-<details class="project-details"><summary>Open the project brief</summary><div class="detail-body"><b>The question</b><p>Why can two people doing similar work experience very different financial realities?</p><b>What is included</b><ul><li>An interactive budget sandbox for exploring trade-offs.</li><li>A learning experience designed for grades 6–12.</li><li>Dashboards drawing on Census and Bureau of Labor Statistics figures.</li></ul><b>My role</b><p>I independently developed the learning concept and interactive experience, including the scenario structure, budget sandbox, supporting explanations and project documentation. The project brings together public economic information and illustrative learning scenarios.</p><b>A design decision</b><p>I used two learners facing the same job but different starting circumstances to make the effects of financial constraints and available support easier to explore. The example dollar amounts are illustrative, not predictions about a real household.</p><b>What I would validate next</b><p>Gather feedback from teachers, students and families about clarity, age suitability, accessibility and learning value before making claims about educational outcomes.</p></div></details>
-<div class="project-links"><a href="https://amy-ai-transformation.github.io/Same-Job-Different-Odds/" target="_blank" rel="noopener">Open live project ↗</a></div></div></article>
-</div></div></section>
-<section class="section software-gateway" id="software-lab"><div class="wrap">
-<div class="section-head"><div><div class="kicker">Software Lab / Guided prototypes</div><h2>Two ways to explore practical AI workflows.</h2></div><p class="intro">These demonstrations are interactive prototypes, not live AI agents. They organize information using fixed, transparent guidance in your browser. Nothing is sent to an external service, and no API key is required. Do not enter confidential, personal, health, financial or proprietary information.</p></div>
-<div class="project-grid">
-<article class="project"><div class="project-content"><div class="project-meta">01 / Research organization</div><h3>Research Assistant</h3><p>Structure a research question, organize material you provide, distinguish evidence from assumptions and prepare a human-review checklist.</p><div class="tags"><span class="tag">Local-only prototype</span><span class="tag">No live AI</span><span class="tag">Human review</span></div><div class="project-links"><a href="software-lab.html#research-assistant">Explore research prototype ↗</a></div></div></article>
-<article class="project"><div class="project-content"><div class="project-meta">02 / Workflow &amp; adoption</div><h3>Workflow &amp; AI Adoption Planner</h3><p>Describe a workflow, identify potential improvement opportunities and risks, and draft an adoption plan with explicit human checkpoints.</p><div class="tags"><span class="tag">Local-only prototype</span><span class="tag">No live AI</span><span class="tag">Human review</span></div><div class="project-links"><a href="software-lab.html#ai-adoption-planner">Explore workflow prototype ↗</a></div></div></article>
-</div><div class="actions"><a class="button" href="software-lab.html">Explore all Software Lab concepts ↗</a></div>
-<p class="section-note">Both tools use rule-based templates and your browser session only. They do not browse the web, verify sources, call an AI model, save data to a server or provide professional advice.</p></div></section>
+  <header>
+    <div class="container nav">
+      <a href="#" class="brand">Amy Smith</a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#experience">Impact</a>
+        <a href="#projects">AI Builds</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#about">Background</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-
-
-
-\n<section class="section mission-section" id="about"><div class="wrap">
-<div class="section-head"><div><div class="kicker">About / My founder story</div><h2>Curiosity, experience and a belief in making opportunity more accessible.</h2></div><p class="intro">The personal story behind Amy AI Transformation and the projects I’m building.</p></div>
-<div class="mission-grid">
-<div class="mission-lead"><p class="mission-quote">Learning should never stop. Curiosity can take you somewhere new.</p><p>I have always been curious about the world and how people learn. Growing up, I watched educational television—especially PBS. It introduced me to new ideas, people, history and science. It helped spark a love of learning that has stayed with me.</p><p>That curiosity eventually led me to teach myself how to use artificial intelligence. I started exploring how AI could help me research questions, solve problems and turn ideas into working digital projects. Along the way, I learned that the technology is only part of the answer. Good work also takes judgment, patience, careful research and a willingness to keep improving.</p><p>I created Amy AI Transformation as a place to explore those ideas through hands-on projects. Zip Lens looks at public data and community well-being. Same Job, Different Odds explores how circumstances can shape financial choices and opportunity. Each project starts with a question and asks how technology might make the answer easier to understand or use.</p><p>My goal is simple: keep learning, keep building, and help make useful information and technology more accessible to people.</p></div>
-<div class="mission-copy"><p class="fineprint">PBS and the programs that inspired my love of learning are part of my personal story; they are not sponsors, partners or endorsers of this independent project.</p></div>
-</div>
-<div class="mission-pillars"><div><b>Understand</b><span>Start with people, real needs and the problem to solve.</span></div><div><b>Build</b><span>Use research and AI-assisted tools to turn ideas into practical experiences.</span></div><div><b>Improve</b><span>Test, question and refine while keeping people in control.</span></div></div>
-</div></section>
-<section class="section organization-section" id="approach"><div class="wrap">
-<div class="section-head"><div><div class="kicker">Working approach</div><h2>Making change understandable and workable.</h2></div><p class="intro">A combination of implementation experience, operational understanding and hands-on AI-assisted product development.</p></div>
-<div class="org-intro"><p class="org-statement">I’m interested in the practical work that helps people and technology move forward together.</p><p>Organizations adopting new platforms and AI-enabled ways of working need more than technology alone. They need clear requirements, thoughtful workflows, effective communication, user-centered implementation and people who can help translate between business needs and technical teams.</p></div>
-<div class="org-grid">
-<article><span>01 / IMPLEMENTATION</span><h3>Platform and process implementation</h3><p>Support the translation of operational needs into requirements, workflows, documentation, testing priorities and practical rollout considerations.</p></article>
-<article><span>02 / AI ADOPTION</span><h3>AI enablement and upskilling</h3><p>Help teams explore useful AI applications, develop responsible usage practices and build confidence through accessible learning and enablement.</p></article>
-<article><span>03 / PRODUCT COLLABORATION</span><h3>Product and development support</h3><p>Bring structured problem-solving, user perspective, feature organization and clear communication to collaboration with product owners and software development teams.</p></article>
-<article><span>04 / WORKFLOW DESIGN</span><h3>Workflow analysis and improvement</h3><p>Examine processes, identify friction and repetitive work, and help define opportunities for automation while keeping human review and accountability in view.</p></article>
-</div>
-<div class="org-fit"><div><b>Ways I can contribute</b><p>Implementation · Client onboarding · Product operations · AI adoption · Training and enablement · Workflow improvement · Technical project coordination</p></div><div><b>How I work</b><p>Listen and understand the problem. Organize the work. Communicate clearly. Collaborate across roles. Test, learn and improve.</p></div></div>
-<p class="section-note">These are target contribution areas, not a claim of an established consulting practice or unverified client engagements.</p>
-</div></section>
-
-<section class="section" id="studio"><div class="wrap">
-<div class="section-head"><div><div class="kicker">How I approach projects</div><h2>Start with a question. Follow the evidence.</h2></div><p class="intro">A working space for independent projects, applied research and experiments in making information and technology more useful.</p></div>
-<div class="studio-intro"><p class="statement">Start with the question. Follow the evidence. Make something people can use.</p><div><p>This studio brings together research, public data, AI-assisted development and digital product thinking. The work is hands-on: investigate a problem, understand the information behind it, prototype an experience, test what works and keep refining.</p><p>Projects are shared as work in progress where appropriate. Their methods, source material, limitations and development status belong with the individual project—not hidden behind a polished presentation.</p></div></div>
-<div class="principle-row"><div class="principle"><b>Evidence before assertion</b><p>Sources, context and uncertainty should be visible.</p></div><div class="principle"><b>Useful before impressive</b><p>Technology should help someone understand, decide or act.</p></div><div class="principle"><b>Iteration is part of the work</b><p>Prototypes improve through testing, critique and revision.</p></div></div>
-</div></section>
-
-<section class="section map-section" id="map-explorer"><div class="wrap">
-<div class="section-head"><div><div class="kicker">Data in place / Interactive concept</div><h2>Explore the country, one place at a time.</h2></div><p class="intro">A portfolio demonstration of how geography can become an entry point to public-interest data. Choose a state to explore the interaction pattern that could connect national context to local questions.</p></div>
-<div class="map-explorer">
-<div class="map-board">
-<div class="map-toolbar">
-<label for="stateSearch">Find a state <input id="stateSearch" type="search" placeholder="Search state…" autocomplete="off"></label>
-<label for="regionFilter">Region <select id="regionFilter"><option value="all">All regions</option><option value="Northeast">Northeast</option><option value="Midwest">Midwest</option><option value="South">South</option><option value="West">West</option></select></label>
-</div>
-<div class="state-grid" id="stateGrid" role="group" aria-label="Schematic United States state tile map">
-</div>
-<div class="map-extras" aria-label="Additional state selections"><button type="button" data-extra="AK" aria-pressed="false">Alaska</button><button type="button" data-extra="HI" aria-pressed="false">Hawaii</button><button type="button" data-extra="DC" aria-pressed="false">District of Columbia</button></div>
-<p class="map-status" id="mapStatus" role="status" aria-live="polite" aria-live="polite">Select a state to see the interaction preview. The tile layout is schematic, not a boundary-accurate map.</p>
-</div>
-<aside class="map-aside">
-<div><div class="kicker">Selected geography / Portfolio preview</div><h3 id="selectedStateTitle">Start with a place.</h3><p id="selectedStateCopy">A visitor could move from a national view to a state, then into ZIP Code Tabulation Areas and the underlying public-data sources.</p>
-<div class="map-selection"><strong id="selectedRegion">United States</strong><span id="selectedMeta">Choose any state tile to begin</span></div>
-<div class="map-disclaimer"><b>Demonstration only.</b> This portfolio interaction does not display poverty rates or ACS estimates. No sample figures are presented as real data. The live Zip Lens project remains the source for its current data and methods.</div></div>
-<div class="map-actions"><a class="primary" href="https://amy-ai-transformation.github.io/zip-lens/" target="_blank" rel="noopener">Explore live Zip Lens ↗</a></div>
-</aside>
-</div>
-</div></section>
-
-<section class="section software-gateway" id="software-lab-overview"><div class="wrap software-gateway-grid"><div><div class="kicker">Ideas into interactive products / Software Lab</div><h2>The Software Lab.</h2><p>Explore practical software concepts, including guided research and workflow-adoption prototypes, alongside experiments in implementation, learning and operations.</p><div class="actions"><a class="button primary" href="software-lab.html">Enter the Software Lab →</a><a class="button" href="software-lab.html#transformation">Explore transformation scenarios</a></div></div><div class="software-gateway-art" aria-hidden="true"><div class="software-node n1">AI orchestration</div><div class="software-node n2">Human review</div><div class="software-node n3">Process insight</div><div class="software-node n4">Useful outcomes</div><div class="software-orbit"></div></div></div><p class="wrap section-note">Software Lab demonstrations are self-contained browser prototypes. They use fictional examples or visitor-entered text locally, do not connect to live organizations or external AI services, and do not provide real AI-generated research or recommendations.</p></section>\n<section class="section workflow-section" id="workflow"><div class="wrap">
-<div class="section-head"><div><div class="kicker">Workflow intelligence / Process innovation</div><h2>Make work flow better.</h2></div><p class="intro">Exploring how AI, automation and thoughtful process design can reduce friction across an entire workflow—not just automate an isolated task.</p></div>
-<div class="workflow-grid">
-<article class="workflow-card"><div class="icon">↗</div><h3>Process optimization</h3><p>Map how work moves, identify bottlenecks and duplicated effort, and redesign the process around better outcomes.</p></article>
-<article class="workflow-card"><div class="icon">⇄</div><h3>Intelligent handoffs</h3><p>Explore the transitions between people, teams, applications and AI agents—with clear ownership, context and verification.</p></article>
-<article class="workflow-card"><div class="icon">✳</div><h3>AI-assisted automation</h3><p>Prototype multi-step workflows that use tools and agents to carry work forward while keeping human review where it matters.</p></article>
-</div>
-<div class="workflow-flow" aria-label="Illustrative workflow sequence"><span>Intake</span><i>→</i><span>Understand</span><i>→</i><span>Route</span><i>→</i><span>AI + human work</span><i>→</i><span>Verify</span><i>→</i><span>Handoff</span></div>
-</div></section>
-<section class="section learning-customizer" id="learning-customizer"><div class="wrap">
-<div class="section-head"><div><div class="kicker">Customizable learning experiences / Learning Experience concept</div><h2>Make learning adaptable.</h2></div><p class="intro">A potential customization kit inspired by Same Job, Different Odds: configurable learning experiences that organizations can adapt to their audience, goals and subject matter.</p></div>
-<div class="learning-customizer-grid">
-<div class="learning-customizer-panel"><div class="kicker">LEARNING EXPERIENCE / CONCEPT</div><h3>Learning that fits the people using it.</h3><p>A flexible foundation for scenario-based learning, financial decision-making and practical education. The concept can be tailored with different content, branding, scenarios and learning objectives.</p><p><b>Customization concept—not a launched product or confirmed service offering.</b></p></div>
-<div class="learning-customizer-options">
-<div class="learning-customizer-option"><b>Audience</b><p>Students, employees, community groups or program participants.</p></div>
-<div class="learning-customizer-option"><b>Scenarios</b><p>Budgets, career choices, household decisions and real-world trade-offs.</p></div>
-<div class="learning-customizer-option"><b>Brand & content</b><p>Organization-specific language, visual identity and learning material.</p></div>
-<div class="learning-customizer-option"><b>Insights</b><p>Progress, reflection prompts and learning outcomes appropriate to the program.</p></div>
-</div></div></div></section>
-
-<section class="section future-skills" id="future-skills"><div class="wrap"><figure class="future-skills-art" aria-label="Original illustration of women and girls learning technology together"><img src="assets/women-girls-learning.svg" alt="Original illustration of a woman and two girls collaborating around a laptop, with abstract coding and AI symbols." loading="lazy"><figcaption>Learning together · creating with technology · shaping what comes next</figcaption></figure>
-<div class="section-head"><div><div class="kicker">Digital confidence / Future-ready skills</div><h2>More women and girls shaping what comes next.</h2></div><p class="intro">An education initiative in development: helping women and girls build confidence with technology, explore coding at their own pace and learn how to use AI thoughtfully—not just consume it.</p></div>
-<div class="future-skills-intro"><p class="future-skills-statement">You do not have to start as a programmer to start building.</p><p>There are multiple ways into technology. Learners can begin with visual, low-code tools, understand how software works, move into writing code, and practice using AI as a creative and technical collaborator. The goal is confidence, curiosity and the ability to keep learning as tools change.</p></div>
-<div class="future-pathways">
-<article class="future-pathway"><span>01 / START HERE</span><h3>Digital confidence</h3><p>Understand how websites, apps, data and digital tools work. Practice online safety, problem-solving and asking good questions.</p><small>Digital literacy · Creative confidence · Safe technology use</small></article>
-<article class="future-pathway"><span>02 / MAKE SOMETHING</span><h3>Low-code and no-code</h3><p>Build simple websites, apps, forms and automations with visual tools. Learn how to map a process and turn an idea into a working prototype.</p><small>Visual builders · App concepts · Workflow automation</small></article>
-<article class="future-pathway"><span>03 / LEARN TO CODE</span><h3>Coding foundations</h3><p>Explore HTML, CSS and JavaScript, understand the logic behind software, and learn to read, test and improve code—even when an AI assistant helps write a first draft.</p><small>Web foundations · Computational thinking · Debugging</small></article>
-<article class="future-pathway"><span>04 / LOOK AHEAD</span><h3>Practical AI skills</h3><p>Learn to work with AI tools: write useful instructions, evaluate outputs, understand limitations, work with data, automate tasks and keep human judgment in the loop.</p><small>AI literacy · Prompting · Data awareness · Responsible use</small></article>
-</div>
-<div class="future-skills-footer"><div><b>Skills for a changing world</b><p>Critical thinking, creativity, communication, collaboration, adaptability, privacy awareness and ethical decision-making belong alongside technical skills.</p></div><div><b>Learning by making</b><p>Small, age-appropriate projects can turn lessons into evidence of what someone can do: a webpage, a simple app, a useful automation or an AI-assisted project.</p></div></div>
-<p class="section-note">This is a developing education vision, not a currently operating course or training program. Learning pathways should be adapted to age, experience, accessibility needs and available tools.</p>
-</div></section>
-<section class="section lab" id="lab"><div class="wrap">
-<div class="section-head"><div><div class="kicker">The workbench / Open explorations</div><h2>Ideas in motion.</h2></div><p class="intro">A searchable field of questions and methods being explored across AI, research and digital product design.</p></div>
-<div class="lab-layout"><aside class="lab-aside"><div class="kicker">How to use this space</div><p>Explore the themes, search for a topic or narrow the collection by area. These are areas of inquiry—not claims that every experiment is a finished product.</p><div class="note">The studio is a practice of learning in public: prototypes and explorations are identified as such, and project-specific facts stay with their source projects.</div></aside>
-<div class="lab-main"><label class="searchbar"><input id="labSearch" type="search" placeholder="Search topics, methods or questions…" aria-label="Search studio explorations"></label><div class="filters" role="group" aria-label="Filter studio explorations"><button type="button" data-filter="all" aria-pressed="true">All topics</button><button type="button" data-filter="ai" aria-pressed="false">AI & automation</button><button type="button" data-filter="research" aria-pressed="false">Research & data</button><button type="button" data-filter="design" aria-pressed="false">Product & design</button></div><p class="count" id="labCount" aria-live="polite">6 explorations</p>
-<div class="lab-grid" id="labGrid">
-<article class="lab-card" data-category="ai"><span class="num">01</span><h3>AI-assisted development</h3><p>Where AI collaborators help with planning, code generation, review and iterative product work—and where human review remains essential.</p><small>AI & automation · Investigation</small></article>
-<article class="lab-card" data-category="ai"><span class="num">02</span><h3>Agent workflows</h3><p>Exploring task decomposition, tool use, verification and handoffs in multi-step AI-assisted workflows.</p><small>AI & automation · Investigation</small></article>
-<article class="lab-card" data-category="research"><span class="num">03</span><h3>Public data, responsibly used</h3><p>How source quality, definitions, uncertainty and time periods shape what public datasets can reasonably tell us.</p><small>Research & data · Method</small></article>
-<article class="lab-card" data-category="research"><span class="num">04</span><h3>Economic mobility & work</h3><p>Investigating the relationship between labor-market change, household conditions, opportunity and public policy.</p><small>Research & data · Inquiry</small></article>
-<article class="lab-card" data-category="design"><span class="num">05</span><h3>Interfaces for understanding</h3><p>Designing experiences that make complex information approachable without hiding detail from people who need it.</p><small>Product & design · Exploration</small></article>
-<article class="lab-card" data-category="design"><span class="num">06</span><h3>Accessible by design</h3><p>Exploring readable layouts, keyboard interaction, responsive behavior and clear information hierarchy.</p><small>Product & design · Practice</small></article>
-</div><div class="lab-empty" id="labEmpty">No explorations match that search. Try another phrase or select All topics.</div></div></div>
-</div></section>
-
-<section class="added-section" id="workflow-studio"><div class="wrap">
-<div class="section-head"><div><div class="kicker">Workflow innovation / Applied AI</div><h2>From handoff friction to coordinated work.</h2></div><p class="intro">Explore a practical example of how people, software and AI assistance can work together across a process—with human review at the points that matter.</p></div>
-<div class="workflow-demo"><div class="workflow-controls" role="group" aria-label="Workflow stages">
-<button type="button" data-flow="0" aria-pressed="true">01 · Intake and clarify</button><button type="button" data-flow="1" aria-pressed="false">02 · Research and prepare</button><button type="button" data-flow="2" aria-pressed="false">03 · Review and approve</button><button type="button" data-flow="3" aria-pressed="false">04 · Handoff and close</button></div>
-<div class="workflow-stage" aria-live="polite"><div class="kicker">Illustrative workflow / Step 01</div><h3 id="flowTitle">Intake and clarify</h3><p id="flowCopy">A request arrives through a consistent intake. AI can help organize the information and flag missing details, while a person confirms the request is understood.</p><div class="handoff" id="flowHandoff"><span>Person submits request</span><b>→</b><span>AI organizes details</span><b>→</b><span>Human confirms</span></div></div></div>
-<p class="section-note">Concept demonstration only. No live business process, external system or autonomous agent is connected. The point is to show the workflow design and where human oversight belongs.</p>
-</div></section>
-<section class="added-section data-section" id="learning-experience-demo"><div class="wrap">
-<div class="section-head"><div><div class="kicker">Customization concept / Learning Experience</div><h2>One learning idea. Different audiences.</h2></div><p class="intro">A configurable preview of how the Same Job, Different Odds learning concept could be adapted for schools, workforce programs and community organizations.</p></div>
-<div class="customizer"><div class="customizer-controls">
-<label>Organization or program name<input id="learnOrg" type="text" maxlength="48" value="Community Learning Program"></label>
-<label>Audience<select id="learnAudience"><option>Middle school students</option><option>High school students</option><option>Adult learners</option><option>Workforce program participants</option></select></label>
-<label>Learning focus<select id="learnFocus"><option>Budgeting and everyday choices</option><option>Career pathways and wages</option><option>Unexpected expenses</option><option>Opportunity and economic mobility</option></select></label>
-<label>Visual theme<select id="learnTheme"><option value="gold">Warm editorial</option><option value="green">Community green</option><option value="clay">Modern terracotta</option></select></label>
-</div><div class="customizer-preview"><div class="kicker">Live customization preview</div><div class="learn-preview" id="learnPreview"><small>COMMUNITY LEARNING PROGRAM</small><h3>Choices shape a budget.</h3><p>Middle school students explore budgeting and everyday choices through guided scenarios.</p><span class="tag">Learning experience concept</span></div><p class="section-note">This is a front-end customization mockup, not a deployed learning management system or a claim that client customization is already available.</p></div></div>
-</div></section>
-<section class="added-section" id="technology"><div class="wrap">
-<div class="section-head"><div><div class="kicker">Tools and methods / Technology in practice</div><h2>Technology with a purpose.</h2></div><p class="intro">A transparent view of the technical areas used or explored across the studio. Specific tools are examples of the working environment—not a claim of certification or production expertise.</p></div>
-<div class="tool-grid">
-<article class="tool-card"><small>01 · Development</small><h3>AI-assisted building</h3><p>Using AI coding assistants and development environments to plan, create, review and improve application features—with human inspection and testing.</p></article>
-<article class="tool-card"><small>02 · Integration</small><h3>APIs and SDKs</h3><p>Connecting applications and services through documented interfaces, and learning how software components exchange information.</p></article>
-<article class="tool-card"><small>03 · Orchestration</small><h3>Agents and workflows</h3><p>Exploring multi-step task execution, tool selection, state, verification and clear handoffs between people and automated steps.</p></article>
-<article class="tool-card"><small>04 · Data</small><h3>Public data and visualization</h3><p>Working with published datasets, geographic context, statistical definitions, uncertainty and visual explanations.</p></article>
-<article class="tool-card"><small>05 · Product</small><h3>Interactive experiences</h3><p>Building responsive interfaces with search, filters, charts, maps, learning interactions and clear navigation.</p></article>
-<article class="tool-card"><small>06 · Quality</small><h3>Human review and testing</h3><p>Checking behavior, accessibility, accuracy, edge cases and deployment status instead of treating generated output as automatically correct.</p></article>
-</div><p class="section-note">The portfolio distinguishes hands-on project work from technologies currently being explored. No client deployments or performance results are implied.</p>
-</div></section>
-<section class="added-section" id="case-studies"><div class="wrap"><div class="section-head"><div><div class="kicker">Additional explorations</div><h2>Experiments beyond the featured work.</h2></div><p class="intro">Smaller prototypes and concepts are available separately. They are not presented as client deployments or finished products.</p></div><a class="button" href="software-lab.html">Explore the separate Software Lab ↗</a></div></section>
-<section class="added-section" id="lab-timeline"><div class="wrap">
-<div class="section-head"><div><div class="kicker">Studio timeline / Iteration in public</div><h2>Ideas evolve through evidence.</h2></div><p class="intro">A milestone framework for documenting project progress. Dates and completion states should be added only when confirmed by project history.</p></div>
-<div class="milestone-grid">
-<article class="milestone"><small>Stage 01</small><b>Question</b><p>Define the problem, intended audience and what success would mean.</p></article>
-<article class="milestone"><small>Stage 02</small><b>Research</b><p>Check evidence, source quality, constraints and existing approaches.</p></article>
-<article class="milestone"><small>Stage 03</small><b>Prototype</b><p>Build a small experience to test the core idea and assumptions.</p></article>
-<article class="milestone"><small>Stage 04</small><b>Build</b><p>Connect the parts, document decisions and make the interaction usable.</p></article>
-<article class="milestone"><small>Stage 05</small><b>Validate</b><p>Test behavior with real users and verify data, accessibility and reliability.</p></article>
-<article class="milestone"><small>Stage 06</small><b>Improve</b><p>Record what changed, what remains uncertain and what should happen next.</p></article>
-</div><p class="section-note">This is a process timeline, not a fabricated dated project history. Confirmed milestones can be added as work is verified.</p>
-</div></section>
-
-<section class="section data-section" id="data"><div class="wrap">
-<div class="section-head"><div><div class="kicker">The data desk / Visual thinking</div><h2>Make the method visible.</h2></div><p class="intro">A small interactive teaching example showing how a chart changes when the underlying illustrative pattern changes.</p></div>
-<div class="data-layout"><div class="data-copy"><p>Numbers need context. A useful data experience should make the source, definition, time period and uncertainty understandable—not simply turn a number into a colorful graphic.</p><p>This interactive example is deliberately labeled as illustrative. It demonstrates a visual interaction, not a finding from Zip Lens or an external dataset.</p><div class="data-callout"><b>Research standard</b><br>When a real dataset is shown, the project should identify its source, release, geography, measure, period and relevant limitations.</div></div>
-<div class="viz"><div class="viz-head"><strong>Explore a pattern</strong><span>Illustrative demo · Not real data</span></div>
-<svg viewBox="0 0 540 250" role="img" aria-label="Illustrative line chart that changes based on the selected pattern"><g stroke="#e4e0d7" stroke-width="1"><path d="M45 35H515M45 85H515M45 135H515M45 185H515"/></g><g fill="#79837c" font-size="10"><text x="10" y="38">High</text><text x="10" y="188">Low</text><text x="45" y="218">P1</text><text x="120" y="218">P2</text><text x="195" y="218">P3</text><text x="270" y="218">P4</text><text x="345" y="218">P5</text><text x="420" y="218">P6</text><text x="495" y="218">P7</text></g><path id="chartArea" d="M50 155 L125 130 L200 140 L275 95 L350 110 L425 55 L500 75 L500 190 L50 190Z" fill="#dce8df"/><path id="chartLine" d="M50 155 L125 130 L200 140 L275 95 L350 110 L425 55 L500 75" fill="none" stroke="#47766f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><g id="chartDots" fill="#d59a48" stroke="#fff" stroke-width="2"><circle cx="50" cy="155" r="5"/><circle cx="125" cy="130" r="5"/><circle cx="200" cy="140" r="5"/><circle cx="275" cy="95" r="5"/><circle cx="350" cy="110" r="5"/><circle cx="425" cy="55" r="5"/><circle cx="500" cy="75" r="5"/></g></svg>
-<div class="chart-controls" role="group" aria-label="Choose illustrative chart pattern"><button type="button" data-pattern="steady" aria-pressed="true">Steady rise</button><button type="button" data-pattern="variable" aria-pressed="false">Variable</button><button type="button" data-pattern="falling" aria-pressed="false">Falling</button></div><p class="viz-caption" id="chartCaption" aria-live="polite">A gradual upward pattern across seven illustrative periods.</p></div></div>
-</div></section>
-<section class="section notebook" id="fieldnotes"><div class="wrap"><div class="section-head"><div><div class="kicker">Field notes / Working method</div><h2>Inside the process.</h2></div><p class="intro">A look at the decisions and checks that shape a project from the first question through refinement.</p></div>
-<div class="notebook-grid"><div><p class="intro">The notes below describe the studio's working approach. They are not presented as a log of completed work or a substitute for project documentation.</p></div><div><div class="note-tabs" role="tablist" aria-label="Studio process notes"><button type="button" role="tab" data-note="question" aria-selected="true">01 · Start with people</button><button type="button" role="tab" data-note="data" aria-selected="false">02 · Respect the data</button><button type="button" role="tab" data-note="design" aria-selected="false">03 · Design for different people</button><button type="button" role="tab" data-note="build" aria-selected="false">04 · Build in small steps</button><button type="button" role="tab" data-note="access" aria-selected="false">05 · Accessibility matters</button><button type="button" role="tab" data-note="verify" aria-selected="false">06 · Test and verify</button></div><article class="note-panel" id="notePanel" role="tabpanel" aria-live="polite" aria-atomic="true" aria-live="polite"><div class="stamp">Field note 01 / Framing</div><h3>Begin with a question worth answering.</h3><p>Define who the work is for, what they need to understand or do, and what a useful outcome would look like. A clear problem prevents the tool from becoming the point of the project.</p></article></div></div>
-</div></section>
-<section class="section" id="method"><div class="wrap"><div class="process"><div><div class="kicker">The studio method</div><h2>Question first.<br>Build with purpose.</h2></div><div><p class="intro">The process is intentionally iterative. Each stage should produce something that can be examined, challenged and improved.</p><div class="process-steps"><div class="process-step"><b>01</b><span>Frame the question</span></div><div class="process-step"><b>02</b><span>Research the evidence</span></div><div class="process-step"><b>03</b><span>Prototype a response</span></div><div class="process-step"><b>04</b><span>Build and test</span></div><div class="process-step"><b>05</b><span>Refine and document</span></div></div></div></div></div></section>
-<section class="section opportunity-section" id="opportunities"><div class="wrap opportunity-grid"><div><div class="kicker">Open to full-time opportunities</div><h2>Ready to contribute to a team.</h2><p class="opportunity-lead">I’m actively seeking a full-time remote opportunity where I can help teams implement technology, onboard clients, improve workflows and support successful adoption.</p><p>My work focuses on turning complex questions into useful digital experiences through research, technology, thoughtful workflows and practical AI adoption. I’m especially interested in implementation, client onboarding, customer success, training and enablement, AI adoption and product operations. <strong>For my professional background and employment history, visit LinkedIn.</strong></p><div class="actions"><a class="button primary" href="https://www.linkedin.com/in/amy-smithfl2026" target="_blank" rel="noopener">Connect on LinkedIn ↗</a><a class="button" href="https://github.com/amy-ai-transformation" target="_blank" rel="noopener">GitHub profile ↗</a></div></div><aside class="opportunity-aside"><span class="open-indicator"><i></i> OPEN TO FULL-TIME OPPORTUNITIES</span><h3>Where I can contribute</h3><ul><li>Enterprise implementation &amp; platform adoption</li><li>Client onboarding &amp; launch readiness</li><li>Customer success &amp; user enablement</li><li>Training, SOPs &amp; process improvement</li><li>AI adoption &amp; product operations</li></ul><p>Interested in working with collaborative teams that turn complex needs into useful technology.</p></aside></div></section>\n
-<section class="section community-wellbeing" id="healthy-communities">
- <div class="wrap">
-  <div class="section-head"><div><div class="kicker">Community well-being / Quality of life</div><h2>Healthy communities are built from everyday places and opportunities.</h2></div><p class="intro">An exploration of the conditions that shape daily life—from parks and safe places to walk to food access, environmental health, connection and inclusion.</p></div>
-  <div class="community-wellbeing-intro"><p class="community-statement">Understand what is available. Explore what shapes well-being. Find practical ways to participate and make a difference.</p><div><p>Community well-being is bigger than one statistic. It is the combination of public spaces, safe mobility, healthy environments, access to nutritious food, learning, recreation, support and the relationships that help people thrive.</p><p>This area connects public information with practical community resources. Measures should remain distinct, sourced and clearly explained—not blended into an unsupported single community score.</p></div></div>
-  <div class="community-dimensions">
-   <article class="community-dimension"><span>01 / Healthy environments</span><h3>Green spaces, shade &amp; clean surroundings</h3><p>Explore parks, public gardens, tree canopy, shade, neighborhood heat, air quality, flooding, water and environmental hazards.</p></article>
-   <article class="community-dimension"><span>02 / Active living</span><h3>Places to move and play</h3><p>Look at walking trails, recreation facilities, sidewalks, safe crossings, bike routes, accessible paths and opportunities for everyday activity.</p></article>
-   <article class="community-dimension"><span>03 / Food &amp; nutrition</span><h3>Healthy food within reach</h3><p>Understand grocery access, food assistance, community gardens, nutrition programs and local efforts to reduce food insecurity.</p></article>
-   <article class="community-dimension"><span>04 / Community connection</span><h3>Places to gather and belong</h3><p>Discover libraries, community and senior centers, youth programs, adult learning, cultural activities, volunteering and neighborhood groups.</p></article>
-   <article class="community-dimension"><span>05 / Accessibility &amp; inclusion</span><h3>Usable by more people</h3><p>Consider disability access, transportation, affordable activities, welcoming public spaces, inclusive programs and multiple ways to participate.</p></article>
-   <article class="community-dimension"><span>06 / Economic opportunity</span><h3>Resources that widen opportunity</h3><p>Connect education, workforce pathways, family supports, digital access, local services and affordable ways to build skills.</p></article>
-  </div>
-  <div class="community-action-band"><div><div class="kicker">Understand · Explore · Take Action</div><h3>Community well-being should lead to useful next steps.</h3><p>Explore the Zip Lens Community Guide for public resources, local participation ideas and ways to give back. Availability and eligibility must be checked with each provider.</p></div><div class="community-action-links"><a href="https://amy-ai-transformation.github.io/zip-lens/#action-center">Explore community actions ↗</a><a href="https://amy-ai-transformation.github.io/zip-lens/#community-guide">Community Guide (planned feature details) ↗</a></div></div>
- </div>
-</section>
-<section class="cta" id="contact"><div class="wrap cta-inner"><div><div class="kicker">Continue the conversation</div><h2>Let’s talk about the work.</h2><p>Seeking a full-time remote role in enterprise implementation, client onboarding, customer success, training and enablement, AI adoption or product operations. Explore the independent projects, then visit LinkedIn for my professional background.</p></div><div class="actions"><a class="button primary" href="https://www.linkedin.com/in/amy-smithfl2026" target="_blank" rel="noopener">Connect on LinkedIn ↗</a><a class="button" href="https://github.com/amy-ai-transformation" target="_blank" rel="noopener">View GitHub ↗</a></div></div></section>
-</main>
-<footer class="footer"><div class="wrap"><div class="footer-inner"><div><strong>Amy AI Transformation</strong><p>Independent project portfolio by Amy Smith, featuring public-data research and interactive learning.</p></div><div><a href="https://github.com/amy-ai-transformation" target="_blank" rel="noopener">GitHub ↗</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/amy-smithfl2026" target="_blank" rel="noopener">LinkedIn ↗</a></div></div><div class="fineprint">© 2026 Amy Smith · Amy AI Transformation. Independent projects. Project-specific documentation remains the source of truth for status, methods, data sources and licensing. No endorsement by referenced public agencies or organizations is implied.</div></div></footer>
-<script>
-const navToggle=document.getElementById('navToggle'),navLinks=document.getElementById('navLinks');
-navToggle.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');navToggle.setAttribute('aria-expanded',String(open));});
-navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navLinks.classList.remove('open');navToggle.setAttribute('aria-expanded','false');}));
-const cards=[...document.querySelectorAll('.lab-card')],search=document.getElementById('labSearch'),count=document.getElementById('labCount'),empty=document.getElementById('labEmpty');let filter='all';
-function updateLab(){const term=search.value.trim().toLowerCase();let n=0;cards.forEach(card=>{const show=(filter==='all'||card.dataset.category===filter)&&(!term||card.textContent.toLowerCase().includes(term));card.hidden=!show;if(show)n++;});count.textContent=n+' exploration'+(n===1?'':'s');empty.classList.toggle('show',n===0);}
-search.addEventListener('input',updateLab);
-document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{filter=b.dataset.filter;document.querySelectorAll('[data-filter]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));updateLab();}));
-const notes={"question":["Field note 01 / Start with people","A useful tool starts with a real person and a real question.","Zip Lens taught me that one tool may serve very different people. A resident may want a clear picture of their community and where to find help. A researcher may need definitions, detailed measures, sources and uncertainty. Same Job, Different Odds taught me to think about students, teachers and families too. I learned to ask who will use something before deciding what it should look like."],"data":["Field note 02 / Respect the data","A number is not the whole story.","Public information comes from different sources, years and ways of measuring things. In Zip Lens, I learned to show where a figure came from, what year it describes and how uncertain an estimate may be. A ZIP code is also not exactly the same thing as a Census ZCTA. If reliable local data is not available, it is better to explain the gap than invent a number or show a misleading zero."],"design":["Field note 03 / Design for different people","Make complex information easier to enter, without hiding the detail.","The two views in Zip Lens reflect a lesson: people need different levels of detail. Community View is intended to be approachable; Research and Academic View makes room for deeper analysis. Same Job, Different Odds uses different learning levels too, with simpler whole-dollar examples for younger students and more advanced calculations for older students. Good design adapts the explanation while keeping the underlying facts consistent."],"build":["Field note 04 / Build in small steps","A working screen is a beginning, not proof that the idea works.","Building these projects taught me to break a large idea into smaller parts: organize the information, create one useful interaction, connect the pieces, then improve the experience. AI tools can help speed up research and development, but I still need to understand what the tool is doing, review the result and decide whether it solves the original problem."],"access":["Field note 05 / Accessibility matters","A tool is not truly useful if some people cannot use it.","Readable text, strong contrast, keyboard controls, clear labels and layouts that work on smaller screens are not decorative extras. They affect whether someone can actually use the experience. I learned to consider accessibility while designing and building, and to distinguish an automated scan from testing with real assistive technology and people."],"verify":["Field note 06 / Test and verify","Do not confuse a successful build with a finished product.","A website can publish successfully and still have confusing instructions, broken interactions or data that needs review. Zip Lens has automated tests and browser checks, but its quality checklist also records work that still needs manual device, keyboard and screen-reader testing. Same Job, Different Odds still needs feedback from teachers, partners and students. I learned to be honest about what has been checked, what is still a draft and what needs a real person to try it."]};
-document.querySelectorAll('[data-note]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-note]').forEach(x=>x.setAttribute('aria-selected',String(x===b)));const n=notes[b.dataset.note];document.getElementById('notePanel').innerHTML='<div class="stamp">'+n[0]+'</div><h3>'+n[1]+'</h3><p>'+n[2]+'</p>';}));
-const patterns={
- steady:{y:[155,139,145,112,119,78,65],caption:'A gradual upward pattern across seven illustrative periods.'},
- variable:{y:[155,75,145,62,132,48,100],caption:'A variable pattern with noticeable movement between periods.'},
- falling:{y:[55,70,88,105,130,155,178],caption:'A falling pattern across seven illustrative periods.'}
-};
-const xs=[50,125,200,275,350,425,500];
-document.querySelectorAll('[data-pattern]').forEach(b=>b.addEventListener('click',()=>{const p=patterns[b.dataset.pattern],line=p.y.map((y,i)=>xs[i]+' '+y).join(' L');document.getElementById('chartLine').setAttribute('d','M'+line);document.getElementById('chartArea').setAttribute('d','M'+line+' L500 190 L50 190Z');document.getElementById('chartDots').innerHTML=p.y.map((y,i)=>'<circle cx="'+xs[i]+'" cy="'+y+'" r="5"/>').join('');document.getElementById('chartCaption').textContent=p.caption;document.querySelectorAll('[data-pattern]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));}));
-
-const stateRows=[
-["WA","Washington","West",1,1],["MT","Montana","West",3,1],["ND","North Dakota","Midwest",5,1],["MN","Minnesota","Midwest",6,1],["WI","Wisconsin","Midwest",7,2],["MI","Michigan","Midwest",8,2],["VT","Vermont","Northeast",10,1],["NH","New Hampshire","Northeast",11,1],["ME","Maine","Northeast",12,1],
-["OR","Oregon","West",1,2],["ID","Idaho","West",2,2],["SD","South Dakota","Midwest",5,2],["IA","Iowa","Midwest",6,2],["IL","Illinois","Midwest",7,3],["IN","Indiana","Midwest",8,3],["OH","Ohio","Midwest",9,3],["NY","New York","Northeast",10,2],["MA","Massachusetts","Northeast",11,2],
-["CA","California","West",1,3],["NV","Nevada","West",2,3],["WY","Wyoming","West",3,3],["NE","Nebraska","Midwest",5,3],["MO","Missouri","Midwest",6,4],["KY","Kentucky","South",7,5],["WV","West Virginia","South",8,4],["PA","Pennsylvania","Northeast",9,4],["NJ","New Jersey","Northeast",10,3],["CT","Connecticut","Northeast",11,3],["RI","Rhode Island","Northeast",12,3],
-["AZ","Arizona","West",2,4],["UT","Utah","West",3,4],["CO","Colorado","West",4,4],["KS","Kansas","Midwest",5,4],["AR","Arkansas","South",6,5],["TN","Tennessee","South",7,6],["VA","Virginia","South",9,5],["MD","Maryland","South",10,5],["DE","Delaware","South",11,4],
-["NM","New Mexico","West",3,5],["OK","Oklahoma","South",5,5],["LA","Louisiana","South",6,6],["MS","Mississippi","South",7,7],["AL","Alabama","South",8,7],["NC","North Carolina","South",9,6],["SC","South Carolina","South",10,6],
-["TX","Texas","South",4,6],["GA","Georgia","South",9,7],["FL","Florida","South",10,8]
-];
-const stateGrid=document.getElementById('stateGrid'),stateSearch=document.getElementById('stateSearch'),regionFilter=document.getElementById('regionFilter'),mapStatus=document.getElementById('mapStatus');
-let selectedState=null;
-function selectState(state){
- selectedState=state;
- document.querySelectorAll('.state-tile,[data-extra]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.state===state||b.dataset.extra===state)));
- const item=stateRows.find(s=>s[0]===state),extra={AK:['Alaska','West'],HI:['Hawaii','West'],DC:['District of Columbia','South']}[state];
- const name=item?item[1]:extra[0],region=item?item[2]:extra[1];
- document.getElementById('selectedStateTitle').textContent=name;
- document.getElementById('selectedRegion').textContent=region+' · '+name;
- document.getElementById('selectedMeta').textContent='Geography selected · portfolio interaction preview';
- document.getElementById('selectedStateCopy').textContent='This selection demonstrates a possible path from '+name+' to county and ZIP Code Tabulation Area context, source notes, estimate definitions and uncertainty in a future data experience.';
- mapStatus.textContent=name+' selected. This is a navigation and interaction demonstration, not a poverty estimate.';
-}
-stateRows.forEach(s=>{const b=document.createElement('button');b.type='button';b.className='state-tile';b.textContent=s[0];b.title=s[1];b.setAttribute('aria-label',s[1]);b.setAttribute('aria-pressed','false');b.dataset.state=s[0];b.dataset.region=s[2];b.style.gridColumn=s[3];b.style.gridRow=s[4];b.addEventListener('click',()=>selectState(s[0]));stateGrid.appendChild(b);});
-function filterStates(){const q=stateSearch.value.trim().toLowerCase(),region=regionFilter.value;let shown=0;document.querySelectorAll('.state-tile').forEach(b=>{const s=stateRows.find(x=>x[0]===b.dataset.state),show=(!q||s[1].toLowerCase().includes(q)||s[0].toLowerCase().includes(q))&&(region==='all'||s[2]===region);b.hidden=!show;if(show)shown++;});mapStatus.textContent=shown+' state'+(shown===1?'':'s')+' shown. Select a tile to explore the preview.';}
-stateSearch.addEventListener('input',filterStates);regionFilter.addEventListener('change',filterStates);
-document.querySelectorAll('[data-extra]').forEach(b=>b.addEventListener('click',()=>selectState(b.dataset.extra)));
-
-
-/* Added working portfolio demonstrations */
-const flowSteps=[
-["Intake and clarify","A request arrives through a consistent intake. AI can help organize the information and flag missing details, while a person confirms the request is understood.",["Person submits request","AI organizes details","Human confirms"]],
-["Research and prepare","The workflow gathers approved reference material, summarizes what is relevant and records sources. A person checks that the summary is accurate before it moves forward.",["Approved sources","AI prepares summary","Human checks evidence"]],
-["Review and approve","The system prepares a clear decision packet. The responsible person reviews exceptions, corrects errors and explicitly approves the next action.",["AI flags exceptions","Owner reviews","Human approves"]],
-["Handoff and close","The next owner receives the right context, decisions and outstanding actions. Completion is recorded so work is not silently dropped.",["Decision recorded","Context handed off","Owner confirms receipt"]]
-];
-document.querySelectorAll("[data-flow]").forEach(button=>button.addEventListener("click",()=>{const i=Number(button.dataset.flow),s=flowSteps[i];document.querySelectorAll("[data-flow]").forEach(b=>b.setAttribute("aria-pressed",String(b===button)));document.getElementById("flowTitle").textContent=s[0];document.getElementById("flowCopy").textContent=s[1];document.querySelector("#workflow-studio .workflow-stage .kicker").textContent="Illustrative workflow / Step 0"+(i+1);document.getElementById("flowHandoff").innerHTML=s[2].map((x,j)=>(j?'<b aria-hidden="true">→</b>':'')+'<span>'+x+'</span>').join("");}));
-const learnFields=["learnOrg","learnAudience","learnFocus","learnTheme"];
-function updateLearn(){const org=document.getElementById("learnOrg").value.trim()||"Your organization",aud=document.getElementById("learnAudience").value,focus=document.getElementById("learnFocus").value,theme=document.getElementById("learnTheme").value,box=document.getElementById("learnPreview");box.querySelector("small").textContent=org.toUpperCase();box.querySelector("h3").textContent=focus==="Budgeting and everyday choices"?"Choices shape a budget.":focus==="Career pathways and wages"?"Explore work and wages.":focus==="Unexpected expenses"?"Plans meet the unexpected.":"Opportunity has many influences.";box.querySelector("p").textContent=aud+" explore "+focus.toLowerCase()+" through guided scenarios.";box.style.borderTopColor=theme==="green"?"#47766f":theme==="clay"?"#b95f50":"#d59a48";}
-learnFields.forEach(id=>document.getElementById(id).addEventListener(id==="learnOrg"?"input":"change",updateLearn));
-
-
-/* One-minute guided portfolio tour */
-const tourChapters=[
-{label:"01 / The studio",title:"A practical approach to transformation.",text:"Amy AI Transformation is an independent project studio exploring how research, data and AI-assisted development can turn meaningful questions into useful digital experiences.",core:"Ideas\\nto impact"},
-{label:"02 / Public-interest data",title:"Make complex information easier to understand.",text:"Zip Lens explores community-level economic conditions using public data, with attention to sources, definitions, geography and uncertainty.",core:"Data\\nwith context"},
-{label:"03 / Learning and opportunity",title:"Turn big questions into experiences people can use.",text:"Same Job, Different Odds explores how choices and circumstances shape financial decisions and economic mobility through an educational experience.",core:"Learn\\nby exploring"},
-{label:"04 / Workflow innovation",title:"Use AI thoughtfully. Keep people in control.",text:"The workflow demonstration shows how AI can help organize and prepare work while people review evidence, handle exceptions and approve important actions.",core:"Human\\n+ AI"}
-];
-let tourIndex=0,tourElapsed=0,tourTimer=null,tourLastTick=0;
-const TOUR_DURATION=60000,CHAPTER_DURATION=15000;
-const tourPlay=document.getElementById("tourPlay"),tourProgress=document.getElementById("tourProgress"),tourStatus=document.getElementById("tourStatus");
-function stopTour(){if(tourTimer!==null){clearInterval(tourTimer);tourTimer=null;}tourPlay.textContent="▶ Resume tour";tourPlay.setAttribute("aria-pressed","false");tourStatus.textContent="Paused · press Resume to continue";document.getElementById("tourVisual").classList.remove("is-playing");}
-function renderTour(){const c=tourChapters[tourIndex];document.getElementById("tourLabel").textContent=c.label;document.getElementById("tourTitle").textContent=c.title;document.getElementById("tourText").textContent=c.text;document.getElementById("tourCore").innerHTML=c.core.replace("\\n","<br>");document.getElementById("tourVisual").dataset.scene=["studio","data","learning","workflow"][tourIndex];document.getElementById("tourProgressBar").style.width=(tourElapsed/TOUR_DURATION*100)+"%";tourProgress.setAttribute("aria-valuenow",String(Math.floor(tourElapsed/1000)));document.getElementById("tourCount").textContent=(tourIndex+1)+" of 4 · "+String(Math.floor(tourElapsed/1000/60)).padStart(2,"0")+":"+String(Math.floor(tourElapsed/1000)%60).padStart(2,"0");document.getElementById("tourNext").textContent=tourIndex===3?"Back to beginning ↺":"Next chapter →";}
-function tickTour(){const now=Date.now();tourElapsed=Math.min(TOUR_DURATION,tourElapsed+(now-tourLastTick));tourLastTick=now;const nextIndex=Math.min(3,Math.floor(tourElapsed/CHAPTER_DURATION));if(nextIndex!==tourIndex){tourIndex=nextIndex;renderTour();}else{document.getElementById("tourProgressBar").style.width=(tourElapsed/TOUR_DURATION*100)+"%";tourProgress.setAttribute("aria-valuenow",String(Math.floor(tourElapsed/1000)));document.getElementById("tourCount").textContent=(tourIndex+1)+" of 4 · "+String(Math.floor(tourElapsed/1000/60)).padStart(2,"0")+":"+String(Math.floor(tourElapsed/1000)%60).padStart(2,"0");}if(tourElapsed>=TOUR_DURATION){stopTour();tourPlay.textContent="↺ Play again";tourStatus.textContent="Tour complete · replay whenever you like";document.getElementById("tourVisual").classList.remove("is-playing");}}
-function startTour(){if(tourTimer!==null)return;if(tourElapsed>=TOUR_DURATION){tourElapsed=0;tourIndex=0;renderTour();}tourPlay.textContent="Ⅱ Pause tour";tourPlay.setAttribute("aria-pressed","true");tourStatus.textContent="Playing · chapter "+(tourIndex+1)+" of 4";document.getElementById("tourVisual").classList.add("is-playing");tourLastTick=Date.now();tickTour();tourTimer=setInterval(tickTour,100);}
-tourPlay.addEventListener("click",()=>{if(tourTimer!==null){stopTour();return;}startTour();});
-document.getElementById("startTourLink").addEventListener("click",()=>{setTimeout(startTour,350);});
-
-document.getElementById("tourNext").addEventListener("click",()=>{const wasPlaying=tourTimer!==null;stopTour();tourIndex=(tourIndex+1)%tourChapters.length;tourElapsed=tourIndex*CHAPTER_DURATION;renderTour();if(wasPlaying)startTour();});
-document.getElementById("tourRestart").addEventListener("click",()=>{stopTour();tourIndex=0;tourElapsed=0;renderTour();});
-document.addEventListener("visibilitychange",()=>{if(document.hidden&&tourTimer!==null)stopTour();});
-
-
-/* Accessible display settings, modeled on the Same Job, Different Odds controls */
-(function(){
- const root=document.documentElement;
- const meta=document.querySelector('meta[name="theme-color"]');
- const settings=document.getElementById('displaySettings');
- function setTheme(value){
-  if(value==='default') root.removeAttribute('data-theme');
-  else root.setAttribute('data-theme',value);
-  if(meta) meta.setAttribute('content',value==='contrast'?'#000000':value==='light'?'#ffffff':'#061426');
- }
- document.querySelectorAll('input[name="portfolioTheme"]').forEach(function(input){
-  input.addEventListener('change',function(){if(input.checked)setTheme(input.value);});
- });
- const large=document.getElementById('portfolioLargeText');
- large.addEventListener('change',function(){
-  if(large.checked)root.setAttribute('data-text','large');else root.removeAttribute('data-text');
- });
- const motion=document.getElementById('portfolioReduceMotion');
- motion.addEventListener('change',function(){
-  if(motion.checked)root.setAttribute('data-motion','reduce');else root.removeAttribute('data-motion');
- });
- document.addEventListener('click',function(event){
-  if(settings.open&&!settings.contains(event.target))settings.open=false;
- });
- document.addEventListener('keydown',function(event){
-  if(event.key==='Escape'&&settings.open){settings.open=false;settings.querySelector('summary').focus();}
- });
-})();
-</script>
-
-<!-- Local prototype helpers: rule-based templates only; no network calls or persistence. -->
-</body></html>
+  <main>
+    <!-- HERO -->
+    <section class="hero" style="border-top: none;">
+      <div class="container">
+        <div class="status-pill">
+          <span class="status-dot"></span>
+          Open to Full-Time Remote Roles
+        </div>
+        <h1>Implementation, Client Onboarding &amp; AI Adoption Specialist.</h1>
+        <p>
+          I help organizations launch complex platforms, streamline operations, and adopt practical AI tools that teams actually use—backed by 200+ multi-state health plan implementations, cross-functional UAT leadership, and award-winning Microsoft Copilot Studio automation.
+        </p>
+        <div class="btn-group">
