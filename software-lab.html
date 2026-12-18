@@ -28,6 +28,28 @@ html[data-motion="reduce"] *,html[data-motion="reduce"] *::before,html[data-moti
 @media(max-width:700px){.container{width:calc(100% - 30px)}.tool-grid{grid-template-columns:1fr}.section{padding:42px 0}.navlinks.open{display:grid;grid-template-columns:1fr 1fr}.footer-inner{align-items:flex-start;flex-direction:column}}
 @media(max-width:460px){.navlinks.open{grid-template-columns:1fr}.display-settings{width:100%}.display-settings>summary{justify-content:center}.display-panel{width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+/* Functional accessibility controls: explicit, full-page states */
+:root[data-theme="light"] body{background:#ffffff!important;color:#111827!important}
+:root[data-theme="light"] .section{background:#f4f7fa!important;color:#111827!important}
+:root[data-theme="light"] .tool-panel,:root[data-theme="light"] .tool-output{background:#ffffff!important;color:#111827!important;border-color:#8494a3!important}
+:root[data-theme="light"] .section h2,:root[data-theme="light"] .section p,:root[data-theme="light"] .tool-output p,:root[data-theme="light"] .tool-output li{color:#111827!important}
+:root[data-theme="dark"] body{background:#071725!important;color:#f4f7fb!important}
+:root[data-theme="dark"] .section{background:#0c2031!important;color:#f4f7fb!important}
+:root[data-theme="dark"] .section h2,:root[data-theme="dark"] .section p,:root[data-theme="dark"] .tool-output p,:root[data-theme="dark"] .tool-output li{color:#f4f7fb!important}
+:root[data-theme="dark"] .tool-panel,:root[data-theme="dark"] .tool-output{background:#142d42!important;color:#f4f7fb!important;border-color:#71879a!important}
+:root[data-theme="dark"] .field input,:root[data-theme="dark"] .field select,:root[data-theme="dark"] .field textarea{background:#071725!important;color:#ffffff!important;border-color:#a9bac8!important}
+:root[data-theme="contrast"] body,:root[data-theme="contrast"] .section,:root[data-theme="contrast"] .tool-panel,:root[data-theme="contrast"] .tool-output{background:#000000!important;color:#ffffff!important;border-color:#ffffff!important}
+:root[data-theme="contrast"] h1,:root[data-theme="contrast"] h2,:root[data-theme="contrast"] h3,:root[data-theme="contrast"] h4,:root[data-theme="contrast"] p,:root[data-theme="contrast"] li,:root[data-theme="contrast"] label{color:#ffffff!important}
+:root[data-theme="contrast"] a{color:#ffff00!important}
+:root[data-theme="contrast"] button,:root[data-theme="contrast"] input,:root[data-theme="contrast"] textarea,:root[data-theme="contrast"] select{background:#000000!important;color:#ffff00!important;border:2px solid #ffff00!important}
+:root[data-theme="contrast"] .display-panel{background:#000000!important;color:#ffffff!important;border-color:#ffff00!important}
+:root[data-theme="contrast"] .display-panel label,:root[data-theme="contrast"] .display-panel legend,:root[data-theme="contrast"] .display-panel .display-note{color:#ffffff!important}
+:root[data-large-text="true"] body{font-size:20px!important}
+:root[data-large-text="true"] body p,:root[data-large-text="true"] body li,:root[data-large-text="true"] body label,:root[data-large-text="true"] body button,:root[data-large-text="true"] body input,:root[data-large-text="true"] body select,:root[data-large-text="true"] body textarea,:root[data-large-text="true"] body small{font-size:19px!important;line-height:1.6!important}
+:root[data-large-text="true"] body h1{font-size:clamp(42px,5.5vw,64px)!important}
+:root[data-large-text="true"] body h2{font-size:clamp(34px,4.5vw,48px)!important}
+:root[data-motion="reduce"] *,:root[data-motion="reduce"] *::before,:root[data-motion="reduce"] *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+
 </style>
 </head>
 <body>
@@ -91,13 +113,18 @@ html[data-motion="reduce"] *,html[data-motion="reduce"] *::before,html[data-moti
 (function(){
 const root=document.documentElement,menuButton=document.getElementById("navToggle"),nav=document.getElementById("navLinks"),settings=document.getElementById("displaySettings");
 const theme=document.getElementById("themeSelect"),large=document.getElementById("largeTextToggle"),motion=document.getElementById("motionToggle"),status=document.getElementById("displayStatus"),prefix="amy-accessibility-";
-function read(key,fallback){try{return localStorage.getItem(prefix+key)||fallback}catch(e){return fallback}}
-function save(key,value){try{localStorage.setItem(prefix+key,String(value))}catch(e){}}
-function applyTheme(value,persist){if(value==="default")root.removeAttribute("data-theme");else root.setAttribute("data-theme",value);theme.value=value;if(persist!==false)save("theme",value);status.textContent="Color display updated."}
-function applyLarge(value,persist){root.setAttribute("data-large-text",String(Boolean(value)));large.checked=Boolean(value);if(persist!==false)save("large",Boolean(value));status.textContent="Text size updated."}
-function applyMotion(value,persist){root.setAttribute("data-motion",value?"reduce":"full");motion.checked=Boolean(value);if(persist!==false)save("motion",Boolean(value));status.textContent="Motion preference updated."}
-applyTheme(read("theme","default"),false);applyLarge(read("large","false")==="true",false);applyMotion(read("motion","false")==="true",false);
-theme.addEventListener("change",()=>applyTheme(theme.value,true));large.addEventListener("change",()=>applyLarge(large.checked,true));motion.addEventListener("change",()=>applyMotion(motion.checked,true));
+const validThemes=["default","light","dark","contrast"];
+function read(key,fallback){try{return localStorage.getItem(prefix+key)??fallback}catch(error){return fallback}}
+function save(key,value){try{localStorage.setItem(prefix+key,String(value));return true}catch(error){return false}}
+function normalizeTheme(value){const v=String(value||"default").trim().toLowerCase();if(["original","original design","standard","standard design","cream"].includes(v))return "default";return validThemes.includes(v)?v:"default"}
+function announce(message){if(status)status.textContent=message}
+function applyTheme(value,persist){const selected=normalizeTheme(value);if(selected==="default")root.removeAttribute("data-theme");else root.setAttribute("data-theme",selected);if(theme)theme.value=selected;const saved=persist===false?true:save("theme",selected);announce((selected==="default"?"Original design":selected.charAt(0).toUpperCase()+selected.slice(1)+" display")+" is active."+(saved?" Preference saved.":" Preference applies for this visit; browser storage is unavailable."))}
+function applyLarge(value,persist){const enabled=Boolean(value);root.setAttribute("data-large-text",String(enabled));if(large)large.checked=enabled;const saved=persist===false?true:save("large",enabled);announce("Larger text "+(enabled?"is on.":"is off.")+(saved?" Preference saved.":" Preference applies for this visit; browser storage is unavailable."))}
+function applyMotion(value,persist){const enabled=Boolean(value);root.setAttribute("data-motion",enabled?"reduce":"full");if(motion)motion.checked=enabled;const saved=persist===false?true:save("motion",enabled);announce("Reduced motion "+(enabled?"is on.":"is off.")+(saved?" Preference saved.":" Preference applies for this visit; browser storage is unavailable."))}
+const storedTheme=read("theme","default");applyTheme(normalizeTheme(storedTheme),false);applyLarge(read("large","false")==="true",false);applyMotion(read("motion","false")==="true",false);if(storedTheme!==normalizeTheme(storedTheme))save("theme",normalizeTheme(storedTheme));
+if(theme){theme.addEventListener("change",()=>applyTheme(theme.value,true));theme.addEventListener("input",()=>applyTheme(theme.value,true))}
+if(large){large.addEventListener("change",()=>applyLarge(large.checked,true));large.addEventListener("input",()=>applyLarge(large.checked,true))}
+if(motion){motion.addEventListener("change",()=>applyMotion(motion.checked,true));motion.addEventListener("input",()=>applyMotion(motion.checked,true))}
 menuButton.addEventListener("click",()=>{const open=menuButton.getAttribute("aria-expanded")==="true";menuButton.setAttribute("aria-expanded",String(!open));nav.classList.toggle("open",!open)});
 nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");menuButton.setAttribute("aria-expanded","false")}));
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&nav.classList.contains("open")){nav.classList.remove("open");menuButton.setAttribute("aria-expanded","false");menuButton.focus()}if(e.key==="Escape"&&settings.open){settings.open=false;settings.querySelector("summary").focus()}});

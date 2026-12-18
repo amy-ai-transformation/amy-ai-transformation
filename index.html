@@ -489,6 +489,110 @@ html[data-motion="reduce"] *,html[data-motion="reduce"] *::before,html[data-moti
  .gateway-grid{grid-template-columns:1fr!important}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+/* Functional accessibility controls: explicit, full-page states */
+:root[data-theme="light"] body{background:#ffffff!important;color:#111827!important}
+:root[data-theme="light"] main section:not(.hero):not(.lab):not(.cta){background:#f4f7fa!important;color:#111827!important}
+:root[data-theme="light"] main section:not(.hero):not(.lab):not(.cta) h2,
+:root[data-theme="light"] main section:not(.hero):not(.lab):not(.cta) h3,
+:root[data-theme="light"] main section:not(.hero):not(.lab):not(.cta) h4,
+:root[data-theme="light"] main section:not(.hero):not(.lab):not(.cta) p,
+:root[data-theme="light"] main section:not(.hero):not(.lab):not(.cta) li,
+:root[data-theme="light"] main section:not(.hero):not(.lab):not(.cta) label,
+:root[data-theme="light"] main section:not(.hero):not(.lab):not(.cta) small{color:#111827!important}
+:root[data-theme="light"] main .project,
+:root[data-theme="light"] main .note-panel,
+:root[data-theme="light"] main .workflow-card,
+:root[data-theme="light"] main .future-pathway,
+:root[data-theme="light"] main .community-dimension,
+:root[data-theme="light"] main .map-board,
+:root[data-theme="light"] main .viz,
+:root[data-theme="light"] main .customizer-controls,
+:root[data-theme="light"] main .customizer-preview,
+:root[data-theme="light"] main .org-grid article,
+:root[data-theme="light"] main .org-fit>div{background:#ffffff!important;color:#111827!important;border-color:#8494a3!important}
+:root[data-theme="dark"] body{background:#071725!important;color:#f4f7fb!important}
+:root[data-theme="dark"] main section:not(.hero):not(.lab):not(.cta){background:#0c2031!important;color:#f4f7fb!important;border-color:#536a7c!important}
+:root[data-theme="dark"] main section:not(.hero):not(.lab):not(.cta) h2,
+:root[data-theme="dark"] main section:not(.hero):not(.lab):not(.cta) h3,
+:root[data-theme="dark"] main section:not(.hero):not(.lab):not(.cta) h4,
+:root[data-theme="dark"] main section:not(.hero):not(.lab):not(.cta) p,
+:root[data-theme="dark"] main section:not(.hero):not(.lab):not(.cta) li,
+:root[data-theme="dark"] main section:not(.hero):not(.lab):not(.cta) label,
+:root[data-theme="dark"] main section:not(.hero):not(.lab):not(.cta) small,
+:root[data-theme="dark"] main section:not(.hero):not(.lab):not(.cta) span{color:#f4f7fb!important}
+:root[data-theme="dark"] main .project,
+:root[data-theme="dark"] main .note-panel,
+:root[data-theme="dark"] main .workflow-card,
+:root[data-theme="dark"] main .future-pathway,
+:root[data-theme="dark"] main .community-dimension,
+:root[data-theme="dark"] main .map-board,
+:root[data-theme="dark"] main .viz,
+:root[data-theme="dark"] main .customizer-controls,
+:root[data-theme="dark"] main .customizer-preview,
+:root[data-theme="dark"] main .org-grid article,
+:root[data-theme="dark"] main .org-fit>div{background:#142d42!important;color:#f4f7fb!important;border-color:#71879a!important}
+:root[data-theme="dark"] main input,
+:root[data-theme="dark"] main select,
+:root[data-theme="dark"] main textarea{background:#071725!important;color:#ffffff!important;border-color:#a9bac8!important}
+:root[data-theme="contrast"] body,
+:root[data-theme="contrast"] main,
+:root[data-theme="contrast"] main section,
+:root[data-theme="contrast"] main .project,
+:root[data-theme="contrast"] main .note-panel,
+:root[data-theme="contrast"] main .workflow-card,
+:root[data-theme="contrast"] main .future-pathway,
+:root[data-theme="contrast"] main .community-dimension,
+:root[data-theme="contrast"] main .map-board,
+:root[data-theme="contrast"] main .viz,
+:root[data-theme="contrast"] main .customizer-controls,
+:root[data-theme="contrast"] main .customizer-preview,
+:root[data-theme="contrast"] main .org-grid article,
+:root[data-theme="contrast"] main .org-fit>div{background:#000000!important;color:#ffffff!important;border-color:#ffffff!important}
+:root[data-theme="contrast"] main h1,
+:root[data-theme="contrast"] main h2,
+:root[data-theme="contrast"] main h3,
+:root[data-theme="contrast"] main h4,
+:root[data-theme="contrast"] main p,
+:root[data-theme="contrast"] main li,
+:root[data-theme="contrast"] main label,
+:root[data-theme="contrast"] main span,
+:root[data-theme="contrast"] main small{color:#ffffff!important}
+:root[data-theme="contrast"] main a,
+:root[data-theme="contrast"] main .kicker,
+:root[data-theme="contrast"] main .eyebrow{color:#ffff00!important}
+:root[data-theme="contrast"] main button,
+:root[data-theme="contrast"] main input,
+:root[data-theme="contrast"] main select,
+:root[data-theme="contrast"] main textarea{background:#000000!important;color:#ffff00!important;border:2px solid #ffff00!important}
+:root[data-theme="contrast"] main .button.primary{background:#ffff00!important;color:#000000!important;border-color:#ffff00!important}
+:root[data-theme="contrast"] .display-panel{background:#000000!important;color:#ffffff!important;border-color:#ffff00!important}
+:root[data-theme="contrast"] .display-panel label,
+:root[data-theme="contrast"] .display-panel legend,
+:root[data-theme="contrast"] .display-panel .display-note{color:#ffffff!important}
+:root[data-large-text="true"] body{font-size:20px!important}
+:root[data-large-text="true"] body p,
+:root[data-large-text="true"] body li,
+:root[data-large-text="true"] body label,
+:root[data-large-text="true"] body button,
+:root[data-large-text="true"] body input,
+:root[data-large-text="true"] body select,
+:root[data-large-text="true"] body textarea,
+:root[data-large-text="true"] body summary,
+:root[data-large-text="true"] body small,
+:root[data-large-text="true"] body .intro,
+:root[data-large-text="true"] body .tag,
+:root[data-large-text="true"] body .project-meta,
+:root[data-large-text="true"] body .map-status,
+:root[data-large-text="true"] body .map-disclaimer,
+:root[data-large-text="true"] body .viz-caption,
+:root[data-large-text="true"] body .project-links a{font-size:19px!important;line-height:1.6!important}
+:root[data-large-text="true"] body h1{font-size:clamp(46px,6vw,76px)!important}
+:root[data-large-text="true"] body h2{font-size:clamp(36px,4.6vw,54px)!important}
+:root[data-large-text="true"] body h3{font-size:clamp(26px,2.8vw,34px)!important}
+:root[data-motion="reduce"] *,
+:root[data-motion="reduce"] *::before,
+:root[data-motion="reduce"] *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+
 </style>
 </head>
 <body>
@@ -682,32 +786,62 @@ html[data-motion="reduce"] *,html[data-motion="reduce"] *::before,html[data-moti
   const motion=document.getElementById("motionToggle");
   const displayStatus=document.getElementById("displayStatus");
   const storagePrefix="amy-accessibility-";
-  function read(key,fallback){try{return localStorage.getItem(storagePrefix+key)||fallback}catch(e){return fallback}}
-  function save(key,value){try{localStorage.setItem(storagePrefix+key,String(value))}catch(e){}}
+  const validThemes=["default","light","dark","contrast"];
+  function read(key,fallback){
+    try { return localStorage.getItem(storagePrefix+key) ?? fallback; }
+    catch(error) { return fallback; }
+  }
+  function save(key,value){
+    try { localStorage.setItem(storagePrefix+key,String(value)); return true; }
+    catch(error) { return false; }
+  }
+  function normalizeTheme(value){
+    const normalized=String(value || "default").trim().toLowerCase();
+    if(["original","original design","standard","standard design","cream"].includes(normalized)) return "default";
+    return validThemes.includes(normalized) ? normalized : "default";
+  }
+  function announce(message){
+    if(displayStatus) displayStatus.textContent=message;
+  }
   function applyTheme(value,persist){
-    if(value==="default")root.removeAttribute("data-theme");else root.setAttribute("data-theme",value);
-    if(themeSelect)themeSelect.value=value;
-    if(persist!==false)save("theme",value);
-    if(displayStatus)displayStatus.textContent="Color display updated.";
+    const theme=normalizeTheme(value);
+    if(theme==="default") root.removeAttribute("data-theme");
+    else root.setAttribute("data-theme",theme);
+    if(themeSelect) themeSelect.value=theme;
+    const saved=persist===false ? true : save("theme",theme);
+    announce(theme==="default" ? "Original design is active." : theme.charAt(0).toUpperCase()+theme.slice(1)+" display is active."+(saved ? " Preference saved." : " Preference applies for this visit; browser storage is unavailable."));
   }
   function applyLarge(value,persist){
-    root.setAttribute("data-large-text",String(Boolean(value)));
-    if(largeText)largeText.checked=Boolean(value);
-    if(persist!==false)save("large",Boolean(value));
-    if(displayStatus)displayStatus.textContent="Text size updated.";
+    const enabled=Boolean(value);
+    root.setAttribute("data-large-text",String(enabled));
+    if(largeText) largeText.checked=enabled;
+    const saved=persist===false ? true : save("large",enabled);
+    announce("Larger text "+(enabled ? "is on." : "is off.")+(saved ? " Preference saved." : " Preference applies for this visit; browser storage is unavailable."));
   }
   function applyMotion(value,persist){
-    root.setAttribute("data-motion",value?"reduce":"full");
-    if(motion)motion.checked=Boolean(value);
-    if(persist!==false)save("motion",Boolean(value));
-    if(displayStatus)displayStatus.textContent="Motion preference updated.";
+    const enabled=Boolean(value);
+    root.setAttribute("data-motion",enabled ? "reduce" : "full");
+    if(motion) motion.checked=enabled;
+    const saved=persist===false ? true : save("motion",enabled);
+    announce("Reduced motion "+(enabled ? "is on." : "is off.")+(saved ? " Preference saved." : " Preference applies for this visit; browser storage is unavailable."));
   }
-  applyTheme(read("theme","default"),false);
+  const storedTheme=read("theme","default");
+  applyTheme(normalizeTheme(storedTheme),false);
   applyLarge(read("large","false")==="true",false);
   applyMotion(read("motion","false")==="true",false);
-  if(themeSelect)themeSelect.addEventListener("change",()=>applyTheme(themeSelect.value,true));
-  if(largeText)largeText.addEventListener("change",()=>applyLarge(largeText.checked,true));
-  if(motion)motion.addEventListener("change",()=>applyMotion(motion.checked,true));
+  if(storedTheme!==normalizeTheme(storedTheme)) save("theme",normalizeTheme(storedTheme));
+  if(themeSelect){
+    themeSelect.addEventListener("change",()=>applyTheme(themeSelect.value,true));
+    themeSelect.addEventListener("input",()=>applyTheme(themeSelect.value,true));
+  }
+  if(largeText){
+    largeText.addEventListener("change",()=>applyLarge(largeText.checked,true));
+    largeText.addEventListener("input",()=>applyLarge(largeText.checked,true));
+  }
+  if(motion){
+    motion.addEventListener("change",()=>applyMotion(motion.checked,true));
+    motion.addEventListener("input",()=>applyMotion(motion.checked,true));
+  }
   if(navToggle&&navLinks){
     navToggle.addEventListener("click",()=>{
       const open=navToggle.getAttribute("aria-expanded")==="true";
