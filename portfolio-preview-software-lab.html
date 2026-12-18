@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#172d40">
 <meta name="description" content="Two guided interactive prototypes from Amy AI Transformation: research organization and workflow adoption planning.">
-<title>Applied AI &amp; Software Development | Amy Smith</title>
+<title>Applied AI Practice &amp; Guided Demonstrations | Amy Smith</title>
 <style>
 :root{color-scheme:light;--navy:#172d40;--deep:#102536;--ink:#172d40;--paper:#f3f5f7;--white:#fff;--green:#245d55;--amber:#d59a48;--line:#c6d0d9;--muted:#34495b;--serif:Georgia,"Times New Roman",serif;--sans:Arial,"Segoe UI",system-ui,sans-serif;font-family:var(--sans)}
 :root[data-theme="light"]{color-scheme:light;--paper:#fff;--ink:#111827;--muted:#283b4b;--line:#9aa9b7}
@@ -57,7 +57,7 @@ html[data-motion="reduce"] *,html[data-motion="reduce"] *::before,html[data-moti
 <header class="top" id="top"><div class="container nav">
 <a class="brand" href="portfolio-preview.html" aria-label="Amy AI Transformation portfolio home"><span class="monogram" aria-hidden="true">AI</span><span>Amy AI Transformation<small>Independent AI &amp; Innovation Studio</small></span></a>
 <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks">Menu</button>
-<nav class="navlinks" id="navLinks" aria-label="Applied AI &amp; Software Development navigation">
+<nav class="navlinks" id="navLinks" aria-label="Applied AI Practice &amp; Guided Demonstrations navigation">
 <a href="portfolio-preview.html">Portfolio home</a><a href="portfolio-preview.html#projects">Projects</a><a href="portfolio-preview.html#connect">Connect</a>
 </nav>
 <details class="display-settings" id="displaySettings"><summary>◐ Accessibility</summary><div class="display-panel">
@@ -68,36 +68,36 @@ html[data-motion="reduce"] *,html[data-motion="reduce"] *::before,html[data-moti
 </div></header>
 <main id="main-content">
 <section class="hero"><div class="container">
-<div class="eyebrow">Guided prototypes / Applied AI &amp; Software Development</div>
-<h1>Applied AI &amp; Software Development</h1>
-<p>Two small browser-based prototypes for organizing research and exploring responsible workflow adoption. Each tool is designed to turn an open-ended question into a structured starting point.</p>
-<div class="hero-actions"><a class="button primary" href="#research-assistant">Research Assistant</a><a class="button" href="#ai-adoption-planner">Workflow &amp; AI Adoption Planner</a></div>
-<p class="privacy-note">Both are local, rule-based prototypes (not AI agents): your entries stay in this browser and are not sent to an external service.</p>
+<div class="eyebrow">Guided prototypes / Applied AI Practice &amp; Guided Demonstrations</div>
+<h1>Applied AI Practice &amp; Guided Demonstrations</h1>
+<p>Two interactive, browser-based demonstrations of how I approach research organization and responsible workflow adoption. They show structured thinking and practical guidance; they are not standalone software products or AI agents.</p>
+<div class="hero-actions"><a class="button primary" href="#research-assistant">Research Organization Demonstration</a><a class="button" href="#ai-adoption-planner">Workflow &amp; AI Adoption Planning Demonstration</a></div>
+<p class="privacy-note">These are guided demonstrations using fixed, rule-based logic—not AI agents or production software. Your entries stay in this browser and are not sent to an external service.</p>
 </div></section>
 
 <section class="section tool-section" id="research-assistant"><div class="container">
-<div class="section-head"><div class="eyebrow">Prototype 01 / Research organization</div><h2>Research Assistant</h2><p>Organize a research question, audience and source material into a brief that is easier to review and verify.</p></div>
+<div class="section-head"><div class="eyebrow">Demonstration 01 / Research organization</div><h2>Research Organization Demonstration</h2><p>Organize a research question, audience and source material into a brief that is easier to review and verify.</p></div>
 <div class="tool-grid">
 <form class="tool-panel" id="raForm">
 <div class="field"><label for="raQuestion">Research question</label><textarea id="raQuestion" maxlength="600" required placeholder="What do you want to understand?"></textarea></div>
 <div class="field"><label for="raScope">Audience or scope</label><input id="raScope" maxlength="240" placeholder="For example: a plain-language briefing for program staff"></div>
 <div class="field"><label for="raMaterial">Notes or source excerpts</label><textarea id="raMaterial" maxlength="8000" placeholder="Paste non-confidential material you are permitted to use."></textarea></div>
-<button class="action-button" id="raBuild" type="submit">Organize research brief</button>
-<p class="tool-status" id="raStatus" role="status" aria-live="polite">Add a question and choose Organize research brief.</p>
+<button class="action-button" id="raBuild" type="submit">Build a research outline</button>
+<p class="tool-status" id="raStatus" role="status" aria-live="polite">Add a question and choose Build a research outline.</p>
 </form>
-<div class="tool-output" id="raOutput" aria-live="polite"><div class="eyebrow">Human review draft</div><h3 id="raTitle">Your research brief will appear here.</h3><div id="raBody"><p>Add your question and optional notes to begin.</p></div></div>
+<div class="tool-output" id="raOutput" aria-live="polite"><div class="eyebrow">Human review draft</div><h3 id="raTitle">Your research outline will appear here.</h3><div id="raBody"><p>Add your question and optional notes to begin.</p></div></div>
 </div>
 </div></section>
 
 <section class="section tool-section" id="ai-adoption-planner"><div class="container">
-<div class="section-head"><div class="eyebrow">Prototype 02 / Workflow and adoption</div><h2>Workflow &amp; AI Adoption Planner</h2><p>Describe a recurring process, identify where work gets stuck and prepare a discussion guide with clear human checkpoints.</p></div>
+<div class="section-head"><div class="eyebrow">Demonstration 02 / Workflow and adoption</div><h2>Workflow &amp; AI Adoption Planning Demonstration</h2><p>Describe a recurring process, identify where work gets stuck and prepare a discussion guide with clear human checkpoints.</p></div>
 <div class="tool-grid">
 <form class="tool-panel" id="waForm">
 <div class="field"><label for="waWorkflow">What process are you exploring?</label><textarea id="waWorkflow" maxlength="700" required placeholder="Describe the steps, people involved and desired outcome."></textarea></div>
 <div class="field"><label for="waPain">Main friction point</label><select id="waPain"><option value="rework">Repeated data entry or rework</option><option value="handoff">Slow or unclear handoffs</option><option value="search">Finding and organizing information</option><option value="volume">High volume of routine requests</option><option value="judgment">Decisions requiring context or judgment</option></select></div>
 <div class="field"><label for="waRisk">Risk sensitivity</label><select id="waRisk"><option value="low">Low-stakes internal support</option><option value="medium">Operational or customer-facing impact</option><option value="high">High-stakes, regulated or eligibility decisions</option></select></div>
-<button class="action-button" id="waBuild" type="submit">Create adoption discussion guide</button>
-<p class="tool-status" id="waStatus" role="status" aria-live="polite">Describe a workflow and choose Create adoption discussion guide.</p>
+<button class="action-button" id="waBuild" type="submit">Prepare an adoption discussion guide</button>
+<p class="tool-status" id="waStatus" role="status" aria-live="polite">Describe a workflow and choose Prepare an adoption discussion guide.</p>
 </form>
 <div class="tool-output" id="waOutput" aria-live="polite"><div class="eyebrow">Starting-point discussion guide</div><h3 id="waTitle">Your discussion guide will appear here.</h3><div id="waBody"><p>Describe a workflow, select the context and create the guide.</p></div></div>
 </div>
@@ -143,7 +143,7 @@ researchForm.addEventListener("submit",event=>{
  const list=document.createElement("ul");
  ["Check the author, publication date and original source for each claim.","Separate supported facts from interpretation and unanswered questions.","Look for missing context, limitations and conflicting evidence.","Verify figures and quotations against the original material.","Record source links so another reviewer can reproduce the check."].forEach(item=>add(list,"li",item));
  output.appendChild(list);
- document.getElementById("raTitle").textContent="Research brief";
+ document.getElementById("raTitle").textContent="Research outline";
  document.getElementById("raStatus").textContent="Your notes have been organized in this page. No external research or source verification was performed.";
 });
 const adoptionForm=document.getElementById("waForm");
