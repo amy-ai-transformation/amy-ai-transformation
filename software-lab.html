@@ -1,346 +1,146 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#172d40">
-<meta name="description" content="Interactive software concept lab by Amy AI Transformation. Explore AI workflows, implementation, grants, business intelligence, healthcare, education and organizational change.">
-<title>The Software Lab | Amy AI Transformation</title>
+<meta name="description" content="Two guided interactive prototypes from Amy AI Transformation: research organization and workflow adoption planning.">
+<title>Software Lab | Amy AI Transformation</title>
 <style>
-:root{--navy:#172d40;--deep:#102536;--paper:#f3efe5;--white:#fffefa;--green:#47766f;--amber:#d59a48;--clay:#b95f50;--ink:#203747;--muted:#63716f;--line:#d9d2c5;--serif:Georgia,'Times New Roman',serif;--sans:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 var(--sans)}a{color:inherit}button,input,select{font:inherit}button{cursor:pointer}.wrap{width:min(1180px,calc(100% - 40px));margin:auto}
-header{position:sticky;top:0;z-index:10;background:var(--deep);color:white;border-bottom:1px solid #ffffff28}.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{text-decoration:none;font:24px var(--serif)}.brand small{display:block;color:#d9b77f;font:10px var(--sans);letter-spacing:.12em;text-transform:uppercase}.navlinks{display:flex;gap:20px;flex-wrap:wrap}.navlinks a{font-size:12px;text-decoration:none;color:#e5e2d9}.navlinks a:hover{color:var(--amber)}.hero{background:radial-gradient(circle at 78% 10%,#22546b 0,transparent 34%),linear-gradient(120deg,var(--deep),var(--navy));color:white;padding:72px 0 64px}.eyebrow,.kicker{font-size:10px;letter-spacing:.18em;text-transform:uppercase;font-weight:800;color:var(--amber)}h1{font:clamp(44px,6vw,76px)/1.02 var(--serif);font-weight:400;letter-spacing:-.04em;margin:16px 0;max-width:900px}h1 em{color:#e2bc7a}.hero p{max-width:760px;color:#d7dfdb;font-size:16px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 16px;border:1px solid #aab9b9;color:white;text-decoration:none;background:transparent;font-size:12px}.btn.primary{background:var(--amber);border-color:var(--amber);color:var(--deep);font-weight:800}.btn:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
-.section{padding:64px 0}.section h2{font:clamp(32px,4vw,48px)/1.1 var(--serif);font-weight:400;color:var(--navy);margin:8px 0 12px}.intro{max-width:760px;color:var(--muted);font-size:13px}.layout{display:grid;grid-template-columns:300px 1fr;gap:22px;align-items:start}.catalog{background:var(--navy);padding:14px;color:white;position:sticky;top:90px}.catalog label{display:block;font-size:10px;color:#d8e0db;margin:0 0 6px}.catalog input{width:100%;padding:10px;border:1px solid #80949a;background:#fffefa;color:var(--navy);margin-bottom:12px}.catalog button{display:block;width:100%;text-align:left;padding:11px;border:1px solid transparent;background:transparent;color:#e6e9e1;font-size:12px}.catalog button[aria-pressed=true]{background:#29485b;border-color:var(--amber);color:white}.catalog button span{display:block;color:#d9b77f;font-size:9px;text-transform:uppercase;letter-spacing:.1em}.catalog-status{font-size:10px;color:#c8d2cd;margin:10px 0 0}
-.app{background:#fffefa;border:1px solid var(--line);box-shadow:0 12px 36px #172d4010;min-width:0}.app-head{padding:20px 23px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:start;gap:15px}.app-head h3{font:28px var(--serif);font-weight:400;color:var(--navy);margin:2px 0}.app-head p{font-size:11px;color:var(--muted);margin:0}.demo-label{background:#f4e8d2;color:#77531d;border:1px solid #e6d0a6;padding:6px 8px;font-size:9px;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
-.app-body{padding:20px 23px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:16px}.stat{background:#f2f0e9;border:1px solid var(--line);padding:12px}.stat small{display:block;color:#6b7772;font-size:9px;text-transform:uppercase;letter-spacing:.1em}.stat b{display:block;color:var(--navy);font:25px var(--serif);margin-top:5px}.toolbar{display:flex;gap:9px;align-items:center;flex-wrap:wrap;margin:12px 0}.toolbar input,.toolbar select,.field input,.field select,.field textarea{padding:9px 10px;border:1px solid #c9c3b8;background:white;color:var(--navy);font-size:11px;max-width:100%}.toolbar button,.action-button{padding:9px 12px;border:1px solid var(--navy);background:var(--navy);color:white;font-size:11px}.toolbar button.secondary,.action-button.secondary{background:white;color:var(--navy)}.data-table{width:100%;border-collapse:collapse;font-size:11px}.data-table th{text-align:left;background:#edf0e9;color:var(--navy);font-weight:800}.data-table th,.data-table td{padding:10px;border-bottom:1px solid #e4dfd5}.status{display:inline-block;padding:4px 7px;font-size:9px;border-radius:20px;background:#e6eee8;color:#37634f}.status.warn{background:#f7ead7;color:#855c21}.status.risk{background:#f4e1dd;color:#934d43}.app-note{border-left:3px solid var(--amber);background:#f4f0e6;padding:11px 13px;font-size:10px;color:#5d6967;margin-top:15px}.field-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.field label{display:block;font-size:10px;font-weight:800;color:#52625f;margin-bottom:5px}.field input,.field select,.field textarea{width:100%}.field textarea{min-height:75px}.result{background:var(--navy);color:white;padding:17px;margin-top:14px}.result h4{font:22px var(--serif);font-weight:400;margin:0 0 6px}.result p{font-size:11px;color:#d3ddd7;margin:0}.task-list{display:grid;gap:8px}.task{display:flex;justify-content:space-between;gap:12px;align-items:center;border:1px solid var(--line);padding:11px}.task strong{font-size:11px}.task small{display:block;color:var(--muted);font-size:9px}.task button{border:1px solid var(--green);background:#edf2ed;color:#31594e;padding:7px 9px;font-size:10px}
-.transformation{background:#e9e5da;border-block:1px solid var(--line)}.transform-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.transform-panel{background:#fffefa;border:1px solid var(--line);padding:20px}.transform-panel h3{font:25px var(--serif);font-weight:400;color:var(--navy);margin:0 0 12px}.field{margin-bottom:12px}.transform-output{background:var(--navy);color:white;padding:22px}.transform-output h3{color:white;font:26px var(--serif);font-weight:400;margin:0 0 10px}.transform-output li{font-size:11px;color:#dce4de;margin:8px 0}.pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.pillar{padding:20px;background:#fffefa;border:1px solid var(--line);border-top:3px solid var(--green)}.pillar b{font:23px var(--serif);color:var(--navy);font-weight:400}.pillar p{font-size:11px;color:var(--muted)}
-footer{background:var(--deep);color:#e6e4dc;padding:30px 0;font-size:11px}footer a{color:#e6c386}
-@media(max-width:850px){.layout{grid-template-columns:1fr}.catalog{position:static;display:grid;grid-template-columns:repeat(2,1fr);gap:4px}.catalog .catalog-label{grid-column:1/-1}.catalog label{grid-column:1/-1}.catalog input{grid-column:1/-1}.transform-grid{grid-template-columns:1fr}.pillars{grid-template-columns:1fr 1fr}}
-@media(max-width:560px){.wrap{width:calc(100% - 28px)}.hero{padding:50px 0}.section{padding:48px 0}.app-head{padding:15px}.app-body{padding:14px}.stats{grid-template-columns:1fr 1fr}.data-table{font-size:9px}.data-table th,.data-table td{padding:7px 5px}.catalog{grid-template-columns:1fr 1fr}.pillars,.field-grid{grid-template-columns:1fr}.demo-label{white-space:normal}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-
-/* Beauty & lifestyle brand console: a more editorial, launch-oriented workspace. */
-.creator-console { background:linear-gradient(180deg,#ebe5d9 0%,#f3efe5 100%); border-block:1px solid var(--line); }
-.creator-console .section-head { align-items:end; }
-.creator-console .section-head h2 { max-width:18ch; }
-.creator-console .creator-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
-.creator-console .creator-panel { min-width:0; padding:22px; background:#fffefa; border:1px solid #d9d2c5; border-top:4px solid var(--green); box-shadow:0 8px 24px #172d400b; }
-.creator-console .creator-panel h3 { margin:0 0 7px; color:var(--navy); font:25px/1.15 var(--serif); }
-.creator-console .creator-panel > p { color:var(--muted); font-size:12px; }
-.creator-console .creator-form { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; margin:16px 0; }
-.creator-console .creator-form > div { min-width:0; }
-.creator-console .creator-form .wide { grid-column:1/-1; }
-.creator-console .creator-form label { display:block; margin-bottom:5px; color:#52625f; font-size:10px; font-weight:800; }
-.creator-console .creator-form input,.creator-console .creator-form select { width:100%; min-height:42px; padding:9px 10px; border:1px solid #c9c3b8; background:#fff; color:var(--navy); }
-.creator-console .creator-form button { min-height:42px; padding:10px 14px; border:1px solid var(--navy); background:var(--navy); color:white; font-size:11px; font-weight:800; }
-.creator-console .creator-table { width:100%; border-collapse:collapse; font-size:11px; }
-.creator-console .creator-table th { padding:9px; background:#e9eee8; color:var(--navy); text-align:left; }
-.creator-console .creator-table td { padding:9px; border-bottom:1px solid #e4dfd5; }
-.creator-console .creator-stat { display:flex; justify-content:space-between; align-items:center; gap:12px; margin:10px 0; padding:12px; background:#f2f0e9; border:1px solid var(--line); }
-.creator-console .creator-stat span { color:#63716f; font-size:10px; }
-.creator-console .creator-stat strong { color:var(--navy); font:23px var(--serif); }
-.creator-console .creator-result { margin-top:12px; padding:12px; background:var(--navy); color:white; }
-.creator-console .creator-result .creator-stat { background:#29485b; border-color:#54717d; }
-.creator-console .creator-result .creator-stat span,.creator-console .creator-result .creator-stat strong { color:white; }
-.creator-console .creator-items { display:grid; gap:8px; padding-left:18px; font-size:12px; }
-.creator-console .creator-disclaimer { margin-top:18px; padding:14px 16px; border-left:4px solid var(--amber); background:#f8f1e5; color:#5d6967; font-size:11px; }
-@media(max-width:700px){.creator-console .creator-grid{grid-template-columns:1fr}.creator-console .creator-panel{padding:16px}}
-
-
-/* Accessibility pass: stronger reading contrast and comfortable control sizing */
-p,li,.intro,.section-note,.fineprint,figcaption{font-size:max(1em, 15px);line-height:1.7}
-small,.tag,.project-meta,.future-pathway span,.future-pathway small,.map-toolbar label{font-size:13px;line-height:1.55}
-button,input,select,textarea{font-size:16px;line-height:1.5}
-button{min-height:42px}
-a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #005fcc!important;outline-offset:3px!important}
-
-/* Software Lab: enforce high-contrast default text on light catalog panels */
-body{background:#ffffff;color:#111827}
-.catalog,.app-panel,.demo-card,.transformation,.section{color:#111827}
-.catalog p,.app-panel p,.demo-card p,.transformation p,.intro{color:#263442}
-label{color:#111827;font-size:16px;line-height:1.6}
-input,select,textarea{background:#ffffff!important;color:#111827!important;border:2px solid #334155!important}
-input::placeholder,textarea::placeholder{color:#526170!important;opacity:1}
-button,.action-button{color:#ffffff}
-button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid #005fcc!important;outline-offset:3px!important}
-.skip-link{position:absolute;left:12px;top:-100px;z-index:1000;background:#ffffff;color:#111827;padding:12px 16px;border:3px solid #005fcc;font-weight:700}
-.skip-link:focus{top:12px}
-.data-table{font-size:14px}
-
-
-/* Software Lab: remove reliance on tiny helper text */
-.catalog-label,.catalog button span,.app-kicker,.stat small,.data-table th,.data-table td,
-.transformation .eyebrow,.step small,.demo-meta,.field small,.app-note,.validation-note{
- font-size:14px!important;line-height:1.55!important
-}
-.intro,p,li,label,.field,.catalog button{font-size:16px;line-height:1.7}
-button{min-height:44px}
-.data-table{font-size:14px!important}
-
-
-/* Site-wide display and accessibility controls */
-:root[data-display="light"]{color-scheme:light}
-:root[data-display="light"] body{background:#f3efe5;color:#172d40}
-:root[data-display="light"] .section{background:#f3efe5}
-:root[data-display="light"] .app,:root[data-display="light"] .project,:root[data-display="light"] .panel{background:#fffefa;color:#172d40}
-:root[data-display="dark"]{color-scheme:dark}
-:root[data-display="dark"] body,:root[data-display="dark"] .section{background:#142330;color:#f3efe5}
-:root[data-display="dark"] .app,:root[data-display="dark"] .project,:root[data-display="dark"] .panel{background:#1b2f3e;color:#f3efe5;border-color:#526675}
-:root[data-display="dark"] h2,:root[data-display="dark"] h3,:root[data-display="dark"] .app-head h3{color:#f3efe5}
-:root[data-display="dark"] p,:root[data-display="dark"] .intro{color:#d1d8d7}
-:root[data-display="contrast"]{color-scheme:dark}
-:root[data-display="contrast"] body,:root[data-display="contrast"] .section,:root[data-display="contrast"] .hero{background:#000!important;color:#fff!important}
-:root[data-display="contrast"] *{border-color:#fff!important;box-shadow:none!important}
-:root[data-display="contrast"] .app,:root[data-display="contrast"] .project,:root[data-display="contrast"] .panel,:root[data-display="contrast"] .stat,:root[data-display="contrast"] .catalog,:root[data-display="contrast"] .creator-panel{background:#000!important;color:#fff!important}
-:root[data-display="contrast"] h1,:root[data-display="contrast"] h2,:root[data-display="contrast"] h3,:root[data-display="contrast"] p,:root[data-display="contrast"] label,:root[data-display="contrast"] a{color:#fff!important}
-:root[data-display="contrast"] button,:root[data-display="contrast"] .btn{background:#000!important;color:#ff0!important;border:2px solid #ff0!important}
-:root[data-large-text="true"]{font-size:120%}
-:root[data-large-text="true"] p,:root[data-large-text="true"] li,:root[data-large-text="true"] label,:root[data-large-text="true"] input,:root[data-large-text="true"] button,:root[data-large-text="true"] .intro,:root[data-large-text="true"] small{font-size:1.12em}
-:root[data-reduce-motion="true"] *, :root[data-reduce-motion="true"] *::before, :root[data-reduce-motion="true"] *::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}
-.display-settings{position:relative}
-.display-settings summary{cursor:pointer;border:1px solid #9eaaab;padding:8px 11px;font-size:11px;color:inherit;list-style:none}
-.display-settings summary::-webkit-details-marker{display:none}
-.display-settings[open] .display-panel{position:absolute;right:0;top:calc(100% + 8px);z-index:30;width:min(300px,85vw);padding:15px;background:#fffefa;color:#172d40;border:1px solid #9eaaab;box-shadow:0 12px 32px #0003}
-.display-panel fieldset{border:0;border-top:1px solid #d9d2c5;padding:10px 0;margin:0}
-.display-panel legend{font-weight:800;font-size:11px;padding-top:8px}
-.display-panel label{display:block;font-size:12px;padding:5px 0}
-.display-panel input{margin-right:7px}
-.display-panel .display-note{font-size:10px;color:#52616b;margin:8px 0 0}
-@media(max-width:760px){.display-settings[open] .display-panel{right:0}}
-
-/* READABILITY-FIRST OVERRIDES — Software Lab */
-:root{color-scheme:light}
-html{scroll-padding-top:100px}
-body{background:#fff!important;color:#111827!important;font-family:Arial,"Segoe UI",system-ui,sans-serif!important;font-size:18px!important;line-height:1.65!important}
-h1,h2,h3,h4,h5,h6,.brand,.brand small,.app-head h3,.transform-panel h3,.transform-output h3,.creator-panel h3{font-family:Arial,"Segoe UI",system-ui,sans-serif!important;font-weight:700!important;letter-spacing:normal!important;line-height:1.2!important}
-h1{font-size:clamp(38px,5vw,60px)!important}h2{font-size:clamp(32px,4vw,42px)!important}h3{font-size:clamp(23px,2.5vw,30px)!important}
-p,li,.intro,.app-note,.catalog-status,.result p,.task small,.field label,.display-note,footer{font-size:18px!important;line-height:1.65!important}
-small,.eyebrow,.kicker,.demo-label,.stat small,.data-table th{font-size:14px!important;line-height:1.5!important}
-button,input,select,textarea,summary{font-family:Arial,"Segoe UI",system-ui,sans-serif!important;font-size:16px!important;line-height:1.45!important}
-header{background:#102a43!important;border-bottom:2px solid #52677c!important}
-header .nav{min-height:76px!important;height:auto!important;padding:12px 0!important;gap:18px!important;flex-wrap:wrap!important}
-.brand{color:#fff!important;font-size:22px!important;line-height:1.25!important}.brand small{color:#f6cf7a!important;font-size:14px!important}
-.navlinks{display:flex!important;align-items:center!important;flex-wrap:wrap!important;gap:7px!important}
-.navlinks a{color:#fff!important;font-size:16px!important;font-weight:700!important;text-decoration:none!important;padding:10px 9px!important;min-height:46px!important;border-radius:4px}
-.navlinks a:hover,.navlinks a:focus-visible{background:#29465f!important}
-.navlinks .nav-connect{background:#f6cf7a!important;color:#102a43!important;border:2px solid #f6cf7a!important;border-radius:5px!important;padding:10px 14px!important;font-weight:800!important}
-.nav-toggle{display:none;background:#fff!important;color:#102a43!important;border:2px solid #fff!important;border-radius:5px!important;padding:9px 14px!important;min-height:46px!important;font-weight:800!important}
-.section{background:#fff!important;color:#111827!important}.section.transformation,.transformation{background:#f1f5f9!important}
-.app,.transform-panel,.creator-panel{background:#fff!important;color:#111827!important;border:1px solid #b8c4d1!important}
-.app-head,.app-body{color:#111827!important}.app-head h3,.transform-panel h3,.creator-panel h3{color:#102a43!important}
-.app-head p,.app-note,.field label,.task small,.pillar p,.intro{color:#243447!important}
-.catalog{background:#102a43!important;color:#fff!important}
-.catalog label,.catalog button,.catalog-status,.catalog button span{color:#fff!important;font-size:16px!important}
-.catalog button{min-height:48px!important;line-height:1.4!important}
-.catalog button[aria-pressed="true"]{background:#315574!important;border:2px solid #f6cf7a!important}
-.stat{background:#f1f5f9!important;border:1px solid #b8c4d1!important}.stat small{color:#243447!important}.stat b{color:#102a43!important;font-size:26px!important}
-.data-table{font-size:16px!important}.data-table th,.data-table td{padding:12px!important;color:#17212b!important}
-.app-note{background:#f1f5f9!important;border-left:4px solid #174f86!important;padding:14px 16px!important}
-.result,.transform-output{background:#102a43!important;color:#fff!important}.result h4,.transform-output h3,.result p,.transform-output li{color:#fff!important}
-input,select,textarea{min-height:46px!important;border:2px solid #52677c!important;background:#fff!important;color:#111827!important}
-a{text-underline-offset:3px}
-a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #005fcc!important;outline-offset:3px!important}
-.display-settings{position:relative!important;margin-left:auto!important;flex:none!important}
-.display-settings>summary{background:#fff!important;color:#102a43!important;border:2px solid #fff!important;border-radius:5px!important;min-height:46px!important;padding:10px 14px!important;font-size:15px!important;font-weight:800!important}
-.display-panel{background:#fff!important;color:#111827!important;border:2px solid #334155!important;padding:18px!important}
-.display-panel legend,.display-panel label{color:#111827!important;font-size:16px!important}.display-panel .display-note{color:#243447!important;font-size:14px!important}
-.display-panel input{width:20px!important;height:20px!important}
-@media(max-width:980px){
- header .nav{flex-wrap:wrap!important}.nav-toggle{display:block!important;order:2}
- .display-settings{order:3;margin-left:auto!important}
- .navlinks{display:none!important;order:4;flex-basis:100%;width:100%;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px!important}
- .navlinks.open{display:grid!important}.navlinks a{background:#183b59!important;border:1px solid #71879a!important}
-}
-@media(max-width:520px){body{font-size:17px!important}p,li,.intro,.app-note,.catalog-status{font-size:17px!important}.navlinks.open{grid-template-columns:1fr!important}}
+:root{color-scheme:light;--navy:#172d40;--deep:#102536;--ink:#172d40;--paper:#f3f5f7;--white:#fff;--green:#245d55;--amber:#d59a48;--line:#c6d0d9;--muted:#34495b;--serif:Georgia,"Times New Roman",serif;--sans:Arial,"Segoe UI",system-ui,sans-serif;font-family:var(--sans)}
+:root[data-theme="light"]{color-scheme:light;--paper:#fff;--ink:#111827;--muted:#283b4b;--line:#9aa9b7}
+:root[data-theme="dark"]{color-scheme:dark;--paper:#071725;--white:#12283b;--ink:#f2f6f9;--muted:#d2dce4;--line:#536a7c}
+:root[data-theme="contrast"]{color-scheme:dark;--paper:#000;--white:#000;--ink:#fff;--muted:#fff;--line:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 var(--sans)}
+a{color:#075b71;text-underline-offset:3px}button,input,select,textarea{font:inherit}:focus-visible{outline:3px solid #075b91;outline-offset:3px}
+.container{width:min(1080px,calc(100% - 40px));margin:auto}.skip-link{position:absolute;top:-100px;left:12px;z-index:100;background:#fff;color:#111;padding:12px}.skip-link:focus{top:12px}
+.top{position:sticky;top:0;z-index:30;background:#12283a;color:#fff;border-bottom:1px solid #8da0ae}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;padding:10px 0}.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-size:18px;font-weight:800}.monogram{width:40px;height:40px;border:1px solid #d59a48;color:#d59a48;display:grid;place-items:center;font-weight:800}.brand small{display:block;font-size:12px;color:#dce4ea;font-weight:400}.navlinks{display:flex;gap:16px;align-items:center;flex-wrap:wrap}.navlinks a{color:#fff;text-decoration:none;font-size:15px;font-weight:700;min-height:44px;display:flex;align-items:center}.navlinks a:hover{text-decoration:underline;text-decoration-color:#f2cf86}.nav-toggle{display:none;background:transparent;color:#fff;border:1px solid #c1ced7;padding:9px 13px;border-radius:5px}
+.display-settings{position:relative}.display-settings>summary{list-style:none;cursor:pointer;display:flex;align-items:center;min-height:44px;padding:8px 12px;color:#fff;background:#1b3a52;border:1px solid #c1ced7;border-radius:5px;font-size:14px;font-weight:800}.display-settings>summary::-webkit-details-marker{display:none}.display-panel{position:absolute;right:0;top:calc(100% + 8px);z-index:40;width:min(330px,calc(100vw - 30px));background:#fff;color:#142b3d;padding:17px;border:2px solid #28445b;border-radius:8px;box-shadow:0 12px 36px #0004}.display-panel label{display:flex;align-items:center;gap:9px;margin:8px 0;color:#142b3d;font-size:15px;font-weight:700}.display-panel>label[for="themeSelect"]{display:block}.display-panel select{width:100%;min-height:42px;padding:7px;margin:5px 0 8px}.display-panel input{width:20px;height:20px;accent-color:#075b71}.display-panel fieldset{border:0;border-top:1px solid #ccd5dc;padding:8px 0 0;margin:0}.display-panel legend{font-size:14px;font-weight:800}.display-note{font-size:13px;color:#34495b;margin:8px 0 0}
+.hero{background:#172d40;color:#fff;padding:58px 0}.eyebrow,.kicker{color:#d7aa60;font-size:13px;letter-spacing:.13em;text-transform:uppercase;font-weight:800}.hero h1{font:clamp(38px,5vw,58px)/1.1 var(--serif);margin:12px 0}.hero p{max-width:820px;color:#e2e9ee;font-size:18px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}.button{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 16px;border:1px solid #ced8df;border-radius:5px;color:#fff;text-decoration:none;font-size:15px;font-weight:800}.button.primary{background:#d59a48;color:#172d40;border-color:#d59a48}
+.privacy-note{margin-top:24px;padding:12px 16px;border-left:4px solid #d59a48;background:#263f54;color:#fff;font-size:15px}
+.section{padding:56px 0}.section-head{margin-bottom:24px}.section-head h2{font:clamp(30px,4vw,42px)/1.15 var(--serif);margin:5px 0 10px;color:var(--ink)}.section-head p{color:var(--muted);max-width:800px;margin-bottom:0}
+.tool-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}.tool-panel,.tool-output{background:var(--white);border:1px solid var(--line);border-radius:9px;padding:23px;box-shadow:0 8px 22px #172d4010;min-width:0}.tool-panel h3{font-size:22px;margin:0 0 10px}.field{margin-bottom:15px}.field label{display:block;font-size:15px;font-weight:800;margin:0 0 6px}.field textarea,.field input,.field select{display:block;width:100%;min-height:46px;padding:10px 12px;border:1px solid #657a8b;border-radius:4px;background:#fff;color:#132c3f;font:16px/1.5 var(--sans)}.field textarea{min-height:110px;resize:vertical}.field textarea::placeholder,.field input::placeholder{color:#536b7b;opacity:1}.action-button{min-height:46px;padding:10px 15px;background:#172d40;color:#fff;border:2px solid #172d40;border-radius:4px;font-size:15px;font-weight:800;cursor:pointer}.tool-status{margin:12px 0 0;font-size:14px;color:var(--muted)}.tool-output{min-height:250px}.tool-output h3{font-size:22px}.tool-output h4{font-size:16px;margin:16px 0 5px}.tool-output p,.tool-output li{font-size:15px;color:var(--muted)}.tool-output ul,.tool-output ol{padding-left:21px}.footer{background:#102536;color:#e2e9ee;padding:24px 0}.footer-inner{display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap}.footer a{color:#f0c777;font-weight:700}
+html[data-large-text="true"]{font-size:20px}html[data-large-text="true"] body{font-size:20px}html[data-large-text="true"] p,html[data-large-text="true"] label,html[data-large-text="true"] button{font-size:1.12em!important}
+html[data-motion="reduce"] *,html[data-motion="reduce"] *::before,html[data-motion="reduce"] *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+:root[data-theme="dark"] body{background:#071725;color:#f2f6f9}:root[data-theme="dark"] .section-head h2{color:#fff}:root[data-theme="dark"] .tool-panel,:root[data-theme="dark"] .tool-output{background:#132a3e;color:#fff;border-color:#647a8b}:root[data-theme="dark"] .tool-output p,:root[data-theme="dark"] .tool-output li,:root[data-theme="dark"] .section-head p{color:#e1e9ef}:root[data-theme="dark"] .field textarea,:root[data-theme="dark"] .field input,:root[data-theme="dark"] .field select{background:#071725;color:#fff;border-color:#90a3b2}
+:root[data-theme="contrast"] body,:root[data-theme="contrast"] .section,:root[data-theme="contrast"] .tool-panel,:root[data-theme="contrast"] .tool-output{background:#000!important;color:#fff!important;border-color:#fff!important}:root[data-theme="contrast"] h1,:root[data-theme="contrast"] h2,:root[data-theme="contrast"] h3,:root[data-theme="contrast"] h4,:root[data-theme="contrast"] p,:root[data-theme="contrast"] li{color:#fff!important}:root[data-theme="contrast"] a{color:#ff0}:root[data-theme="contrast"] button,:root[data-theme="contrast"] input,:root[data-theme="contrast"] textarea,:root[data-theme="contrast"] select{background:#000!important;color:#ff0!important;border:2px solid #ff0!important}:root[data-theme="contrast"] .privacy-note{background:#000;color:#fff;border-color:#ff0}
+@media(max-width:980px){.nav-toggle{display:block;order:2}.navlinks{display:none;order:4;flex:1 0 100%;gap:8px 15px}.navlinks.open{display:flex}.display-settings{order:3;margin-left:auto}.brand{margin-right:auto}}
+@media(max-width:700px){.container{width:calc(100% - 30px)}.tool-grid{grid-template-columns:1fr}.section{padding:42px 0}.navlinks.open{display:grid;grid-template-columns:1fr 1fr}.footer-inner{align-items:flex-start;flex-direction:column}}
+@media(max-width:460px){.navlinks.open{grid-template-columns:1fr}.display-settings{width:100%}.display-settings>summary{justify-content:center}.display-panel{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
 </style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
-<header><div class="wrap nav">
-<a class="brand" href="index.html">Amy AI Transformation<small>Independent AI &amp; Innovation Studio</small></a>
-<button class="nav-toggle" id="labNavToggle" type="button" aria-expanded="false" aria-controls="labNavLinks">Menu</button>
-<nav class="navlinks" id="labNavLinks" aria-label="Software Lab navigation">
-<a href="index.html">Portfolio Home</a>
-<a href="#demonstrations">Demonstrations</a>
-<a href="#research-assistant">Research Assistant</a>
-<a href="#ai-adoption-planner">AI Adoption Planner</a>
-<a href="#transformation">Transformation Explorer</a>
-<a class="nav-connect" href="index.html#opportunities">Open to Work</a>
+<header class="top" id="top"><div class="container nav">
+<a class="brand" href="index.html" aria-label="Amy AI Transformation portfolio home"><span class="monogram" aria-hidden="true">AI</span><span>Amy AI Transformation<small>Independent AI &amp; Innovation Studio</small></span></a>
+<button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks">Menu</button>
+<nav class="navlinks" id="navLinks" aria-label="Software Lab navigation">
+<a href="index.html">Portfolio home</a><a href="index.html#projects">Projects</a><a href="index.html#connect">Connect</a>
 </nav>
-<details class="display-settings" id="displaySettings"><summary aria-label="Accessibility and display settings">Accessibility ▾</summary><div class="display-panel"><fieldset><legend>Color display</legend><label><input type="radio" name="displayTheme" value="default" checked> Original design</label><label><input type="radio" name="displayTheme" value="light"> Light</label><label><input type="radio" name="displayTheme" value="dark"> Dark</label><label><input type="radio" name="displayTheme" value="contrast"> High contrast</label></fieldset><fieldset><legend>Text and motion</legend><label><input type="checkbox" id="displayLargeText"> Larger text</label><label><input type="checkbox" id="displayReduceMotion"> Reduce motion</label></fieldset><p class="display-note">Your display preferences are saved on this device and also apply to the main portfolio.</p></div></details>
+<details class="display-settings" id="displaySettings"><summary>◐ Accessibility</summary><div class="display-panel">
+<label for="themeSelect">Color display</label><select id="themeSelect"><option value="default">Original design</option><option value="light">Light</option><option value="dark">Dark</option><option value="contrast">High contrast</option></select>
+<fieldset><legend>Text and motion</legend><label><input type="checkbox" id="largeTextToggle"> Larger text</label><label><input type="checkbox" id="motionToggle"> Reduce motion</label></fieldset>
+<p id="displayStatus" class="display-note" role="status" aria-live="polite">Changes apply immediately and are saved on this device.</p>
+</div></details>
 </div></header>
 <main id="main-content">
-<section class="hero"><div class="wrap"><div class="eyebrow">Ideas into interactive products / Software Lab</div><h1>The Software Lab.<br><em>Explore what technology could make possible.</em></h1><p>Choose a front-end prototype. The two guided planners use local, rule-based guidance with fictional examples or text you enter. They are not connected to live company systems or an AI model; do not enter confidential information.</p><div class="actions"><a class="btn primary" href="#demonstrations">Explore the demonstrations ↓</a><a class="btn" href="index.html#work">See the real projects</a></div></div></section>
-<section class="section" id="demonstrations"><div class="wrap"><div class="eyebrow">Ten operational concepts + two guided planners</div><h2>Choose a software experience.</h2><p class="intro">Each concept includes functional controls and clearly labeled sample records. Use the selector to switch between application ideas.</p>
-<div class="layout"><aside class="catalog" aria-label="Software demonstration selector"><div class="catalog-label"><b>SOFTWARE CATALOG</b></div><label for="demoSearch">Find a concept</label><input id="demoSearch" type="search" placeholder="Search demonstrations…"><div id="demoMenu">
-<button type="button" data-demo="workflow" aria-pressed="true"><span>01 · AI &amp; automation</span>AI workflow automation</button>
-<button type="button" data-demo="onboarding" aria-pressed="false"><span>02 · Implementation</span>Client onboarding</button>
-<button type="button" data-demo="grants" aria-pressed="false"><span>03 · Public programs</span>Grant management</button>
-<button type="button" data-demo="bi" aria-pressed="false"><span>04 · Intelligence</span>Business intelligence</button>
-<button type="button" data-demo="projects" aria-pressed="false"><span>05 · Operations</span>AI project management</button>
-<button type="button" data-demo="training" aria-pressed="false"><span>06 · Enablement</span>Training &amp; knowledge</button>
-<button type="button" data-demo="health" aria-pressed="false"><span>07 · Healthcare</span>Healthcare coordination</button>
-<button type="button" data-demo="education" aria-pressed="false"><span>08 · Learning</span>Education &amp; workforce</button>
-<button type="button" data-demo="change" aria-pressed="false"><span>09 · Transformation</span>Organizational change</button>
-<button type="button" data-demo="smallbiz" aria-pressed="false"><span>10 · Small business</span>Small business operations</button>
-</div><p class="catalog-status" id="catalogStatus" role="status" aria-live="polite" role="status" aria-live="polite">Showing 10 demonstrations.</p></aside>
-<section class="app" aria-labelledby="appTitle"><div class="app-head"><div><div class="eyebrow" id="appKicker">01 / AI &amp; automation</div><h3 id="appTitle">AI workflow automation</h3><p id="appSubtitle">Coordinate a request from intake through human-approved handoff.</p></div><span class="demo-label">Interactive prototype · Sample data</span></div><div class="app-body" id="appBody" aria-live="polite" aria-atomic="true"></div></section></div></div></section>
-
-<section class="section creator-console" id="creator-console"><div class="wrap">
-<div class="section-head"><div><div class="eyebrow">Software Lab / Small-business operations</div><h2>Beauty &amp; Lifestyle Brand Console.</h2></div><p class="intro">A concept dashboard for a small beauty or lifestyle brand: organize collaborations, model campaign economics and plan a consistent content calendar. All records and figures are fictional examples.</p></div>
-<div class="creator-grid">
-<section class="creator-panel" aria-labelledby="creatorLeadsTitle"><h3 id="creatorLeadsTitle">Brand &amp; partnership pipeline</h3><p>Track potential stockists, creators and collaboration partners from first contact to booked campaign.</p>
-<form id="creatorLeadForm" class="creator-form"><div><label for="creatorLeadName">Prospect name</label><input id="creatorLeadName" required maxlength="50" placeholder="e.g. Juniper Studio"></div><div><label for="creatorLeadStage">Stage</label><select id="creatorLeadStage"><option>New</option><option>Contacted</option><option>Proposal</option><option>Booked</option></select></div><div class="wide"><button type="submit">Add sample lead</button></div></form>
-<div style="overflow-x:auto"><table class="creator-table"><thead><tr><th>Partner</th><th>Stage</th><th>Next step</th></tr></thead><tbody id="creatorLeadRows"><tr><td>Sunday Ritual</td><td>New</td><td>Review brand fit</td></tr><tr><td>The Glow Edit</td><td>Proposal</td><td>Review campaign terms</td></tr><tr><td>Kindred Market</td><td>Contacted</td><td>Schedule introduction</td></tr></tbody></table></div>
-<p id="creatorLeadStatus" role="status" aria-live="polite">Fictional partner examples shown. Add a prospect to try the pipeline.</p></section>
-<section class="creator-panel" aria-labelledby="creatorRatesTitle"><h3 id="creatorRatesTitle">Campaign economics</h3><p>Model a sponsored content package or small brand campaign using editable assumptions.</p>
-<div class="creator-form"><div><label for="creatorRate">Campaign fee per deliverable ($)</label><input id="creatorRate" type="number" min="0" max="100000" step="5" value="350"></div><div><label for="creatorQuantity">Deliverables in package</label><input id="creatorQuantity" type="number" min="1" max="100" step="1" value="3"></div><div><label for="creatorCosts">Production &amp; fulfillment costs ($)</label><input id="creatorCosts" type="number" min="0" max="100000" step="5" value="150"></div><div><label for="creatorDiscount">Discount (%)</label><input id="creatorDiscount" type="number" min="0" max="100" step="1" value="0"></div></div>
-<div class="creator-result" aria-live="polite"><div class="creator-stat"><span>Estimated package revenue</span><strong id="creatorRevenue">$1,050</strong></div><div class="creator-stat"><span>Estimated after costs</span><strong id="creatorNet">$900</strong></div><p id="creatorRateMessage">Illustrative estimate before taxes and other business expenses.</p></div></section>
-<section class="creator-panel" aria-labelledby="creatorContentTitle"><h3 id="creatorContentTitle">Editorial calendar</h3><p>Plan product education, routines, launches and community stories across formats.</p>
-<form id="creatorContentForm" class="creator-form"><div class="wide"><label for="creatorContentTitleInput">Campaign or content concept</label><input id="creatorContentTitleInput" required maxlength="90" placeholder="e.g. The five-minute morning routine"></div><div><label for="creatorContentFormat">Format</label><select id="creatorContentFormat"><option>Short video</option><option>Carousel</option><option>Photo</option><option>Newsletter</option><option>Blog post</option></select></div><div><label for="creatorContentDate">Target date</label><input id="creatorContentDate" type="date"></div><div class="wide"><button type="submit">Add to content plan</button></div></form>
-<ul class="creator-items" id="creatorContentList"><li>The five-minute morning routine · Short video</li><li>Ingredient spotlight: what to know · Carousel</li></ul><p id="creatorContentStatus" role="status" aria-live="polite">Your planning list is local to this demonstration.</p></section>
-<section class="creator-panel" aria-labelledby="creatorSummaryTitle"><h3 id="creatorSummaryTitle">Brand operating snapshot</h3><div class="creator-stat"><span>Leads in this sample</span><strong id="creatorLeadCount">3</strong></div><div class="creator-stat"><span>Content ideas</span><strong id="creatorContentCount">2</strong></div><div class="creator-stat"><span>Next operating step</span><strong style="font-size:16px">Follow up</strong></div><p>Bring partner conversations, campaign assumptions and publishing plans into one operating view. A production product would need secure accounts, persistent storage, permissions and approved platform integrations.</p></section>
-</div>
-<div class="creator-disclaimer"><b>Prototype notice:</b> This is a front-end concept with fictional beauty and lifestyle brand examples. It does not save data after refresh, connect to social platforms or payment systems, send outreach, or publish content.</div>
+<section class="hero"><div class="container">
+<div class="eyebrow">Guided prototypes / Software Lab</div>
+<h1>The Software Lab</h1>
+<p>Two small browser-based prototypes for organizing research and exploring responsible workflow adoption. Each tool is designed to turn an open-ended question into a structured starting point.</p>
+<div class="hero-actions"><a class="button primary" href="#research-assistant">Research Assistant</a><a class="button" href="#ai-adoption-planner">Workflow &amp; AI Adoption Planner</a></div>
+<p class="privacy-note">Both are local, rule-based prototypes (not AI agents): your entries stay in this browser and are not sent to an external service.</p>
 </div></section>
 
-<section class="section transformation" id="research-assistant">
-<div class="wrap"><div class="eyebrow">Guided tool 01 / Research organization</div><h2>Research Assistant</h2>
-<p class="intro">A local, rule-based research organizer. Add a question and paste material you are allowed to use. The prototype structures your work; it does not independently research, verify facts or generate AI summaries.</p>
-<div class="transform-grid"><div class="transform-panel">
-<div class="field"><label for="raQuestion">Research question</label><textarea id="raQuestion" maxlength="600" placeholder="What do you want to understand?"></textarea></div>
-<div class="field"><label for="raScope">Scope or audience</label><input id="raScope" maxlength="240" placeholder="e.g. A plain-language briefing for program staff"></div>
-<div class="field"><label for="raMaterial">User-supplied notes or excerpts</label><textarea id="raMaterial" maxlength="8000" placeholder="Paste non-confidential material here. Include source titles or URLs in the text if useful."></textarea></div>
-<button class="action-button" id="raBuild" type="button">Organize my research brief</button>
-<p id="raStatus" class="app-note" role="status" aria-live="polite">Your text stays in this page. Nothing is transmitted.</p>
-</div><div class="transform-output" aria-live="polite"><div class="eyebrow">Draft structure / Human review required</div><h3 id="raTitle">Your research outline will appear here.</h3><div id="raBody"><p>Add a question and optional notes, then organize your research brief.</p></div></div></div>
-<div class="app-note"><b>Limitations:</b> This is not a real AI agent. It uses transparent formatting rules and word-count heuristics. It does not browse, cite-check, judge source quality or store your work. Verify every claim against the original source.</div></div></section>
-<section class="section" id="ai-adoption-planner">
-<div class="wrap"><div class="eyebrow">Guided tool 02 / Workflow &amp; AI adoption</div><h2>Workflow &amp; AI Adoption Planner</h2>
-<p class="intro">Describe a recurring workflow and get a structured first-pass discussion guide. The fixed guidance is a starting point—not an assessment or an AI-generated recommendation.</p>
-<div class="transform-grid"><div class="transform-panel">
-<div class="field"><label for="waWorkflow">What process are you exploring?</label><textarea id="waWorkflow" maxlength="700" placeholder="Describe the steps, people involved and desired outcome."></textarea></div>
+<section class="section tool-section" id="research-assistant"><div class="container">
+<div class="section-head"><div class="eyebrow">Prototype 01 / Research organization</div><h2>Research Assistant</h2><p>Organize a research question, audience and source material into a brief that is easier to review and verify.</p></div>
+<div class="tool-grid">
+<form class="tool-panel" id="raForm">
+<div class="field"><label for="raQuestion">Research question</label><textarea id="raQuestion" maxlength="600" required placeholder="What do you want to understand?"></textarea></div>
+<div class="field"><label for="raScope">Audience or scope</label><input id="raScope" maxlength="240" placeholder="For example: a plain-language briefing for program staff"></div>
+<div class="field"><label for="raMaterial">Notes or source excerpts</label><textarea id="raMaterial" maxlength="8000" placeholder="Paste non-confidential material you are permitted to use."></textarea></div>
+<button class="action-button" id="raBuild" type="submit">Organize research brief</button>
+<p class="tool-status" id="raStatus" role="status" aria-live="polite">Add a question and choose Organize research brief.</p>
+</form>
+<div class="tool-output" id="raOutput" aria-live="polite"><div class="eyebrow">Human review draft</div><h3 id="raTitle">Your research brief will appear here.</h3><div id="raBody"><p>Add your question and optional notes to begin.</p></div></div>
+</div>
+</div></section>
+
+<section class="section tool-section" id="ai-adoption-planner"><div class="container">
+<div class="section-head"><div class="eyebrow">Prototype 02 / Workflow and adoption</div><h2>Workflow &amp; AI Adoption Planner</h2><p>Describe a recurring process, identify where work gets stuck and prepare a discussion guide with clear human checkpoints.</p></div>
+<div class="tool-grid">
+<form class="tool-panel" id="waForm">
+<div class="field"><label for="waWorkflow">What process are you exploring?</label><textarea id="waWorkflow" maxlength="700" required placeholder="Describe the steps, people involved and desired outcome."></textarea></div>
 <div class="field"><label for="waPain">Main friction point</label><select id="waPain"><option value="rework">Repeated data entry or rework</option><option value="handoff">Slow or unclear handoffs</option><option value="search">Finding and organizing information</option><option value="volume">High volume of routine requests</option><option value="judgment">Decisions requiring context or judgment</option></select></div>
 <div class="field"><label for="waRisk">Risk sensitivity</label><select id="waRisk"><option value="low">Low-stakes internal support</option><option value="medium">Operational or customer-facing impact</option><option value="high">High-stakes, regulated or eligibility decisions</option></select></div>
-<button class="action-button" id="waBuild" type="button">Draft an adoption plan</button>
-<p id="waStatus" class="app-note" role="status" aria-live="polite">This tool runs locally and does not send your description anywhere.</p>
-</div><div class="transform-output" aria-live="polite"><div class="eyebrow">Starting-point plan / Review before use</div><h3 id="waTitle">Your adoption outline will appear here.</h3><div id="waBody"><p>Describe the workflow, select the context and create a draft.</p></div></div></div>
-<div class="app-note"><b>Limitations:</b> This is not a real AI agent. It applies a small set of prewritten patterns based on the selections. It does not inspect systems, integrate with tools, measure actual performance, assess legal compliance or make deployment decisions.</div></div></section>
-<section class="section transformation" id="transformation"><div class="wrap"><div class="eyebrow">Organizational transformation experience</div><h2>What could change inside an organization?</h2><p class="intro">Select a fictional organization type and operational challenge. The explorer generates a starting-point transformation plan with discovery questions, possible technology patterns and human safeguards.</p><div class="transform-grid"><div class="transform-panel"><h3>Describe the scenario</h3><div class="field"><label for="orgType">Organization type</label><select id="orgType"><option>Community nonprofit</option><option>Healthcare organization</option><option>Government program</option><option>Growing small business</option><option>Education or workforce provider</option></select></div><div class="field"><label for="orgChallenge">Primary challenge</label><select id="orgChallenge"><option value="intake">Manual intake and fragmented information</option><option value="compliance">Tracking requirements and compliance</option><option value="handoffs">Slow handoffs and unclear ownership</option><option value="insight">Limited visibility into performance</option><option value="training">Inconsistent training and knowledge sharing</option></select></div><div class="field"><label for="orgScale">Approximate team size</label><select id="orgScale"><option>1–10 people</option><option>11–50 people</option><option>51–250 people</option><option>250+ people</option></select></div><button class="action-button" id="buildPlan" type="button">Build a transformation starting plan</button></div><div class="transform-output" aria-live="polite"><div class="eyebrow">Illustrative output / Not an assessment</div><h3 id="planTitle">A clearer intake and information flow</h3><p id="planIntro">A possible starting point for a community nonprofit.</p><ol id="planSteps"><li>Map how requests arrive and where information is re-entered.</li><li>Define a consistent intake and required fields.</li><li>Prototype triage and routing with human review.</li><li>Measure completeness, cycle time and user experience.</li></ol><p id="planGuardrail" class="app-note">Safeguard: do not automate eligibility or consequential decisions without accountable human review, appropriate policy and testing.</p></div></div></div></section>
-<section class="section"><div class="wrap"><div class="eyebrow">Four connected pillars</div><h2>One studio. Multiple fields of exploration.</h2><div class="pillars"><article class="pillar"><b>AI &amp; software innovation</b><p>AI-assisted development, agents, automation, prototypes and emerging technologies.</p></article><article class="pillar"><b>Organizational transformation</b><p>Implementation, process improvement, adoption, operational intelligence and change.</p></article><article class="pillar"><b>People &amp; opportunity</b><p>Learning, workforce transitions, accessibility, economic mobility and inclusion.</p></article><article class="pillar"><b>Research &amp; intelligence</b><p>Civic data, geographic context, statistical reasoning and evidence-led decisions.</p></article></div></div></section>
-</main><footer><div class="wrap">Amy AI Transformation · Interactive concept demonstrations use fictional sample data and do not connect to live systems. <a href="index.html">Return to the portfolio</a>.</div></footer>
-<script>
-const demos={
-workflow:{k:"01 / AI & automation",t:"AI workflow automation",s:"Coordinate a request from intake through human-approved handoff.",render:()=>`<div class="stats"><div class="stat"><small>Open requests</small><b id="wfOpen">12</b></div><div class="stat"><small>Awaiting review</small><b id="wfReview">3</b></div><div class="stat"><small>Completed today</small><b>8</b></div></div><div class="toolbar"><label for="wfTrigger">Trigger</label><select id="wfTrigger"><option>New client request received</option><option>Document uploaded</option><option>Review deadline approaching</option></select><button id="wfRun" type="button">Run sample workflow</button></div><div class="task-list" id="wfSteps"><div class="task"><div><strong>1. Intake captured</strong><small>Request details organized</small></div><span class="status">Complete</span></div><div class="task"><div><strong>2. AI-assisted review</strong><small>Missing fields and exceptions flagged</small></div><span class="status warn">Needs review</span></div><div class="task"><div><strong>3. Human approval</strong><small>Responsible owner checks the result</small></div><span class="status warn">Pending</span></div><div class="task"><div><strong>4. Handoff</strong><small>Context and next action assigned</small></div><span class="status">Queued</span></div></div><p class="app-note" id="wfMessage">AI organizes and flags. A person verifies and approves consequential actions.</p>`},
-onboarding:{k:"02 / Implementation",t:"Client onboarding & implementation",s:"Track a fictional client launch from kickoff to handover.",render:()=>`<div class="stats"><div class="stat"><small>Active launches</small><b>06</b></div><div class="stat"><small>Milestones complete</small><b id="onDone">18/24</b></div><div class="stat"><small>At risk</small><b>02</b></div></div><div class="task-list" id="onTasks">${["Kickoff and stakeholder map","Requirements confirmed","Configuration and data setup","User acceptance testing","Training and launch readiness","Go-live and handover"].map((x,i)=>`<div class="task"><div><strong>${x}</strong><small>Launch ${i<2?"Northstar": "Pine"} · Owner ${["A. Lee","M. Chen","J. Patel","A. Lee","S. Rivera","M. Chen"][i]}</small></div><button type="button" data-onboard="${i}">${i<3?"Mark complete":"Start milestone"}</button></div>`).join("")}</div><p class="app-note" id="onMessage">Select a milestone to update its status. Sample implementation only.</p>`},
-grants:{k:"03 / Public programs",t:"Grant management & compliance",s:"Review fictional funding applications, deadlines and documentation risks.",render:()=>`<div class="stats"><div class="stat"><small>Applications</small><b>128</b></div><div class="stat"><small>Under review</small><b>24</b></div><div class="stat"><small>Follow-up flags</small><b>07</b></div></div><div class="toolbar"><label for="grantFilter">Filter</label><select id="grantFilter"><option value="all">All applications</option><option value="risk">Needs attention</option><option value="ok">On track</option></select></div><table class="data-table"><thead><tr><th>Applicant</th><th>Program</th><th>Documents</th><th>Risk</th></tr></thead><tbody id="grantRows"></tbody></table><p class="app-note">Risk flags are illustrative workflow indicators, not eligibility decisions. Final review remains with authorized program staff.</p>`},
-bi:{k:"04 / Intelligence",t:"Business intelligence workspace",s:"Switch between illustrative operating indicators and see a simple management summary.",render:()=>`<div class="toolbar"><label for="biMetric">Metric</label><select id="biMetric"><option value="cycle">Average processing time</option><option value="service">Service requests completed</option><option value="quality">Records needing correction</option></select></div><div class="stats"><div class="stat"><small>Current period</small><b id="biCurrent">4.8 days</b></div><div class="stat"><small>Prior period</small><b id="biPrior">6.1 days</b></div><div class="stat"><small>Direction</small><b id="biDirection">↓ 21%</b></div></div><div class="result"><h4 id="biTitle">Processing time is trending down.</h4><p id="biExplain">This illustrative comparison suggests faster processing. Validate definitions, volume and case mix before interpreting the change.</p></div><p class="app-note">Sample metrics only. No organization data is connected and no performance claim is being made.</p>`},
-projects:{k:"05 / Operations",t:"AI project management",s:"Track tasks, owners, priorities and completion in a sample delivery board.",render:()=>`<div class="stats"><div class="stat"><small>Tasks</small><b>09</b></div><div class="stat"><small>In progress</small><b id="pmProgress">04</b></div><div class="stat"><small>Blocked</small><b>01</b></div></div><div class="task-list" id="pmTasks">${["Confirm scope and outcomes","Map current process","Draft user stories","Review prototype","Complete accessibility pass","Prepare launch checklist"].map((x,i)=>`<div class="task"><div><strong>${x}</strong><small>Owner: ${["Project lead","Operations","Product","Design","QA","Delivery"][i]} · ${i===3?"High":i===4?"Medium":"Normal"} priority</small></div><button type="button" data-task="${i}">${i<2?"Complete":"Start"}</button></div>`).join("")}</div><p class="app-note" id="pmMessage">Use the controls to update sample task states.</p>`},
-training:{k:"06 / Enablement",t:"Training & knowledge management",s:"Search a fictional knowledge library and mark resources for follow-up.",render:()=>`<div class="toolbar"><label for="kbSearch">Search library</label><input id="kbSearch" type="search" placeholder="Try onboarding, security, AI…"></div><div class="task-list" id="kbRows"></div><p class="app-note" id="kbMessage">Select Save to add a resource to your follow-up list. Sample content only.</p>`},
-health:{k:"07 / Healthcare",t:"Healthcare technology coordination",s:"Illustrate a non-clinical referral coordination queue with privacy-conscious workflow steps.",render:()=>`<div class="stats"><div class="stat"><small>Referrals received</small><b>42</b></div><div class="stat"><small>Awaiting coordination</small><b>09</b></div><div class="stat"><small>Follow-up due</small><b>05</b></div></div><div class="task-list" id="healthTasks">${["Referral received · Case H-104","Records requested · Case H-108","Appointment coordination · Case H-112","Follow-up confirmation · Case H-116"].map((x,i)=>`<div class="task"><div><strong>${x}</strong><small>De-identified workflow example · No patient details</small></div><button type="button" data-health="${i}">Advance</button></div>`).join("")}</div><p class="app-note">Workflow concept only—not a medical record, clinical decision-support tool or HIPAA-compliant service. No patient data is used.</p>`},
-education:{k:"08 / Learning",t:"Education & workforce pathways",s:"Build a sample learning pathway based on an audience and a skill goal.",render:()=>`<div class="field-grid"><div class="field"><label for="edAudience">Learner group</label><select id="edAudience"><option>High school learners</option><option>Adult career changers</option><option>Frontline employees</option><option>Community learners</option></select></div><div class="field"><label for="edGoal">Skill goal</label><select id="edGoal"><option>AI literacy</option><option>Low-code app building</option><option>Digital project coordination</option><option>Data confidence</option></select></div></div><button class="action-button" id="edBuild" type="button">Create learning pathway</button><div class="result" id="edResult"><h4>Start with AI literacy.</h4><p>Understand AI capabilities and limitations, practice clear instructions, check outputs and complete a small applied project.</p></div><p class="app-note">Learning pathway concept. Not a live learning management system or accredited course.</p>`},
-change:{k:"09 / Transformation",t:"Organizational transformation",s:"Map an improvement opportunity and its people, process and technology dimensions.",render:()=>`<div class="field-grid"><div class="field"><label for="chArea">Focus area</label><select id="chArea"><option>Client service</option><option>Program administration</option><option>Internal operations</option><option>Knowledge sharing</option></select></div><div class="field"><label for="chPain">Main friction</label><select id="chPain"><option>Repeated manual entry</option><option>Unclear ownership</option><option>Information is hard to find</option><option>Limited performance visibility</option></select></div></div><button class="action-button" id="chMap" type="button">Map the opportunity</button><div class="result" id="chResult"><h4>Start with the current state.</h4><p>Document who does the work, what information they need, where delays occur and how success is measured.</p></div><p class="app-note">A structured discovery aid, not an automated organizational diagnosis.</p>`},
-smallbiz:{k:"10 / Small business",t:"Small business operations console",s:"Explore a fictional lead pipeline and content calendar.",render:()=>`<div class="stats"><div class="stat"><small>Open leads</small><b>18</b></div><div class="stat"><small>Pipeline value</small><b>$8.4k</b></div><div class="stat"><small>Content queued</small><b>07</b></div></div><div class="toolbar"><label for="leadStage">Lead stage</label><select id="leadStage"><option>All stages</option><option>New</option><option>Contacted</option><option>Proposal</option></select></div><table class="data-table"><thead><tr><th>Opportunity</th><th>Stage</th><th>Next action</th></tr></thead><tbody id="leadRows"></tbody></table><p class="app-note">Fictional small-business example. No real customer records, revenue or business integrations.</p>`}
-};
-const appBody=document.getElementById("appBody"),menu=[...document.querySelectorAll("[data-demo]")];let active="workflow";
-function render(id){active=id;const d=demos[id];document.getElementById("appKicker").textContent=d.k;document.getElementById("appTitle").textContent=d.t;document.getElementById("appSubtitle").textContent=d.s;appBody.innerHTML=d.render();menu.forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.demo===id)));wire(id);}
-menu.forEach(b=>b.addEventListener("click",()=>render(b.dataset.demo)));
-document.getElementById("demoSearch").addEventListener("input",e=>{let n=0;menu.forEach(b=>{const show=b.textContent.toLowerCase().includes(e.target.value.toLowerCase());b.hidden=!show;if(show)n++;});document.getElementById("catalogStatus").textContent=n+" matching demonstrations.";});
-function wire(id){
-if(id==="workflow"){document.getElementById("wfRun").onclick=()=>{document.getElementById("wfMessage").textContent="Sample trigger processed: intake details organized, exceptions flagged and assigned for human review. No external action was taken.";document.getElementById("wfReview").textContent="4";document.getElementById("wfSteps").children[0].querySelector(".status").textContent="Triggered";};}
-if(id==="onboarding"){document.querySelectorAll("[data-onboard]").forEach(b=>b.onclick=()=>{b.textContent="Complete ✓";b.disabled=true;const done=document.querySelectorAll("[data-onboard]:disabled").length;document.getElementById("onDone").textContent=(18+done)+"/24";document.getElementById("onMessage").textContent="Milestone updated in this browser preview. No project system is connected.";});}
-if(id==="grants"){const rows=[["Northside Learning","Youth Skills","4/4","On track","ok"],["River County Services","Community Support","2/4","Missing documents","risk"],["Bright Futures","Digital Access","3/4","Review needed","risk"],["Pine Community Hub","Workforce","4/4","On track","ok"]];const paint=()=>{const f=document.getElementById("grantFilter").value;document.getElementById("grantRows").innerHTML=rows.filter(r=>f==="all"||(f==="risk"?r[4]==="risk":r[4]==="ok")).map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td><span class="status ${r[4]==="risk"?"risk":""}">${r[3]}</span></td></tr>`).join("");};document.getElementById("grantFilter").onchange=paint;paint();}
-if(id==="bi"){const values={cycle:["4.8 days","6.1 days","↓ 21%","Processing time is trending down.","This illustrative comparison suggests faster processing. Validate definitions, volume and case mix before interpreting the change."],service:["842","790","↑ 7%","More service requests were completed.","Check whether demand, staffing and completion definitions stayed comparable."],quality:["6.2%","8.5%","↓ 27%","Fewer records needed correction.","Review error categories and sample size before concluding quality improved."]};document.getElementById("biMetric").onchange=e=>{const v=values[e.target.value];["biCurrent","biPrior","biDirection","biTitle","biExplain"].forEach((id,i)=>document.getElementById(id).textContent=v[i]);};}
-if(id==="projects"){document.querySelectorAll("[data-task]").forEach(b=>b.onclick=()=>{b.textContent="Complete ✓";b.disabled=true;document.getElementById("pmProgress").textContent=String(4+document.querySelectorAll("[data-task]:disabled").length);document.getElementById("pmMessage").textContent="Task state updated in the sample board.";});}
-if(id==="training"){const items=["New employee onboarding guide","Responsible AI use policy","Client implementation checklist","Information security essentials","Process mapping playbook"];const paint=()=>{const q=document.getElementById("kbSearch").value.toLowerCase();document.getElementById("kbRows").innerHTML=items.filter(x=>x.toLowerCase().includes(q)).map((x,i)=>`<div class="task"><div><strong>${x}</strong><small>Knowledge article · Sample library</small></div><button type="button" data-save="${i}">Save</button></div>`).join("")||"<p>No resources match. Try another search.</p>";document.querySelectorAll("[data-save]").forEach(b=>b.onclick=()=>{b.textContent="Saved ✓";b.disabled=true;document.getElementById("kbMessage").textContent="Added to your local follow-up list for this preview.";});};document.getElementById("kbSearch").oninput=paint;paint();}
-if(id==="health"){document.querySelectorAll("[data-health]").forEach(b=>b.onclick=()=>{b.textContent="Advanced ✓";b.disabled=true;});}
-if(id==="education"){document.getElementById("edBuild").onclick=()=>{const a=document.getElementById("edAudience").value,g=document.getElementById("edGoal").value;document.getElementById("edResult").innerHTML="<h4>"+g+" pathway</h4><p>"+a+": begin with a short introduction, practice with a guided example, complete a small applied project, then reflect on what worked and what needs checking.</p>";};}
-if(id==="change"){document.getElementById("chMap").onclick=()=>{const a=document.getElementById("chArea").value,p=document.getElementById("chPain").value;document.getElementById("chResult").innerHTML="<h4>"+a+": improvement opportunity</h4><p>Challenge: "+p+". Next: observe the current process, identify root causes, define a small pilot, assign an accountable owner and measure baseline versus pilot results.</p>";};}
-if(id==="smallbiz"){const leads=[["Spring Studio","New","Qualify needs"],["Cedar & Co.","Contacted","Schedule follow-up"],["Northline Market","Proposal","Review proposal"],["Harbor Goods","New","Send introduction"]];const paint=()=>{const f=document.getElementById("leadStage").value;document.getElementById("leadRows").innerHTML=leads.filter(r=>f==="All stages"||r[1]===f).map(r=>"<tr><td>"+r[0]+"</td><td>"+r[1]+"</td><td>"+r[2]+"</td></tr>").join("");};document.getElementById("leadStage").onchange=paint;paint();}
-}
+<button class="action-button" id="waBuild" type="submit">Create adoption discussion guide</button>
+<p class="tool-status" id="waStatus" role="status" aria-live="polite">Describe a workflow and choose Create adoption discussion guide.</p>
+</form>
+<div class="tool-output" id="waOutput" aria-live="polite"><div class="eyebrow">Starting-point discussion guide</div><h3 id="waTitle">Your discussion guide will appear here.</h3><div id="waBody"><p>Describe a workflow, select the context and create the guide.</p></div></div>
+</div>
+</div></section>
+</main>
 
-/* Creator Business Console: local-only interactive prototype */
-const creatorLeads=[["Sunday Ritual","New","Review brand fit"],["The Glow Edit","Proposal","Review campaign terms"],["Kindred Market","Contacted","Schedule introduction"]];
-const creatorLeadForm=document.getElementById("creatorLeadForm");
-function paintCreatorLeads(){document.getElementById("creatorLeadRows").innerHTML=creatorLeads.map(row=>"<tr>"+row.map(value=>"<td>"+value.replace(/[&<>"]/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[ch]))+"</td>").join("")+"</tr>").join("");document.getElementById("creatorLeadCount").textContent=String(creatorLeads.length);}
-creatorLeadForm.addEventListener("submit",event=>{event.preventDefault();const name=document.getElementById("creatorLeadName").value.trim(),stage=document.getElementById("creatorLeadStage").value;if(!name)return;creatorLeads.push([name,stage,stage==="New"?"Qualify needs":stage==="Contacted"?"Schedule follow-up":stage==="Proposal"?"Review proposal":"Prepare onboarding"]);paintCreatorLeads();creatorLeadForm.reset();document.getElementById("creatorLeadStatus").textContent="Added "+name+" to this local sample pipeline.";});
-function calculateCreatorRate(){const rate=Math.max(0,Number(document.getElementById("creatorRate").value)||0),quantity=Math.max(0,Number(document.getElementById("creatorQuantity").value)||0),costs=Math.max(0,Number(document.getElementById("creatorCosts").value)||0),discount=Math.min(100,Math.max(0,Number(document.getElementById("creatorDiscount").value)||0)),revenue=rate*quantity*(1-discount/100),net=revenue-costs,fmt=n=>n.toLocaleString("en-US",{style:"currency",currency:"USD",maximumFractionDigits:0});document.getElementById("creatorRevenue").textContent=fmt(revenue);document.getElementById("creatorNet").textContent=fmt(net);document.getElementById("creatorRateMessage").textContent=net<0?"The illustrative costs exceed the estimated package revenue.":"Illustrative estimate before taxes and other business expenses.";}
-["creatorRate","creatorQuantity","creatorCosts","creatorDiscount"].forEach(id=>document.getElementById(id).addEventListener("input",calculateCreatorRate));calculateCreatorRate();paintCreatorLeads();
-const creatorContentForm=document.getElementById("creatorContentForm"),creatorContentItems=document.getElementById("creatorContentList");
-creatorContentForm.addEventListener("submit",event=>{event.preventDefault();const title=document.getElementById("creatorContentTitleInput").value.trim(),format=document.getElementById("creatorContentFormat").value,date=document.getElementById("creatorContentDate").value;if(!title)return;const li=document.createElement("li");li.textContent=title+" · "+format+(date?" · "+date:"");creatorContentItems.appendChild(li);document.getElementById("creatorContentTitleInput").value="";document.getElementById("creatorContentCount").textContent=String(creatorContentItems.children.length);document.getElementById("creatorContentStatus").textContent="Added a content idea to this local plan.";});
-render("workflow");
-const plans={
-intake:["A clearer intake and information flow","Standardize how requests arrive, validate required information and route work with transparent ownership.",["Map channels, forms and duplicate entry points.","Define minimum required information and clear intake categories.","Prototype assisted triage and routing with human confirmation.","Measure completeness, cycle time and user experience."],"Keep sensitive data protected; staff confirm routing and handle exceptions."],
-compliance:["A traceable compliance and evidence process","Create visibility into obligations, evidence, deadlines and accountable owners.",["Inventory requirements and map each to evidence.","Assign an owner and due date to each obligation.","Use reminders and exception flags—not automated compliance decisions.","Sample-check evidence and document approvals."],"Authorized staff interpret requirements and approve compliance status."],
-handoffs:["Clear ownership across handoffs","Make the next action, receiving owner and context visible at each transition.",["Map the end-to-end process and handoff points.","Define entry and exit criteria for each stage.","Pilot task routing and acknowledgement.","Track delays, rework and unresolved ownership."],"People retain accountability for decisions and escalations."],
-insight:["Operational intelligence with context","Build a small, trusted measurement layer that helps teams understand performance.",["Agree on metric definitions and baseline periods.","Identify reliable source systems and data owners.","Create a simple dashboard with freshness and caveats.","Review trends with staff before acting."],"Avoid presenting correlation as cause; review privacy and data quality."],
-training:["A repeatable learning and knowledge system","Make approved guidance easier to find, use and keep current.",["Identify priority roles and moments where help is needed.","Organize approved guidance by task and audience.","Pilot searchable knowledge with clear source dates.","Collect feedback and assign content owners."],"Do not let AI answers replace authoritative policy or expert guidance."]
-};
-document.getElementById("buildPlan").onclick=()=>{const type=document.getElementById("orgType").value,scale=document.getElementById("orgScale").value,c=document.getElementById("orgChallenge").value,p=plans[c];document.getElementById("planTitle").textContent=p[0];document.getElementById("planIntro").textContent="Starting point for a "+type.toLowerCase()+" with a team of "+scale+".";document.getElementById("planSteps").innerHTML=p[2].map(x=>"<li>"+x+"</li>").join("");document.getElementById("planGuardrail").textContent="Human safeguard: "+p[3];};
-</script>
+<footer class="footer"><div class="container footer-inner">
+<strong>Amy AI Transformation · Independent AI &amp; Innovation Studio</strong>
+<nav aria-label="Footer links"><a href="index.html">Portfolio home</a> · <a href="index.html#projects">Projects</a> · <a href="index.html#connect">Connect on LinkedIn</a></nav>
+</div></footer>
 
 <script>
-(()=>{
-const el=id=>document.getElementById(id);
-const esc=value=>String(value).replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
-el("raBuild")?.addEventListener("click",()=>{
- const q=el("raQuestion").value.trim(),scope=el("raScope").value.trim(),raw=el("raMaterial").value.trim();
- if(!q){el("raStatus").textContent="Please enter a research question.";el("raQuestion").focus();return;}
- const words=raw?raw.split(/\s+/).filter(Boolean).length:0;
- const paragraphs=raw?raw.split(/\n\s*\n/).map(x=>x.trim()).filter(Boolean):[];
- const html="<h4>Question</h4><p>"+esc(q)+"</p>"+(scope?"<h4>Audience / scope</h4><p>"+esc(scope)+"</p>":"")+
- "<h4>Material supplied</h4><p>"+(raw?esc(raw).replace(/\n/g,"<br>"):"No source material supplied. Add approved source material before drawing conclusions.")+"</p>"+
- "<h4>Review prompts</h4><ul><li>Identify the author, publication date and original source for each claim.</li><li>Separate directly supported facts from interpretation and unanswered questions.</li><li>Check whether the material is current, relevant and complete for this question.</li><li>Look for conflicting evidence, missing perspectives and limitations.</li><li>Record citations and verify quotations against the original material.</li></ul>";
- el("raTitle").textContent="Research brief structure";
- el("raBody").innerHTML=html;
- el("raStatus").textContent="Structured "+(words?words+" supplied words across "+paragraphs.length+" paragraph(s).":"your question; no source notes were provided.")+" Nothing was uploaded or sent.";
+(function(){
+const root=document.documentElement,menuButton=document.getElementById("navToggle"),nav=document.getElementById("navLinks"),settings=document.getElementById("displaySettings");
+const theme=document.getElementById("themeSelect"),large=document.getElementById("largeTextToggle"),motion=document.getElementById("motionToggle"),status=document.getElementById("displayStatus"),prefix="amy-accessibility-";
+function read(key,fallback){try{return localStorage.getItem(prefix+key)||fallback}catch(e){return fallback}}
+function save(key,value){try{localStorage.setItem(prefix+key,String(value))}catch(e){}}
+function applyTheme(value,persist){if(value==="default")root.removeAttribute("data-theme");else root.setAttribute("data-theme",value);theme.value=value;if(persist!==false)save("theme",value);status.textContent="Color display updated."}
+function applyLarge(value,persist){root.setAttribute("data-large-text",String(Boolean(value)));large.checked=Boolean(value);if(persist!==false)save("large",Boolean(value));status.textContent="Text size updated."}
+function applyMotion(value,persist){root.setAttribute("data-motion",value?"reduce":"full");motion.checked=Boolean(value);if(persist!==false)save("motion",Boolean(value));status.textContent="Motion preference updated."}
+applyTheme(read("theme","default"),false);applyLarge(read("large","false")==="true",false);applyMotion(read("motion","false")==="true",false);
+theme.addEventListener("change",()=>applyTheme(theme.value,true));large.addEventListener("change",()=>applyLarge(large.checked,true));motion.addEventListener("change",()=>applyMotion(motion.checked,true));
+menuButton.addEventListener("click",()=>{const open=menuButton.getAttribute("aria-expanded")==="true";menuButton.setAttribute("aria-expanded",String(!open));nav.classList.toggle("open",!open)});
+nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");menuButton.setAttribute("aria-expanded","false")}));
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&nav.classList.contains("open")){nav.classList.remove("open");menuButton.setAttribute("aria-expanded","false");menuButton.focus()}if(e.key==="Escape"&&settings.open){settings.open=false;settings.querySelector("summary").focus()}});
+document.addEventListener("click",e=>{if(settings.open&&!settings.contains(e.target))settings.open=false});
+function add(parent,tag,text){const el=document.createElement(tag);el.textContent=text;parent.appendChild(el);return el}
+const escape=String;
+const researchForm=document.getElementById("raForm");
+researchForm.addEventListener("submit",event=>{
+ event.preventDefault();
+ const question=document.getElementById("raQuestion").value.trim(),scope=document.getElementById("raScope").value.trim(),material=document.getElementById("raMaterial").value.trim();
+ const output=document.getElementById("raBody");output.replaceChildren();
+ add(output,"h4","Research question");add(output,"p",question);
+ add(output,"h4","Audience or scope");add(output,"p",scope||"Not specified.");
+ add(output,"h4","Source material supplied");add(output,"p",material||"No notes were supplied.");
+ add(output,"h4","Review before sharing");
+ const list=document.createElement("ul");
+ ["Check the author, publication date and original source for each claim.","Separate supported facts from interpretation and unanswered questions.","Look for missing context, limitations and conflicting evidence.","Verify figures and quotations against the original material.","Record source links so another reviewer can reproduce the check."].forEach(item=>add(list,"li",item));
+ output.appendChild(list);
+ document.getElementById("raTitle").textContent="Research brief";
+ document.getElementById("raStatus").textContent="Your notes have been organized in this page. No external research or source verification was performed.";
 });
-el("waBuild")?.addEventListener("click",()=>{
- const workflow=el("waWorkflow").value.trim(),pain=el("waPain").value,risk=el("waRisk").value;
- if(!workflow){el("waStatus").textContent="Please describe the workflow first.";el("waWorkflow").focus();return;}
- const patterns={
- rework:["Document the repeated fields, handoffs and error points.","Test standardized forms, validation rules or assisted data extraction on a small, low-risk sample."],
- handoff:["Map who owns each step, what information is lost and where work waits.","Test clearer routing, status visibility and AI-assisted handoff summaries with owner review."],
- search:["List the approved sources, content owners, update frequency and common questions.","Test a searchable knowledge structure with source dates and links; require users to open authoritative material."],
- volume:["Classify request types, volumes, exceptions and response requirements.","Test draft responses or routing for routine cases while a person approves every external response."],
- judgment:["Define the policy, evidence, context and accountable decision owner.","Use technology only to organize information or surface missing fields; keep the judgment and decision with a qualified person."]
- };
- const impact=risk==="high"?"Do not automate decisions or eligibility. Require accountable expert review, documented policy, privacy/security review and formal testing before any operational use.":risk==="medium"?"Keep human approval for customer-facing actions. Test accuracy, accessibility, privacy and escalation paths with representative cases.":"Begin with a reversible internal pilot, use fictional or approved test data, and measure time saved alongside error and user-impact rates.";
- const items=[...patterns[pain],"Name a process owner and define a baseline before piloting.","Set a stop condition, escalation route and review date."];
- el("waTitle").textContent="A cautious adoption starting plan";
- el("waBody").innerHTML="<h4>Workflow described</h4><p>"+esc(workflow)+"</p><h4>Suggested exploration steps</h4><ol>"+items.map(x=>"<li>"+esc(x)+"</li>").join("")+"</ol><h4>Risk safeguard</h4><p>"+esc(impact)+"</p><h4>Questions before proceeding</h4><ul><li>What data is involved, who may access it and how long is it retained?</li><li>Who is accountable when the system is wrong or unavailable?</li><li>How can affected people request help or challenge an error?</li><li>What evidence would show improvement without creating new harm?</li></ul>";
- el("waStatus").textContent="Created a local draft using fixed guidance for your selections. This is not an AI-generated assessment.";
+const adoptionForm=document.getElementById("waForm");
+const suggestions={
+ rework:["Map repeated fields, handoffs and error points.","Test a standard intake form or assisted data extraction using approved test information."],
+ handoff:["Identify where work waits, ownership changes or context is lost.","Test clearer routing, status visibility and handoff summaries with owner review."],
+ search:["List approved information sources, content owners and update dates.","Test a searchable knowledge structure that links people back to authoritative material."],
+ volume:["Group request types, volumes, exceptions and response requirements.","Test draft responses or routing for routine requests while a person approves every external action."],
+ judgment:["Document the policy, evidence and accountable decision owner.","Use technology only to organize information or surface missing fields; keep decisions with qualified people."]
+};
+adoptionForm.addEventListener("submit",event=>{
+ event.preventDefault();
+ const workflow=document.getElementById("waWorkflow").value.trim(),friction=document.getElementById("waPain").value,risk=document.getElementById("waRisk").value;
+ const safeguards=risk==="high"?"Do not automate eligibility or other consequential decisions. Require accountable expert review, documented policy, privacy and security review, and formal testing.":risk==="medium"?"Keep human approval for customer-facing actions. Test accuracy, accessibility, privacy and escalation paths with representative cases.":"Start with a reversible internal pilot, approved test data and a clear measure of errors as well as time saved.";
+ const output=document.getElementById("waBody");output.replaceChildren();
+ add(output,"h4","Workflow described");add(output,"p",workflow);
+ add(output,"h4","Suggested exploration steps");
+ const list=document.createElement("ol");
+ suggestions[friction].concat(["Name a process owner and define a baseline before piloting.","Set a stop condition, escalation route and review date."]).forEach(item=>add(list,"li",item));
+ output.appendChild(list);add(output,"h4","Risk safeguard");add(output,"p",safeguards);
+ document.getElementById("waTitle").textContent="Workflow adoption discussion guide";
+ document.getElementById("waStatus").textContent="Created a starting draft from fixed guidance. This is not an AI-generated assessment.";
 });
 })();
 </script>
-<script>
-/* Shared, persistent accessibility preferences for the portfolio and Software Lab. */
-(function(){
- const root=document.documentElement,meta=document.querySelector('meta[name="theme-color"]');
- const settings=document.getElementById('displaySettings');
- const radios=Array.from(document.querySelectorAll('input[name="portfolioTheme"],input[name="displayTheme"]'));
- const large=document.getElementById('portfolioLargeText')||document.getElementById('displayLargeText');
- const motion=document.getElementById('portfolioReduceMotion')||document.getElementById('displayReduceMotion');
- const store={get(k,d){try{return localStorage.getItem('amy-accessibility-'+k)??d}catch(_){return d}},set(k,v){try{localStorage.setItem('amy-accessibility-'+k,String(v))}catch(_){}}};
- function theme(v){if(v==='default'){root.removeAttribute('data-theme');root.removeAttribute('data-display')}else{root.setAttribute('data-theme',v);root.setAttribute('data-display',v)}if(meta)meta.setAttribute('content',v==='contrast'?'#000000':v==='light'?'#ffffff':'#102a43')}
- function largeText(v){if(v)root.setAttribute('data-text','large');else root.removeAttribute('data-text');root.setAttribute('data-large-text',String(v))}
- function reduceMotion(v){if(v)root.setAttribute('data-motion','reduce');else root.removeAttribute('data-motion');root.setAttribute('data-reduce-motion',String(v))}
- const savedTheme=store.get('theme','default'),savedLarge=store.get('large','false')==='true',savedMotion=store.get('motion','false')==='true';
- theme(savedTheme);largeText(savedLarge);reduceMotion(savedMotion);
- radios.forEach(r=>{r.checked=r.value===savedTheme;r.addEventListener('change',()=>{if(r.checked){theme(r.value);store.set('theme',r.value)}})});
- if(large){large.checked=savedLarge;large.addEventListener('change',()=>{largeText(large.checked);store.set('large',large.checked)})}
- if(motion){motion.checked=savedMotion;motion.addEventListener('change',()=>{reduceMotion(motion.checked);store.set('motion',motion.checked)})}
- document.addEventListener('click',e=>{if(settings&&settings.open&&!settings.contains(e.target))settings.open=false});
- document.addEventListener('keydown',e=>{if(e.key==='Escape'&&settings&&settings.open){settings.open=false;settings.querySelector('summary').focus()}});
-})();
-</script>
-<script>
-/* Accessible responsive Software Lab navigation. */
-(function(){
- const button=document.getElementById('labNavToggle'),menu=document.getElementById('labNavLinks');
- if(!button||!menu)return;
- button.addEventListener('click',()=>{const expanded=button.getAttribute('aria-expanded')==='true';button.setAttribute('aria-expanded',String(!expanded));menu.classList.toggle('open',!expanded)});
- menu.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{menu.classList.remove('open');button.setAttribute('aria-expanded','false')}));
- document.addEventListener('keydown',event=>{if(event.key==='Escape'&&menu.classList.contains('open')){menu.classList.remove('open');button.setAttribute('aria-expanded','false');button.focus()}});
-})();
-</script>
-</body></html>
+</body>
+</html>
