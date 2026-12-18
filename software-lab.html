@@ -107,11 +107,67 @@ button{min-height:44px}
 .display-panel .display-note{font-size:10px;color:#52616b;margin:8px 0 0}
 @media(max-width:760px){.display-settings[open] .display-panel{right:0}}
 
+/* READABILITY-FIRST OVERRIDES — Software Lab */
+:root{color-scheme:light}
+html{scroll-padding-top:100px}
+body{background:#fff!important;color:#111827!important;font-family:Arial,"Segoe UI",system-ui,sans-serif!important;font-size:18px!important;line-height:1.65!important}
+h1,h2,h3,h4,h5,h6,.brand,.brand small,.app-head h3,.transform-panel h3,.transform-output h3,.creator-panel h3{font-family:Arial,"Segoe UI",system-ui,sans-serif!important;font-weight:700!important;letter-spacing:normal!important;line-height:1.2!important}
+h1{font-size:clamp(38px,5vw,60px)!important}h2{font-size:clamp(32px,4vw,42px)!important}h3{font-size:clamp(23px,2.5vw,30px)!important}
+p,li,.intro,.app-note,.catalog-status,.result p,.task small,.field label,.display-note,footer{font-size:18px!important;line-height:1.65!important}
+small,.eyebrow,.kicker,.demo-label,.stat small,.data-table th{font-size:14px!important;line-height:1.5!important}
+button,input,select,textarea,summary{font-family:Arial,"Segoe UI",system-ui,sans-serif!important;font-size:16px!important;line-height:1.45!important}
+header{background:#102a43!important;border-bottom:2px solid #52677c!important}
+header .nav{min-height:76px!important;height:auto!important;padding:12px 0!important;gap:18px!important;flex-wrap:wrap!important}
+.brand{color:#fff!important;font-size:22px!important;line-height:1.25!important}.brand small{color:#f6cf7a!important;font-size:14px!important}
+.navlinks{display:flex!important;align-items:center!important;flex-wrap:wrap!important;gap:7px!important}
+.navlinks a{color:#fff!important;font-size:16px!important;font-weight:700!important;text-decoration:none!important;padding:10px 9px!important;min-height:46px!important;border-radius:4px}
+.navlinks a:hover,.navlinks a:focus-visible{background:#29465f!important}
+.navlinks .nav-connect{background:#f6cf7a!important;color:#102a43!important;border:2px solid #f6cf7a!important;border-radius:5px!important;padding:10px 14px!important;font-weight:800!important}
+.nav-toggle{display:none;background:#fff!important;color:#102a43!important;border:2px solid #fff!important;border-radius:5px!important;padding:9px 14px!important;min-height:46px!important;font-weight:800!important}
+.section{background:#fff!important;color:#111827!important}.section.transformation,.transformation{background:#f1f5f9!important}
+.app,.transform-panel,.creator-panel{background:#fff!important;color:#111827!important;border:1px solid #b8c4d1!important}
+.app-head,.app-body{color:#111827!important}.app-head h3,.transform-panel h3,.creator-panel h3{color:#102a43!important}
+.app-head p,.app-note,.field label,.task small,.pillar p,.intro{color:#243447!important}
+.catalog{background:#102a43!important;color:#fff!important}
+.catalog label,.catalog button,.catalog-status,.catalog button span{color:#fff!important;font-size:16px!important}
+.catalog button{min-height:48px!important;line-height:1.4!important}
+.catalog button[aria-pressed="true"]{background:#315574!important;border:2px solid #f6cf7a!important}
+.stat{background:#f1f5f9!important;border:1px solid #b8c4d1!important}.stat small{color:#243447!important}.stat b{color:#102a43!important;font-size:26px!important}
+.data-table{font-size:16px!important}.data-table th,.data-table td{padding:12px!important;color:#17212b!important}
+.app-note{background:#f1f5f9!important;border-left:4px solid #174f86!important;padding:14px 16px!important}
+.result,.transform-output{background:#102a43!important;color:#fff!important}.result h4,.transform-output h3,.result p,.transform-output li{color:#fff!important}
+input,select,textarea{min-height:46px!important;border:2px solid #52677c!important;background:#fff!important;color:#111827!important}
+a{text-underline-offset:3px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #005fcc!important;outline-offset:3px!important}
+.display-settings{position:relative!important;margin-left:auto!important;flex:none!important}
+.display-settings>summary{background:#fff!important;color:#102a43!important;border:2px solid #fff!important;border-radius:5px!important;min-height:46px!important;padding:10px 14px!important;font-size:15px!important;font-weight:800!important}
+.display-panel{background:#fff!important;color:#111827!important;border:2px solid #334155!important;padding:18px!important}
+.display-panel legend,.display-panel label{color:#111827!important;font-size:16px!important}.display-panel .display-note{color:#243447!important;font-size:14px!important}
+.display-panel input{width:20px!important;height:20px!important}
+@media(max-width:980px){
+ header .nav{flex-wrap:wrap!important}.nav-toggle{display:block!important;order:2}
+ .display-settings{order:3;margin-left:auto!important}
+ .navlinks{display:none!important;order:4;flex-basis:100%;width:100%;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px!important}
+ .navlinks.open{display:grid!important}.navlinks a{background:#183b59!important;border:1px solid #71879a!important}
+}
+@media(max-width:520px){body{font-size:17px!important}p,li,.intro,.app-note,.catalog-status{font-size:17px!important}.navlinks.open{grid-template-columns:1fr!important}}
 </style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
-<header><div class="wrap nav"><a class="brand" href="index.html">Amy AI Transformation<small>Independent AI &amp; Innovation Studio</small></a><nav class="navlinks" aria-label="Software Lab navigation"><a href="index.html">Studio home</a><a href="#demonstrations">Demonstrations</a><a href="#research-assistant">Research Assistant</a><a href="#ai-adoption-planner">AI Adoption Planner</a><a href="#transformation">Transformation explorer</a><a href="index.html#opportunities">Open to opportunities</a><details class="display-settings" id="displaySettings"><summary aria-label="Accessibility and display settings">Accessibility ▾</summary><div class="display-panel"><fieldset><legend>Color display</legend><label><input type="radio" name="displayTheme" value="default" checked> Original design</label><label><input type="radio" name="displayTheme" value="light"> Light</label><label><input type="radio" name="displayTheme" value="dark"> Dark</label><label><input type="radio" name="displayTheme" value="contrast"> High contrast</label></fieldset><fieldset><legend>Text and motion</legend><label><input type="checkbox" id="displayLargeText"> Larger text</label><label><input type="checkbox" id="displayReduceMotion"> Reduce motion</label></fieldset><p class="display-note">Settings are saved in this browser on this device.</p></div></details></nav></div></header>
+<header><div class="wrap nav">
+<a class="brand" href="index.html">Amy AI Transformation<small>Independent AI &amp; Innovation Studio</small></a>
+<button class="nav-toggle" id="labNavToggle" type="button" aria-expanded="false" aria-controls="labNavLinks">Menu</button>
+<nav class="navlinks" id="labNavLinks" aria-label="Software Lab navigation">
+<a href="index.html">Portfolio Home</a>
+<a href="#demonstrations">Demonstrations</a>
+<a href="#research-assistant">Research Assistant</a>
+<a href="#ai-adoption-planner">AI Adoption Planner</a>
+<a href="#transformation">Transformation Explorer</a>
+<a class="nav-connect" href="index.html#opportunities">Open to Work</a>
+</nav>
+<details class="display-settings" id="displaySettings"><summary aria-label="Accessibility and display settings">Accessibility ▾</summary><div class="display-panel"><fieldset><legend>Color display</legend><label><input type="radio" name="displayTheme" value="default" checked> Original design</label><label><input type="radio" name="displayTheme" value="light"> Light</label><label><input type="radio" name="displayTheme" value="dark"> Dark</label><label><input type="radio" name="displayTheme" value="contrast"> High contrast</label></fieldset><fieldset><legend>Text and motion</legend><label><input type="checkbox" id="displayLargeText"> Larger text</label><label><input type="checkbox" id="displayReduceMotion"> Reduce motion</label></fieldset><p class="display-note">Your display preferences are saved on this device and also apply to the main portfolio.</p></div></details>
+</div></header>
 <main id="main-content">
 <section class="hero"><div class="wrap"><div class="eyebrow">Ideas into interactive products / Software Lab</div><h1>The Software Lab.<br><em>Explore what technology could make possible.</em></h1><p>Choose a front-end prototype. The two guided planners use local, rule-based guidance with fictional examples or text you enter. They are not connected to live company systems or an AI model; do not enter confidential information.</p><div class="actions"><a class="btn primary" href="#demonstrations">Explore the demonstrations ↓</a><a class="btn" href="index.html#work">See the real projects</a></div></div></section>
 <section class="section" id="demonstrations"><div class="wrap"><div class="eyebrow">Ten operational concepts + two guided planners</div><h2>Choose a software experience.</h2><p class="intro">Each concept includes functional controls and clearly labeled sample records. Use the selector to switch between application ideas.</p>
@@ -257,7 +313,34 @@ el("waBuild")?.addEventListener("click",()=>{
 })();
 </script>
 <script>
-/* Accessible display preferences */
-(()=>{const root=document.documentElement;const key='amy-software-lab-';const themeInputs=[...document.querySelectorAll('input[name="displayTheme"]')];const large=document.getElementById('displayLargeText');const motion=document.getElementById('displayReduceMotion');function set(k,v){try{localStorage.setItem(key+k,v)}catch(e){}}function get(k){try{return localStorage.getItem(key+k)}catch(e){return null}}const theme=get('theme')||'default';root.dataset.display=theme==='default'?'':theme;themeInputs.forEach(i=>i.checked=i.value===theme);large.checked=get('large')==='true';motion.checked=get('motion')==='true';root.dataset.largeText=String(large.checked);root.dataset.reduceMotion=String(motion.checked);themeInputs.forEach(i=>i.addEventListener('change',()=>{if(i.checked){root.dataset.display=i.value==='default'?'':i.value;set('theme',i.value)}}));large.addEventListener('change',()=>{root.dataset.largeText=String(large.checked);set('large',large.checked)});motion.addEventListener('change',()=>{root.dataset.reduceMotion=String(motion.checked);set('motion',motion.checked)});})();
+/* Shared, persistent accessibility preferences for the portfolio and Software Lab. */
+(function(){
+ const root=document.documentElement,meta=document.querySelector('meta[name="theme-color"]');
+ const settings=document.getElementById('displaySettings');
+ const radios=Array.from(document.querySelectorAll('input[name="portfolioTheme"],input[name="displayTheme"]'));
+ const large=document.getElementById('portfolioLargeText')||document.getElementById('displayLargeText');
+ const motion=document.getElementById('portfolioReduceMotion')||document.getElementById('displayReduceMotion');
+ const store={get(k,d){try{return localStorage.getItem('amy-accessibility-'+k)??d}catch(_){return d}},set(k,v){try{localStorage.setItem('amy-accessibility-'+k,String(v))}catch(_){}}};
+ function theme(v){if(v==='default'){root.removeAttribute('data-theme');root.removeAttribute('data-display')}else{root.setAttribute('data-theme',v);root.setAttribute('data-display',v)}if(meta)meta.setAttribute('content',v==='contrast'?'#000000':v==='light'?'#ffffff':'#102a43')}
+ function largeText(v){if(v)root.setAttribute('data-text','large');else root.removeAttribute('data-text');root.setAttribute('data-large-text',String(v))}
+ function reduceMotion(v){if(v)root.setAttribute('data-motion','reduce');else root.removeAttribute('data-motion');root.setAttribute('data-reduce-motion',String(v))}
+ const savedTheme=store.get('theme','default'),savedLarge=store.get('large','false')==='true',savedMotion=store.get('motion','false')==='true';
+ theme(savedTheme);largeText(savedLarge);reduceMotion(savedMotion);
+ radios.forEach(r=>{r.checked=r.value===savedTheme;r.addEventListener('change',()=>{if(r.checked){theme(r.value);store.set('theme',r.value)}})});
+ if(large){large.checked=savedLarge;large.addEventListener('change',()=>{largeText(large.checked);store.set('large',large.checked)})}
+ if(motion){motion.checked=savedMotion;motion.addEventListener('change',()=>{reduceMotion(motion.checked);store.set('motion',motion.checked)})}
+ document.addEventListener('click',e=>{if(settings&&settings.open&&!settings.contains(e.target))settings.open=false});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&settings&&settings.open){settings.open=false;settings.querySelector('summary').focus()}});
+})();
+</script>
+<script>
+/* Accessible responsive Software Lab navigation. */
+(function(){
+ const button=document.getElementById('labNavToggle'),menu=document.getElementById('labNavLinks');
+ if(!button||!menu)return;
+ button.addEventListener('click',()=>{const expanded=button.getAttribute('aria-expanded')==='true';button.setAttribute('aria-expanded',String(!expanded));menu.classList.toggle('open',!expanded)});
+ menu.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{menu.classList.remove('open');button.setAttribute('aria-expanded','false')}));
+ document.addEventListener('keydown',event=>{if(event.key==='Escape'&&menu.classList.contains('open')){menu.classList.remove('open');button.setAttribute('aria-expanded','false');button.focus()}});
+})();
 </script>
 </body></html>

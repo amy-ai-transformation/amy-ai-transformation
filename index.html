@@ -484,11 +484,88 @@ body{background:radial-gradient(ellipse at 78% 8%,#102c58 0,transparent 36%),var
 :root[data-theme="contrast"] .accessibility-topbar{background:#000;border-color:#fff}
 :root[data-theme="contrast"] .accessibility-topbar .display-settings>summary{background:#000;color:#ff0;border-color:#ff0}
 
+/* READABILITY-FIRST OVERRIDES — portfolio-wide */
+:root{color-scheme:light;--readable-ink:#111827;--readable-muted:#243447;--readable-navy:#102a43;--readable-blue:#174f86}
+html{scroll-padding-top:100px}
+body{background:#fff!important;color:#111827!important;font-family:Arial,"Segoe UI",system-ui,sans-serif!important;font-size:18px!important;line-height:1.65!important}
+h1,h2,h3,h4,h5,h6,.brand-name b,.brand-name small,.project h3,.note-panel h3,.workflow-card h3,.future-pathway h3,.lab-card h3,.cta h2{font-family:Arial,"Segoe UI",system-ui,sans-serif!important;font-weight:700!important;letter-spacing:normal!important;line-height:1.2!important}
+h1{font-size:clamp(40px,5vw,64px)!important}
+.section h2,.organization-section h2,.lab h2{font-size:clamp(32px,4vw,44px)!important}
+h3,.project h3{font-size:clamp(23px,2.5vw,30px)!important}
+p,li,.intro,.hero-copy,.section-note,.fineprint,.detail-body,.project p,.lab-card p,.note-panel p,.workflow-card p,.future-pathway p,.future-skills-footer p,.org-grid p,.org-fit p,.mission-lead p,.mission-copy p,.principle p,.process-step span,.map-status,.map-disclaimer,.viz-caption,.project-links a,.footer p,.footer a{font-size:18px!important;line-height:1.65!important}
+small,.tag,.project-meta,.kicker,.eyebrow,.stamp,.map-toolbar label,.tour-demo span{font-size:14px!important;line-height:1.5!important;letter-spacing:normal!important}
+button,input,select,textarea,summary{font-family:Arial,"Segoe UI",system-ui,sans-serif!important;font-size:16px!important;line-height:1.45!important}
+button,.button,.project-links a,.navlinks a{min-height:46px}
+a{text-underline-offset:3px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #005fcc!important;outline-offset:3px!important}
+.section:not(.lab):not(.software-gateway):not(.organization-section):not(.tour-section):not(.cta){background:#fff!important;color:#111827!important}
+.work,.notebook,.map-section,.workflow-section,.future-skills,.learning-customizer,.creator-console,.pillar-section,.opportunity-section,.community-wellbeing,.data-section,.added-section{background:#f1f5f9!important;color:#111827!important}
+.project,.note-panel,.workflow-card,.future-pathway,.community-dimension,.creator-panel,.pillar-grid article,.viz,.map-board,.tool-card,.case-card,.milestone{background:#fff!important;color:#111827!important;border-color:#b8c4d1!important}
+main section:not(.hero):not(.lab):not(.software-gateway):not(.organization-section):not(.tour-section):not(.cta) p,
+main section:not(.hero):not(.lab):not(.software-gateway):not(.organization-section):not(.tour-section):not(.cta) li,
+main section:not(.hero):not(.lab):not(.software-gateway):not(.organization-section):not(.tour-section):not(.cta) .intro,
+main section:not(.hero):not(.lab):not(.software-gateway):not(.organization-section):not(.tour-section):not(.cta) .section-note{color:#243447!important}
+.top,.hero,.lab,.software-gateway,.organization-section,.tour-section,.cta,.footer,.map-aside,.workflow-stage,.learning-customizer-panel,.opportunity-aside{color:#fff!important}
+.top{background:#102a43!important;border-bottom:2px solid #52677c!important}
+.hero,.lab,.software-gateway,.organization-section,.tour-section,.cta,.footer,.map-aside,.workflow-stage,.learning-customizer-panel,.opportunity-aside{background:#102a43!important}
+.top a,.top .brand-name b,.top .brand-name small,.top .navlinks a,.hero h1,.hero h2,.hero p,.hero .eyebrow,.lab h2,.lab p,.lab h3,.software-gateway h2,.software-gateway p,.organization-section h2,.organization-section p,.tour-section h2,.tour-section p,.cta h2,.cta p,.footer,.footer p,.footer a,.map-aside h3,.map-aside p,.workflow-stage h3,.workflow-stage p,.learning-customizer-panel h3,.learning-customizer-panel p,.opportunity-aside h3,.opportunity-aside p,.opportunity-aside li{color:#fff!important}
+.kicker,.eyebrow{color:#174f86!important}
+.hero .eyebrow,.lab .kicker,.software-gateway .kicker,.organization-section .kicker,.tour-section .kicker,.cta .kicker,.map-aside .kicker,.workflow-stage .kicker,.learning-customizer-panel .kicker{color:#f6cf7a!important}
+.button,.btn{font-size:16px!important;font-weight:700!important;min-height:48px!important;padding:12px 18px!important}
+.button.primary,.btn.primary,.navlinks .nav-connect{background:#f6cf7a!important;color:#102a43!important;border:2px solid #f6cf7a!important;font-weight:800!important}
+.nav{min-height:76px!important;height:auto!important;gap:18px!important;padding:10px 0!important;flex-wrap:wrap!important}
+.navlinks{align-items:center!important;gap:8px!important;flex-wrap:wrap!important}
+.navlinks a{color:#fff!important;font-size:16px!important;font-weight:700!important;line-height:1.25!important;padding:10px 9px!important;text-decoration:none!important;border-radius:4px}
+.navlinks a:hover,.navlinks a:focus-visible{background:#29465f!important;color:#fff!important}
+.navlinks a[aria-current="page"]{border-bottom:0!important;margin:0!important;padding:10px 9px!important}
+.navlinks .nav-connect{color:#102a43!important;padding:12px 16px!important;border-radius:6px!important}
+.nav-toggle{display:none;background:#fff!important;color:#102a43!important;border:2px solid #fff!important;border-radius:5px!important;padding:9px 14px!important;min-height:46px!important;font-weight:800!important}
+.nav .display-settings{margin-left:auto;flex:none}
+.nav .display-settings>summary{background:#fff!important;color:#102a43!important;border:2px solid #fff!important;min-height:46px!important;padding:10px 14px!important;font-size:15px!important;font-weight:800!important;border-radius:5px!important}
+.display-panel{color:#111827!important;background:#fff!important;border:2px solid #334155!important;padding:18px!important}
+.display-panel legend{color:#111827!important;font-size:16px!important;font-weight:800!important}
+.display-panel label{color:#111827!important;font-size:16px!important;line-height:1.5!important;padding:8px 2px!important}
+.display-panel .display-note{color:#243447!important;font-size:14px!important}
+.display-panel input{width:20px!important;height:20px!important}
+.project-content{padding:28px!important}
+.project-details summary{color:#102a43!important;font-size:16px!important;font-weight:800!important}
+.tag{background:#e8f0f8!important;color:#153d62!important;border:1px solid #9eb5ca!important}
+.project-meta,.project h4,.principle b,.process-step b{color:#174f86!important}
+input,select,textarea{min-height:46px;border:2px solid #52677c!important;color:#111827!important;background:#fff!important}
+.map-aside .map-disclaimer{color:#fff!important}
+@media(max-width:980px){
+ .nav-toggle{display:block!important;order:2}
+ .navlinks{display:none!important;order:4;width:100%;flex-basis:100%;padding:12px 0 6px!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px!important}
+ .navlinks.open{display:grid!important}
+ .navlinks a{background:#183b59!important;border:1px solid #71879a!important}
+ .nav .display-settings{order:3;margin-left:auto!important}
+ .brand{margin-right:auto}
+}
+@media(max-width:520px){
+ body{font-size:17px!important}
+ p,li,.intro,.hero-copy,.section-note,.fineprint,.detail-body,.project p{font-size:17px!important}
+ .navlinks.open{grid-template-columns:1fr!important}
+ .brand-name b{font-size:20px!important}
+ .brand-name small{font-size:14px!important}
+ .nav .display-settings>summary{padding:9px 10px!important}
+}
 </style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
-<div class="accessibility-topbar"><div class="wrap"><details class="display-settings" id="displaySettings">
+<header class="top" id="top"><div class="wrap nav">
+<a class="brand" href="#top" aria-label="Amy AI Transformation home"><span class="monogram">A<span>✦</span></span><span class="brand-name"><b>Amy AI Transformation</b><small>Independent AI &amp; Innovation Studio</small></span></a>
+<button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks">Menu</button>
+<nav class="navlinks" id="navLinks" aria-label="Main navigation">
+<a href="#top" aria-current="page">Home</a>
+<a href="#work">Projects</a>
+<a href="#approach">Capabilities</a>
+<a href="#fieldnotes">Field Notes</a>
+<a href="#software-lab">Software Lab</a>
+<a href="#about">About</a>
+<a class="nav-connect" href="#opportunities">Open to Work</a>
+</nav>
+<details class="display-settings" id="displaySettings">
 <summary aria-label="Accessibility and display settings"><span aria-hidden="true">◐</span><span>Accessibility</span></summary>
 <div class="display-panel">
 <fieldset><legend>Color display</legend>
@@ -501,15 +578,9 @@ body{background:radial-gradient(ellipse at 78% 8%,#102c58 0,transparent 36%),var
 <label><input type="checkbox" id="portfolioLargeText"> Larger text</label>
 <label><input type="checkbox" id="portfolioReduceMotion"> Reduce motion</label>
 </fieldset>
-<p class="display-note">These settings apply while this page is open. They reset when you reload the page.</p>
+<p class="display-note">Your display preferences are saved on this device and also apply to the Software Lab.</p>
 </div>
-</details></div></div>
-<header class="top" id="top"><div class="wrap nav">
-<a class="brand" href="#top" aria-label="Amy AI Transformation home"><span class="monogram">A<span>✦</span></span><span class="brand-name"><b>Amy AI Transformation</b><small>Independent AI &amp; Innovation Studio</small></span></a>
-<button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks">Menu</button>
-<nav class="navlinks" id="navLinks" aria-label="Main navigation">
-<a href="#top" aria-current="page">Home</a><a href="#opportunities">Open to work</a><a href="#work">Featured projects</a><a href="#approach">Approach</a><a href="#fieldnotes">Field notes</a><a href="#about">About</a><a href="#software-lab">Software Lab</a><a href="#contact">Contact</a>
-</nav>
+</details>
 
 </div></header>
 <main id="main-content">
@@ -804,33 +875,24 @@ document.getElementById("tourRestart").addEventListener("click",()=>{stopTour();
 document.addEventListener("visibilitychange",()=>{if(document.hidden&&tourTimer!==null)stopTour();});
 
 
-/* Accessible display settings, modeled on the Same Job, Different Odds controls */
+/* Shared, persistent accessibility preferences for the portfolio and Software Lab. */
 (function(){
- const root=document.documentElement;
- const meta=document.querySelector('meta[name="theme-color"]');
+ const root=document.documentElement,meta=document.querySelector('meta[name="theme-color"]');
  const settings=document.getElementById('displaySettings');
- function setTheme(value){
-  if(value==='default') root.removeAttribute('data-theme');
-  else root.setAttribute('data-theme',value);
-  if(meta) meta.setAttribute('content',value==='contrast'?'#000000':value==='light'?'#ffffff':'#061426');
- }
- document.querySelectorAll('input[name="portfolioTheme"]').forEach(function(input){
-  input.addEventListener('change',function(){if(input.checked)setTheme(input.value);});
- });
- const large=document.getElementById('portfolioLargeText');
- large.addEventListener('change',function(){
-  if(large.checked)root.setAttribute('data-text','large');else root.removeAttribute('data-text');
- });
- const motion=document.getElementById('portfolioReduceMotion');
- motion.addEventListener('change',function(){
-  if(motion.checked)root.setAttribute('data-motion','reduce');else root.removeAttribute('data-motion');
- });
- document.addEventListener('click',function(event){
-  if(settings.open&&!settings.contains(event.target))settings.open=false;
- });
- document.addEventListener('keydown',function(event){
-  if(event.key==='Escape'&&settings.open){settings.open=false;settings.querySelector('summary').focus();}
- });
+ const radios=Array.from(document.querySelectorAll('input[name="portfolioTheme"],input[name="displayTheme"]'));
+ const large=document.getElementById('portfolioLargeText')||document.getElementById('displayLargeText');
+ const motion=document.getElementById('portfolioReduceMotion')||document.getElementById('displayReduceMotion');
+ const store={get(k,d){try{return localStorage.getItem('amy-accessibility-'+k)??d}catch(_){return d}},set(k,v){try{localStorage.setItem('amy-accessibility-'+k,String(v))}catch(_){}}};
+ function theme(v){if(v==='default'){root.removeAttribute('data-theme');root.removeAttribute('data-display')}else{root.setAttribute('data-theme',v);root.setAttribute('data-display',v)}if(meta)meta.setAttribute('content',v==='contrast'?'#000000':v==='light'?'#ffffff':'#102a43')}
+ function largeText(v){if(v)root.setAttribute('data-text','large');else root.removeAttribute('data-text');root.setAttribute('data-large-text',String(v))}
+ function reduceMotion(v){if(v)root.setAttribute('data-motion','reduce');else root.removeAttribute('data-motion');root.setAttribute('data-reduce-motion',String(v))}
+ const savedTheme=store.get('theme','default'),savedLarge=store.get('large','false')==='true',savedMotion=store.get('motion','false')==='true';
+ theme(savedTheme);largeText(savedLarge);reduceMotion(savedMotion);
+ radios.forEach(r=>{r.checked=r.value===savedTheme;r.addEventListener('change',()=>{if(r.checked){theme(r.value);store.set('theme',r.value)}})});
+ if(large){large.checked=savedLarge;large.addEventListener('change',()=>{largeText(large.checked);store.set('large',large.checked)})}
+ if(motion){motion.checked=savedMotion;motion.addEventListener('change',()=>{reduceMotion(motion.checked);store.set('motion',motion.checked)})}
+ document.addEventListener('click',e=>{if(settings&&settings.open&&!settings.contains(e.target))settings.open=false});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&settings&&settings.open){settings.open=false;settings.querySelector('summary').focus()}});
 })();
 </script>
 
